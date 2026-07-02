@@ -58,19 +58,19 @@ export function HeroSection() {
       <Nav />
 
       <div
-        className="absolute left-5 sm:left-10 md:left-14 z-[60] pointer-events-none max-w-[380px] w-[88vw] sm:w-[340px] md:w-[380px]"
+        className="absolute left-5 sm:left-10 md:left-14 z-[60] pointer-events-none max-w-[min(92vw,520px)] w-auto"
         style={{ top: '17%' }}
       >
         <h1 className="text-white leading-[1.08] text-left not-italic font-normal tracking-[-0.02em]">
           <span
-            className="block hero-reveal"
-            style={{ fontSize: '60px', animationDelay: '0.25s' }}
+            className="block hero-reveal whitespace-nowrap text-[clamp(34px,7.2vw,60px)]"
+            style={{ animationDelay: '0.25s' }}
           >
             {t.hero.line1}
           </span>
           <span
-            className="block hero-reveal"
-            style={{ fontSize: '60px', animationDelay: '0.42s' }}
+            className="block hero-reveal whitespace-nowrap text-[clamp(34px,7.2vw,60px)]"
+            style={{ animationDelay: '0.42s' }}
           >
             {t.hero.line2}
           </span>

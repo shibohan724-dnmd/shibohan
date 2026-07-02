@@ -3,8 +3,8 @@ export type Locale = 'zh' | 'en'
 export const translations = {
   zh: {
     hero: {
-      line1: '把想法，',
-      line2: '变成产品',
+      line1: '设计始于理解',
+      line2: '终于交付',
       intro:
         '专注界面与交互设计，把产品需求整理成清晰易用的页面方案。熟悉从原型到设计稿的完整流程，注重细节与落地协作。',
       scroll: '向下滚动，了解我的资料与作品',
@@ -71,9 +71,9 @@ export const translations = {
       ],
     },
     aiIp: {
-      italic: 'AI Practice',
-      title: 'AI 生成 IP 案例',
-      subtitle: '借助 AI 完成的 IP 设计练习——默认简略露出，感兴趣可点开查看完整案例',
+      italic: 'IP Generation Cases',
+      title: 'IP生成案例',
+      subtitle: '使用AI代码完成的 IP 设计练习——默认简略露出，感兴趣可点开查看完整案例',
       expandLabel: '展开完整案例',
       collapseLabel: '收起',
       tools: ['即梦', 'ChatGPT', 'Photoshop', 'Figma'],
@@ -85,18 +85,21 @@ export const translations = {
           highlights: [
             {
               label: '01',
-              title: '角色设定与气质',
-              body: '可爱、亲和的咖啡杯形象，统一配色与材质，让 IP 一眼可识别。',
+              title: '设计初衷：把「一杯好咖啡」拟人化',
+              body:
+                '咖啡品牌需要的不只是产品图，而是一个能被记住的「陪伴者」。我以咖啡杯为原型，刻意保留圆润轮廓与暖白配色，传递轻松、日常、无距离感的气质——让用户第一眼就感到：这是一个友好、可亲近的咖啡品牌，而不是高高在上的精品符号。',
             },
             {
               label: '02',
-              title: '多角度与表情',
-              body: '正视、侧视、背视及多种表情，造型比例与风格稳定，便于后续延展。',
+              title: '设计思路：用表情建立情感连接',
+              body:
+                '单一主形象难以承载传播场景，因此先定义角色性格，再推导多视角与表情矩阵。目的是让 IP 在不同触点（海报、社交、包装）都能保持同一「人设」，同时通过表情变化传达惊喜、满足、治愈等情绪，强化品牌与用户的情感记忆。',
             },
             {
               label: '03',
-              title: '周边物料延展',
-              body: '工牌、徽章、杯套、胶带、立牌等场景应用，形成完整品牌触点。',
+              title: '品牌印象：从角色到可触达的体验',
+              body:
+                '周边物料不是「贴图」，而是把 IP 气质落到真实场景：工牌、杯套、胶带、立牌等，都在回答同一个问题——用户在线下接触品牌时，能否持续感受到 Coffy 的可爱与温度。这是从视觉符号到品牌体验的系统延展。',
             },
           ],
           imageAlt: 'Coffy 咖啡人 IP 全案',
@@ -109,18 +112,21 @@ export const translations = {
           highlights: [
             {
               label: '01',
-              title: '松弛感与 Chill 气质',
-              body: '毛绒柔软、表情丰富，漂在水面、躺云休息，自带年轻人认同的慢生活姿态。',
+              title: '设计初衷：用「慢」回应年轻人的情绪',
+              body:
+                '当下用户不缺效率，缺的是被允许慢下来的时刻。我选择树懒——天生象征「慢」的动物，再叠加咖啡杯与香气，把 IP 定位成「收集幸福瞬间的陪伴者」，而非催促消费的吉祥物。希望传递的品牌印象是：Chill、松弛、不焦虑，像朋友一样陪你放空。',
             },
             {
               label: '02',
-              title: '情绪共鸣',
-              body: '慢一点也没关系，不必时刻高效也值得被喜欢；咖啡是给自己留出时间的仪式。',
+              title: '设计思路：场景化姿态讲情绪故事',
+              body:
+                '漂在水面、窝在云朵、捧杯取暖——每个姿态对应一种可被共鸣的生活状态，而不是堆造型。配合丰富表情，让角色在海报、贴纸、短视频里都能讲小故事：慢一点没关系，不必时刻高效也值得被喜欢；咖啡是给自己留出时间的仪式。',
             },
             {
               label: '03',
-              title: '名字 · Slowy',
-              body: 'Sloth + Slow：总是慢半拍，却从不迟到属于自己的那份幸福。',
+              title: '品牌命名：Slowy 强化记忆与延展',
+              body:
+                'Slowy = Sloth + Slow，名字本身就在重复「慢」的品牌主张。寓意「总是慢半拍，却从不迟到属于自己的幸福」——让 IP 不止好看，还能成为品牌与年轻用户之间的情绪接口，后续做周边、联名、内容都有清晰的人设可依。',
             },
           ],
           imageAlt: 'Slowy 咖啡树懒 IP 多角度展示',
@@ -133,18 +139,21 @@ export const translations = {
           highlights: [
             {
               label: '01',
-              title: '纸箱即角色符号',
-              body: '兔子与纸箱一体，「盒子 + 兔子」写进名字，记忆点集中、便于周边与陈列延展。',
+              title: '设计初衷：纸箱不是道具，是角色本身',
+              body:
+                '潮玩 IP 要在货架上被一眼认出。我把「兔子 + 纸箱」绑定为不可分割的整体——箱子既是家，也是名字里的 BOX。设计意图是让用户记住一个符号：坐在盒子里的兔子，而不是「一只普通的兔子和一个盒子」。',
             },
             {
               label: '02',
-              title: '毛绒潮玩质感',
-              body: '灰毛绒、短耳、圆眼与蓬松尾巴，3D 定妆具备实体潮玩的可触摸感与收藏感。',
+              title: '设计思路：用材质语言建立收藏欲',
+              body:
+                '灰毛绒、短耳、圆眼、蓬松尾巴——造型刻意向实体潮玩靠拢，3D 定妆强调可触摸的柔软感与重量感。目的是在视觉上先建立「值得被收藏、被摆上台面」的印象，为后续盲盒、陈列、联名留出实体化空间。',
             },
             {
               label: '03',
-              title: '漫画字标延展',
-              body: '黑白分镜拆出「BOX」「RABBIT」动感字标，兼顾陈列级精致与社交媒体传播活力。',
+              title: '品牌延展：从角色到视觉系统',
+              body:
+                '漫画分镜把「BOX」「RABBIT」拆成动感字标，是在回答：IP 如何跨出单张海报，变成可重复使用的品牌资产。黑白分镜负责叙事张力，字标负责识别与传播——兼顾陈列的精致度与社交媒体的活力，形成可复制的视觉语言。',
             },
           ],
           imageAlt: 'BOX RABBIT 潮玩 IP 全案展示',
@@ -189,8 +198,8 @@ export const translations = {
   },
   en: {
     hero: {
-      line1: 'Turn ideas,',
-      line2: 'into products',
+      line1: 'Design starts with understanding',
+      line2: 'ends with delivery',
       intro:
         'UI and interaction designer—turning product needs into clear, easy-to-use screens. Comfortable from wireframes to visual specs, with a focus on detail and smooth handoff.',
       scroll: 'Scroll down to explore my profile and works',
@@ -257,9 +266,9 @@ export const translations = {
       ],
     },
     aiIp: {
-      italic: 'AI Practice',
-      title: 'AI-generated IP cases',
-      subtitle: 'AI IP design practice—peek by default; tap any case to see the full story',
+      italic: 'IP Generation Cases',
+      title: 'IP Generation Cases',
+      subtitle: 'IP design practice built with AI Code—peek by default; tap any case to see the full story.',
       expandLabel: 'View full case',
       collapseLabel: 'Collapse',
       tools: ['Jimeng', 'ChatGPT', 'Photoshop', 'Figma'],
@@ -271,18 +280,21 @@ export const translations = {
           highlights: [
             {
               label: '01',
-              title: 'Character & tone',
-              body: 'Friendly coffee-cup mascot with unified palette and materials for instant recognition.',
+              title: 'Intent: personify “a good cup of coffee”',
+              body:
+                'A coffee brand needs more than product shots—it needs a memorable companion. I used a cup as the core form, with soft curves and warm white tones to signal ease, everyday life, and zero distance—so users feel a friendly, approachable brand, not an aloof premium label.',
             },
             {
               label: '02',
-              title: 'Angles & expressions',
-              body: 'Front, side, back views and varied expressions—stable proportions for extension work.',
+              title: 'Approach: expressions as emotional design',
+              body:
+                'One hero pose can’t cover every channel, so I defined character personality first, then built turnarounds and an expression matrix. The goal: one consistent “persona” across posters, social, and packaging, while varied expressions carry delight, satisfaction, and comfort—building emotional memory with users.',
             },
             {
               label: '03',
-              title: 'Merch extension',
-              body: 'Badges, lanyards, cup sleeves, tape, and signage—full brand touchpoints.',
+              title: 'Brand impression: from mascot to touchable experience',
+              body:
+                'Merch isn’t sticker art—it’s IP tone in real contexts: lanyards, sleeves, tape, signage all answer one question: when users meet the brand offline, do they still feel Coffy’s warmth and charm? That’s the shift from visual symbol to systematic brand experience.',
             },
           ],
           imageAlt: 'Coffy coffee mascot IP case',
@@ -295,18 +307,21 @@ export const translations = {
           highlights: [
             {
               label: '01',
-              title: 'Chill & relaxed tone',
-              body: 'Soft fur, rich expressions—floating, lounging, the slow-life mood young audiences relate to.',
+              title: 'Intent: “slow” as an answer to how people feel',
+              body:
+                'Audiences don’t lack efficiency—they lack permission to slow down. I chose a sloth—an animal that already means “slow”—plus a coffee cup and aroma, positioning the IP as a collector of small happy moments, not a mascot pushing consumption. Brand impression: chill, relaxed, no anxiety—a friend for drifting and unwinding.',
             },
             {
               label: '02',
-              title: 'Emotional resonance',
-              body: 'It’s okay to slow down; you don’t have to be efficient to be loved. Coffee is time for yourself.',
+              title: 'Approach: poses that tell emotional stories',
+              body:
+                'Floating on water, napping on clouds, holding a warm cup—each pose maps to a relatable life state, not random styling. Rich expressions let the character tell micro-stories across posters, stickers, and short content: it’s okay to slow down; you don’t have to be efficient to be loved; coffee is ritual time for yourself.',
             },
             {
               label: '03',
-              title: 'Name · Slowy',
-              body: 'Sloth + Slow—always a beat behind, never late to your own happiness.',
+              title: 'Naming: Slowy as memory and extension',
+              body:
+                'Slowy = Sloth + Slow—the name repeats the brand idea of “slow.” It means “always a beat behind, never late to your own happiness”—so the IP isn’t just cute, but an emotional bridge between brand and young users, with a clear persona for merch, collabs, and content.',
             },
           ],
           imageAlt: 'Slowy coffee sloth IP turnarounds',
@@ -319,18 +334,21 @@ export const translations = {
           highlights: [
             {
               label: '01',
-              title: 'Box as character symbol',
-              body: 'Rabbit and box are one—"box" + "rabbit" in the name keeps the memory point tight for merch and display.',
+              title: 'Intent: the box is the character, not a prop',
+              body:
+                'Designer-toy IP must read instantly on a shelf. I locked “rabbit + cardboard box” as one inseparable unit—the box is home and the BOX in the name. The goal: one symbol users remember—a rabbit sitting in its box—not “a rabbit next to a box.”',
             },
             {
               label: '02',
-              title: 'Plush toy texture',
-              body: 'Grey plush, short ears, round eyes, fluffy tail—3D renders feel tactile and collectible like physical toys.',
+              title: 'Approach: material language that invites collecting',
+              body:
+                'Grey plush, short ears, round eyes, fluffy tail—form language aimed at physical toys. 3D renders stress soft, touchable weight so viewers feel “this belongs on a shelf or in a blind box” before any copy—opening space for display, retail, and collabs.',
             },
             {
               label: '03',
-              title: 'Comic logo extension',
-              body: 'B&W panels split "BOX" and "RABBIT" into dynamic marks—display polish plus social-media energy.',
+              title: 'Extension: from character to visual system',
+              body:
+                'Comic panels split “BOX” and “RABBIT” into dynamic marks—asking how IP moves beyond one poster into reusable brand assets. B&W panels carry narrative punch; logotype carries recognition and social spread—balancing display polish with shareable energy.',
             },
           ],
           imageAlt: 'BOX RABBIT designer toy IP presentation',
