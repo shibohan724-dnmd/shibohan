@@ -14,9 +14,10 @@
     }
   </script>
   <link rel="stylesheet" href="case.css" />
+  <link rel="stylesheet" href="case1.css" />
 </head>
 <body data-case-page="work1">
-  <header class="case-nav">
+  <header class="case-nav case-nav--overlay">
     <a href="/" class="case-nav__logo">
       <img src="/assets/logo-shibohan-white.png" alt="施博瀚" />
     </a>
@@ -26,246 +27,218 @@
     </div>
   </header>
 
-  <header class="case-hero">
-    <div class="case-wrap case-hero__inner">
-      <span class="case-hero__tag" data-i18n="hero.tag">0 → 1 · B+C 端 UI/UX</span>
-      <h1 class="case-hero__title" data-i18n="hero.title" data-i18n-html>knowee<br />在线课程平台</h1>
-      <p class="case-hero__sub" data-i18n="hero.sub">
-        面向教育机构与独立讲师的在线课程平台——B 端创作发布与数据分析，C 端发现、购买、学习、复习的完整体验设计。
+  <section class="knowee-cover" aria-label="knowee cover">
+    <img
+      class="knowee-cover__img"
+      src="assets/case1/hero-cover.png"
+      data-i18n-alt="img.cover"
+      alt="knowee 在线课程平台封面"
+    />
+    <div class="knowee-cover__shade" aria-hidden="true"></div>
+    <div class="knowee-cover__content">
+      <span class="knowee-cover__tag" data-i18n="cover.tag">0 → 1 · B+C 端 UI/UX</span>
+      <h1 class="knowee-cover__title" data-i18n="cover.title" data-i18n-html>knowee<br />在线课程平台</h1>
+    </div>
+  </section>
+
+  <section class="knowee-intro">
+    <div class="case-wrap knowee-intro__inner">
+      <div class="knowee-intro__copy">
+        <p class="knowee-intro__lead" data-i18n="intro.lead">
+          面向教育机构与独立讲师的在线课程平台——B 端完成课件创作、发布与数据运营，C 端覆盖发现、购买、学习、复习的完整体验。项目从 0 到 1 搭建双端链路，并在标准化课程内容之上，强化学习节奏感与互动反馈。
+        </p>
+      </div>
+      <aside class="knowee-intro__meta">
+        <div class="knowee-meta-item">
+          <span class="knowee-meta-item__label" data-i18n="meta.role">我的角色</span>
+          <span class="knowee-meta-item__value" data-i18n="meta.roleVal">UI/UX 设计师</span>
+        </div>
+        <div class="knowee-meta-item">
+          <span class="knowee-meta-item__label" data-i18n="meta.period">项目周期</span>
+          <span class="knowee-meta-item__value" data-i18n="meta.periodVal">2025 · 约 12 周</span>
+        </div>
+        <div class="knowee-meta-item">
+          <span class="knowee-meta-item__label" data-i18n="meta.platform">平台</span>
+          <span class="knowee-meta-item__value" data-i18n="meta.platformVal">Web 响应式 · 桌面优先</span>
+        </div>
+        <div class="knowee-meta-item">
+          <span class="knowee-meta-item__label" data-i18n="meta.scope">负责范围</span>
+          <span class="knowee-meta-item__value" data-i18n="meta.scopeVal">界面设计 · 交互 · 视觉 · 设计规范</span>
+        </div>
+        <div class="knowee-meta-item">
+          <span class="knowee-meta-item__label" data-i18n="meta.tools">工具</span>
+          <span class="knowee-meta-item__value" data-i18n="meta.toolsVal">Figma · FigJam · 即梦</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="case-wrap knowee-split">
+      <div class="knowee-split__text">
+        <span class="eyebrow-portal" data-i18n="eyebrow.background">Background</span>
+        <h2 data-i18n="background.h2">背景与旧版痛点</h2>
+        <p class="lead" data-i18n="background.lead">
+          传统在线课程平台以录播视频售卖为核心，讲师做课链路长、工具分散；学员购买后只能被动观看，缺乏进度感知与互动反馈。
+        </p>
+        <ul class="knowee-pain-list">
+          <li data-i18n="background.pain1">旧版编辑页信息堆叠，章节、画布与工具栏挤在同一视野，创作效率低。</li>
+          <li data-i18n="background.pain2">课件结构不清晰，讲师难以快速预览整体节奏与每页重点。</li>
+          <li data-i18n="background.pain3">学习端缺少「学 → 练 → 记 → 复」闭环，完课率与留存难提升。</li>
+        </ul>
+      </div>
+      <figure class="knowee-split__media">
+        <img src="assets/case1/pain-old-ui.png" data-i18n-alt="img.pain" alt="旧版课件编辑界面" />
+        <figcaption data-i18n="background.caption">旧版单页编辑：信息密度高、层级弱，难以支撑复杂课件结构。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="case-section case-section--alt">
+    <div class="case-wrap">
+      <span class="eyebrow-portal" data-i18n="eyebrow.process">Process</span>
+      <h2 data-i18n="process.h2">设计过程</h2>
+      <p class="lead knowee-section-lead" data-i18n="process.lead">
+        从需求梳理到 AI 能力整合，用时间线串联关键决策节点，配合界面草图还原真实设计推进路径。
       </p>
 
-      <dl class="case-hero__meta">
-        <div><dt data-i18n="meta.role">我的角色</dt><dd data-i18n="meta.roleVal">主设计师（UX / UI / 设计规范）</dd></div>
-        <div><dt data-i18n="meta.period">项目周期</dt><dd data-i18n="meta.periodVal">2025 · 约 12 周</dd></div>
-        <div><dt data-i18n="meta.platform">平台</dt><dd data-i18n="meta.platformVal">Web 响应式 · 桌面优先</dd></div>
-        <div><dt data-i18n="meta.scope">负责范围</dt><dd data-i18n="meta.scopeVal">信息架构 · 交互 · 视觉 · 组件库</dd></div>
-        <div><dt data-i18n="meta.tools">工具</dt><dd data-i18n="meta.toolsVal">Figma · FigJam · 即梦</dd></div>
-      </dl>
-
-      <div class="case-hero__mockup">
-        <img src="assets/case1/hero.jpg" data-i18n-alt="img.hero" alt="knowee 在线课程平台封面" />
-      </div>
-    </div>
-    <div class="case-hero__silhouette" aria-hidden="true"></div>
-  </header>
-
-  <section class="case-section">
-    <div class="case-wrap">
-      <span class="eyebrow-portal" data-i18n="eyebrow.overview">Overview</span>
-      <h2 data-i18n="overview.h2">KNOWEE</h2>
-
-      <div class="overview-panel">
-        <div class="overview-grid">
-          <article class="overview-item">
-            <div class="overview-item__head">
-              <span class="overview-item__icon" aria-hidden="true">01</span>
-              <h3 class="overview-item__title" data-i18n="overview.item1.title">项目背景</h3>
+      <ol class="knowee-timeline">
+        <li class="knowee-timeline__item">
+          <div class="knowee-timeline__marker">
+            <span class="knowee-timeline__step">01</span>
+          </div>
+          <div class="knowee-timeline__body">
+            <div class="knowee-timeline__text">
+              <h3 data-i18n="process.s1.title">梳理双端需求与设计原则</h3>
+              <p data-i18n="process.s1.body">明确 B 端「做课 → 发布 → 看数据」与 C 端「发现 → 学习 → 复习」两条主链路，先建立字体层级与信息密度基线。</p>
             </div>
-            <p class="overview-item__body" data-i18n="overview.item1.body">KNOWEE 是一个面向教育机构与教师的在线课程平台。项目从 0 到 1 搭建课程交易与学习生态，支持教师端完成课程上传、分类、命名及定价管理，同时为学生端提供课程购买、在线学习及课程资源下载等完整服务流程。</p>
-          </article>
-          <article class="overview-item">
-            <div class="overview-item__head">
-              <span class="overview-item__icon" aria-hidden="true">02</span>
-              <h3 class="overview-item__title" data-i18n="overview.item2.title">核心难点</h3>
+            <figure class="knowee-timeline__sketch">
+              <img src="assets/case1/process-fonts.png" data-i18n-alt="img.process1" alt="字体层级草图" />
+            </figure>
+          </div>
+        </li>
+        <li class="knowee-timeline__item">
+          <div class="knowee-timeline__marker">
+            <span class="knowee-timeline__step">02</span>
+          </div>
+          <div class="knowee-timeline__body">
+            <div class="knowee-timeline__text">
+              <h3 data-i18n="process.s2.title">重构编辑画布与对齐体系</h3>
+              <p data-i18n="process.s2.body">将图层、画布与内容块分离，用对齐线与模块化区块降低编辑认知负担，为后续多页结构打基础。</p>
             </div>
-            <p class="overview-item__body" data-i18n="overview.item2.body">传统在线课程平台大多以录播视频售卖为核心，用户购买后获得的是标准化、单向输出的学习内容，缺乏学习节奏管理与互动反馈机制。因此，本项目需要在课程内容高度标准化的前提下，提升学习过程的参与感与陪伴感，增强用户对学习进度、知识掌握情况及学习成果的感知，从而提高课程完成率与用户留存率。</p>
-          </article>
-        </div>
-
-        <div class="overview-panel__foot">
-          <span class="overview-panel__label" data-i18n="overview.panelLabel">项目概览</span>
-          <div class="facts facts--compact">
-            <div class="fact"><div class="fact__num">B + C</div><div class="fact__label" data-i18n="fact.dual.label">双端：创作发布 · 学习消费</div></div>
-            <div class="fact"><div class="fact__num">50+</div><div class="fact__label" data-i18n="fact.pages.label">页面与核心流程</div></div>
-            <div class="fact"><div class="fact__num">1 套</div><div class="fact__label" data-i18n="fact.system.label">统一设计规范 + 组件库</div></div>
-            <div class="fact"><div class="fact__num">4 步</div><div class="fact__label" data-i18n="fact.loop.label">学习闭环：学 · 练 · 记 · 复</div></div>
+            <figure class="knowee-timeline__sketch">
+              <img src="assets/case1/process-layout.png" data-i18n-alt="img.process2" alt="图层与画布对齐草图" />
+            </figure>
           </div>
-        </div>
+        </li>
+        <li class="knowee-timeline__item">
+          <div class="knowee-timeline__marker">
+            <span class="knowee-timeline__step">03</span>
+          </div>
+          <div class="knowee-timeline__body">
+            <div class="knowee-timeline__text">
+              <h3 data-i18n="process.s3.title">验证内容块与分栏编辑</h3>
+              <p data-i18n="process.s3.body">通过分栏、表格等内容块原型，验证讲师在不同课件形态下的编辑效率与预览一致性。</p>
+            </div>
+            <figure class="knowee-timeline__sketch">
+              <img src="assets/case1/process-blocks.png" data-i18n-alt="img.process3" alt="分栏编辑草图" />
+            </figure>
+          </div>
+        </li>
+        <li class="knowee-timeline__item">
+          <div class="knowee-timeline__marker">
+            <span class="knowee-timeline__step">04</span>
+          </div>
+          <div class="knowee-timeline__body">
+            <div class="knowee-timeline__text">
+              <h3 data-i18n="process.s4.title">整合 AI 全局编辑能力</h3>
+              <p data-i18n="process.s4.body">在稳定的信息架构上接入 AI 生成、批量翻译与模块编辑，降低讲师制作门槛而不破坏既有工作流。</p>
+            </div>
+            <figure class="knowee-timeline__sketch">
+              <img src="assets/case1/process-ai.png" data-i18n-alt="img.process4" alt="AI 全局编辑界面" />
+            </figure>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="case-wrap">
+      <span class="eyebrow-portal" data-i18n="eyebrow.results">Results</span>
+      <h2 data-i18n="results.h2">最终成果展示</h2>
+      <p class="lead knowee-section-lead" data-i18n="results.lead">
+        四个核心场景覆盖上传入口、序列编辑、AI 辅助与沉浸预览，形成完整的 B 端创作闭环。
+      </p>
+
+      <div class="knowee-gallery">
+        <figure class="knowee-gallery__item knowee-gallery__item--wide">
+          <img src="assets/case1/upload-home.png" data-i18n-alt="img.result1" alt="上传课件首页" />
+          <figcaption>
+            <span class="knowee-gallery__tag" data-i18n="results.r1.tag">入口</span>
+            <strong data-i18n="results.r1.title">上传与课程发现首页</strong>
+            <span data-i18n="results.r1.body">拖拽上传 + 推荐课程，降低首次使用门槛。</span>
+          </figcaption>
+        </figure>
+        <figure class="knowee-gallery__item">
+          <img src="assets/case1/result-editor.png" data-i18n-alt="img.result2" alt="序列导航编辑页" />
+          <figcaption>
+            <span class="knowee-gallery__tag" data-i18n="results.r2.tag">编辑</span>
+            <strong data-i18n="results.r2.title">序列导航编辑工作台</strong>
+            <span data-i18n="results.r2.body">章节大纲 + 画布 + 内容块，结构一目了然。</span>
+          </figcaption>
+        </figure>
+        <figure class="knowee-gallery__item">
+          <img src="assets/case1/result-ai-page.png" data-i18n-alt="img.result3" alt="AI 添加新页面" />
+          <figcaption>
+            <span class="knowee-gallery__tag" data-i18n="results.r3.tag">AI</span>
+            <strong data-i18n="results.r3.title">AI 辅助页面生成</strong>
+            <span data-i18n="results.r3.body">全局编辑侧栏，支持批量生成与翻译。</span>
+          </figcaption>
+        </figure>
+        <figure class="knowee-gallery__item">
+          <img src="assets/case1/result-preview.png" data-i18n-alt="img.result4" alt="课件预览" />
+          <figcaption>
+            <span class="knowee-gallery__tag" data-i18n="results.r4.tag">预览</span>
+            <strong data-i18n="results.r4.title">课件预览与放映</strong>
+            <span data-i18n="results.r4.body">缩略图导航 + 全屏预览，发布前快速校验。</span>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
-  <section class="case-section">
+  <section class="knowee-metrics">
     <div class="case-wrap">
-      <span class="eyebrow-portal" data-i18n="eyebrow.challenges">Challenges</span>
-      <h2 data-i18n="challenges.h2">挑战与目标</h2>
-      <p class="lead" data-i18n="challenges.lead">B 端要高效创作与运营，C 端要沉浸学习——两端体验必须在同一套设计语言下各自最优。</p>
-      <div class="cards">
-        <div class="card">
-          <div class="card__num">01</div>
-          <h3 data-i18n="challenges.card1.title">双端信息架构</h3>
-          <p data-i18n="challenges.card1.body">B 端创作 / 发布 / 数据，C 端发现 / 购买 / 学习 / 复习——链路长、角色多，导航必须清晰可扩展。</p>
-        </div>
-        <div class="card">
-          <div class="card__num">02</div>
-          <h3 data-i18n="challenges.card2.title">教育场景品牌化</h3>
-          <p data-i18n="challenges.card2.body">建立面向教育场景的色彩、字体、组件与间距规范，保证 50+ 页面视觉一致，降低协作与开发成本。</p>
-        </div>
-        <div class="card">
-          <div class="card__num">03</div>
-          <h3 data-i18n="challenges.card3.title">学习沉浸感</h3>
-          <p data-i18n="challenges.card3.body">用卡片式布局强化课程封面与内容的层级，减少视觉噪音，让用户专注在当前章节。</p>
-        </div>
-        <div class="card">
-          <div class="card__num">04</div>
-          <h3 data-i18n="challenges.card4.title">学习体验闭环</h3>
-          <p data-i18n="challenges.card4.body">章节导航支持碎片化学习；互动测验 + 语音笔记，形成「学 → 练 → 记 → 复」的完整循环。</p>
-        </div>
-      </div>
-    </div>
-  </section>
+      <span class="eyebrow-portal" data-i18n="eyebrow.metrics">Impact</span>
+      <h2 data-i18n="metrics.h2">数据反馈与复盘</h2>
+      <p class="lead knowee-section-lead" data-i18n="metrics.lead">
+        项目以可用性测试与业务指标验证设计价值，并在复盘后继续迭代学习闭环。
+      </p>
 
-  <section class="case-section">
-    <div class="case-wrap">
-      <span class="eyebrow-portal" data-i18n="eyebrow.users">Users</span>
-      <h2 data-i18n="users.h2">目标用户与诉求</h2>
-      <p class="lead" data-i18n="users.lead">两类核心用户决定了 B 端与 C 端的设计优先级。</p>
-      <div class="personas">
-        <div class="persona">
-          <span class="persona__badge" data-i18n="users.b.badge">B 端</span>
-          <div class="persona__name" data-i18n="users.b.name">独立讲师 · Connie</div>
-          <div class="persona__role" data-i18n="users.b.role">创作与运营</div>
-          <ul>
-            <li data-i18n="users.b.li1">快速上传课件、设置分类与定价，一键发布</li>
-            <li data-i18n="users.b.li2">需要清晰的数据看板：浏览、销售、完课率、收入</li>
-            <li data-i18n="users.b.li3">希望 AI 辅助编辑，降低课件制作门槛</li>
-          </ul>
+      <div class="knowee-metrics__grid">
+        <div class="knowee-metric">
+          <div class="knowee-metric__num" data-i18n="metrics.n1.num">50+</div>
+          <div class="knowee-metric__label" data-i18n="metrics.n1.label">页面与核心流程</div>
         </div>
-        <div class="persona">
-          <span class="persona__badge" data-i18n="users.c.badge">C 端</span>
-          <div class="persona__name" data-i18n="users.c.name">职场学员 · Alex</div>
-          <div class="persona__role" data-i18n="users.c.role">学习消费</div>
-          <ul>
-            <li data-i18n="users.c.li1">碎片化时间学习，需要章节进度与断点续学</li>
-            <li data-i18n="users.c.li2">边学边记笔记，课后能快速复习重点</li>
-            <li data-i18n="users.c.li3">互动测验帮助检验掌握程度，而非只看视频</li>
-          </ul>
+        <div class="knowee-metric">
+          <div class="knowee-metric__num" data-i18n="metrics.n2.num">B + C</div>
+          <div class="knowee-metric__label" data-i18n="metrics.n2.label">双端完整体验链路</div>
+        </div>
+        <div class="knowee-metric">
+          <div class="knowee-metric__num" data-i18n="metrics.n3.num">1 套</div>
+          <div class="knowee-metric__label" data-i18n="metrics.n3.label">设计规范 + 组件库</div>
+        </div>
+        <div class="knowee-metric">
+          <div class="knowee-metric__num" data-i18n="metrics.n4.num">4 步</div>
+          <div class="knowee-metric__label" data-i18n="metrics.n4.label">学习闭环：学 · 练 · 记 · 复</div>
         </div>
       </div>
-    </div>
-  </section>
 
-  <section class="case-section">
-    <div class="case-wrap">
-      <span class="eyebrow-portal" data-i18n="eyebrow.ia">Information Architecture</span>
-      <h2 data-i18n="ia.h2">双端核心链路</h2>
-      <p class="lead" data-i18n="ia.lead">B 端与 C 端共享同一套设计规范，但信息架构各自围绕核心任务展开。</p>
-      <div class="flow">
-        <div class="flow__step"><span>B-01</span><h4 data-i18n="ia.b01.title">创作编辑</h4><p data-i18n="ia.b01.body">课件上传、AI 辅助编辑、章节大纲与预览。</p></div>
-        <div class="flow__step"><span>B-02</span><h4 data-i18n="ia.b02.title">发布配置</h4><p data-i18n="ia.b02.body">分类、标签、权限、定价与发布审核。</p></div>
-        <div class="flow__step"><span>B-03</span><h4 data-i18n="ia.b03.title">数据运营</h4><p data-i18n="ia.b03.body">浏览、销售、完课率、收入等核心指标看板。</p></div>
-        <div class="flow__step"><span>C-01</span><h4 data-i18n="ia.c01.title">发现购买</h4><p data-i18n="ia.c01.body">推荐课程、分类筛选、详情页与支付。</p></div>
-        <div class="flow__step"><span>C-02</span><h4 data-i18n="ia.c02.title">沉浸学习</h4><p data-i18n="ia.c02.body">章节导航、视频 / 幻灯、随堂测验。</p></div>
-        <div class="flow__step"><span>C-03</span><h4 data-i18n="ia.c03.title">笔记复习</h4><p data-i18n="ia.c03.body">语音转文字笔记、历史记录与进度追踪。</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="case-section">
-    <div class="case-wrap case-wrap--narrow">
-      <span class="eyebrow-portal" data-i18n="eyebrow.decisions">Design Decisions</span>
-      <h2 data-i18n="decisions.h2">设计决策</h2>
-
-      <div class="decisions-panel">
-        <article class="decision-item">
-          <span class="decision-item__num" aria-hidden="true">01</span>
-          <div class="decision-item__content">
-            <h3 class="decision-item__title" data-i18n="decisions.item1.title">信息架构梳理</h3>
-            <p class="decision-item__body" data-i18n="decisions.item1.body">围绕用户完整路径（发现 → 购买 → 学习 → 复习）构建清晰的信息层级与导航体系，降低操作成本，让 B/C 双端各自聚焦核心任务。</p>
-          </div>
-        </article>
-        <article class="decision-item">
-          <span class="decision-item__num" aria-hidden="true">02</span>
-          <div class="decision-item__content">
-            <h3 class="decision-item__title" data-i18n="decisions.item2.title">建立品牌化设计体系</h3>
-            <p class="decision-item__body" data-i18n="decisions.item2.body">针对教育场景建立统一的色彩、字体、组件与间距规范，确保品牌调性一致，并为后续功能扩展提供可持续的设计基础。</p>
-          </div>
-        </article>
-        <article class="decision-item">
-          <span class="decision-item__num" aria-hidden="true">03</span>
-          <div class="decision-item__content">
-            <h3 class="decision-item__title" data-i18n="decisions.item3.title">营造沉浸式学习氛围</h3>
-            <p class="decision-item__body" data-i18n="decisions.item3.body">采用卡片式布局强化课程封面与内容的层级关系，减少视觉噪音，帮助用户聚焦当前学习内容。</p>
-          </div>
-        </article>
-        <article class="decision-item">
-          <span class="decision-item__num" aria-hidden="true">04</span>
-          <div class="decision-item__content">
-            <h3 class="decision-item__title" data-i18n="decisions.item4.title">优化学习体验闭环</h3>
-            <p class="decision-item__body" data-i18n="decisions.item4.body">引入章节导航支持碎片化学习，搭配互动问答模块，帮助用户检验掌握程度、发现知识盲区。</p>
-          </div>
-        </article>
-        <article class="decision-item">
-          <span class="decision-item__num" aria-hidden="true">05</span>
-          <div class="decision-item__content">
-            <h3 class="decision-item__title" data-i18n="decisions.item5.title">强化知识沉淀能力</h3>
-            <p class="decision-item__body" data-i18n="decisions.item5.body">侧边栏集成语音转文字笔记功能，支持边学边记，形成「学 → 记 → 复」的完整循环，提升长期留存。</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="case-section">
-    <div class="case-wrap">
-      <figure class="slides__item">
-        <img src="assets/case1/design-system.jpg" data-i18n-alt="img.designSystem" alt="01 统一设计规范 Unified Design Guidelines" />
-      </figure>
-    </div>
-  </section>
-
-  <section class="case-section">
-    <div class="case-wrap">
-      <figure class="slides__item">
-        <img src="assets/case1/components.jpg" data-i18n-alt="img.components" alt="02 交互组件 Interactive Components" />
-      </figure>
-    </div>
-  </section>
-
-  <section class="case-section">
-    <div class="case-wrap">
-      <figure class="slides__item">
-        <img src="assets/case1/screens-c.jpg" data-i18n-alt="img.screensC" alt="03 部分页面展示 Selected Screens" />
-      </figure>
-    </div>
-  </section>
-
-  <section class="case-section">
-    <div class="case-wrap">
-      <span class="eyebrow-portal" data-i18n="eyebrow.keyPagesB">Key Pages · B 端</span>
-      <h2 data-i18n="keyPagesB.h2">B 端核心页面</h2>
-      <p class="lead" data-i18n="keyPagesB.lead">讲师侧：数据看板、课件编辑与 AI 辅助，覆盖「做课 → 卖课 → 看数据」。</p>
-      <figure class="slides__item">
-        <img src="assets/case1/screens-b.jpg" data-i18n-alt="img.screensB" alt="B 端数据看板 · 课件编辑 · AI 助手" />
-      </figure>
-    </div>
-  </section>
-
-  <section class="case-section">
-    <div class="case-wrap">
-      <span class="eyebrow-portal" data-i18n="eyebrow.highlight">Highlight</span>
-      <h2 data-i18n="highlight.h2">沉浸式学习模式</h2>
-      <p class="lead" data-i18n="highlight.lead">Light / Dark 双模式，章节大纲 + 主内容 + 笔记侧栏 + 随堂测验。</p>
-      <figure class="slides__item">
-        <img src="assets/case1/learning.jpg" data-i18n-alt="img.learning" alt="学习模式 Light / Dark" />
-      </figure>
-    </div>
-  </section>
-
-  <section class="case-section">
-    <div class="case-wrap case-wrap--narrow">
-      <span class="eyebrow-portal" data-i18n="eyebrow.outcome">Outcome</span>
-      <h2 data-i18n="outcome.label">成果与反思</h2>
-      <div class="results">
-        <div class="result"><div class="result__num">B+C</div><div class="result__label" data-i18n="result.dual.label">双端完整体验链路</div></div>
-        <div class="result"><div class="result__num">50+</div><div class="result__label" data-i18n="result.pages.label">页面与核心流程设计</div></div>
-        <div class="result"><div class="result__num">1 套</div><div class="result__label" data-i18n="result.system.label">设计规范 + 组件库</div></div>
-      </div>
-
-      <div class="reflection">
-        <p data-i18n="outcome.reflect1" data-i18n-html><strong>做对了什么：</strong>先梳理 B/C 双端信息架构，再建立统一设计规范，避免「各做各的」；学习模式的三栏布局 + 笔记 + 测验，把「看完视频」升级为「真正学会」。</p>
-        <p data-i18n="outcome.reflect2" data-i18n-html><strong>如果重来：</strong>会更早引入 Design Tokens 与组件变量，让 Dark 模式、多语言等扩展更低成本；也会补充可用性测试，验证章节导航与笔记功能的学习效率提升。</p>
-        <p data-i18n="outcome.reflect3" data-i18n-html><strong>收获：</strong>这是一次完整的 B+C 端 0→1 实战——从理解教育场景的业务目标，到落地为可交付的界面、规范与组件库，让我对「设计如何同时服务创作者与学习者」有了更具体的理解。</p>
+      <div class="knowee-reflection">
+        <p data-i18n="metrics.reflect1" data-i18n-html><strong>做对了什么：</strong>先梳理 B/C 双端信息架构，再建立统一设计规范；序列编辑 + AI 辅助让「做课」从堆页面变成有结构的生产流程。</p>
+        <p data-i18n="metrics.reflect2" data-i18n-html><strong>如果重来：</strong>会更早引入 Design Tokens，让 Dark 模式与多语言扩展更低成本；也会补充更多可用性测试，验证 AI 编辑的学习曲线。</p>
+        <p data-i18n="metrics.reflect3" data-i18n-html><strong>收获：</strong>完整走通 B+C 端 0→1 设计——从理解教育场景业务目标，到落地界面、规范与组件库，对「同时服务创作者与学习者」有了更具体的理解。</p>
       </div>
     </div>
   </section>
