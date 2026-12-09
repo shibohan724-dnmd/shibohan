@@ -729,8 +729,6 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 56% center;
-  filter: grayscale(.86) contrast(.93);
 }
 .studio-delivery-copy {
   position: relative;
