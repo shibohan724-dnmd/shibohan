@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, follow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oz Puffify — Returns & Refunds Policy</title>
+  <style>
+    :root{
+      --paper:#f3f0e7;
+      --paper-2:#fffdf6;
+      --ink:#0b0b0d;
+      --purple:#6d22ff;
+      --lime:#c8ff00;
+      --muted:#6e6b67;
+      --kraft:#d8aa68;
+      --max:1360px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+    body{
+      background-image:
+        radial-gradient(circle at 20% 10%,rgba(0,0,0,.025) 0 1px,transparent 1.4px),
+        radial-gradient(circle at 80% 60%,rgba(109,34,255,.025) 0 1px,transparent 1.5px);
+      background-size:13px 13px,17px 17px;
+    }
+    h1,h2,h3,p{margin-top:0}
+    .display{font-family:Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;letter-spacing:.01em;text-transform:uppercase}
+    .nav-shell{height:96px;position:relative;z-index:10;background:#fffdf8}
+    .nav-shell::after{content:"";position:absolute;left:0;right:0;bottom:-23px;height:42px;background:url("../assets/nav-white-torn-paper-1920x80-final.png") center bottom/100% 80px no-repeat;pointer-events:none}
+    .nav{height:84px;max-width:var(--max);margin:auto;display:flex;align-items:center;gap:48px;padding:0 12px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:21px;white-space:nowrap}
+    .brand img{width:48px;height:48px;object-fit:contain}
+    .nav-links{display:flex;gap:42px;align-items:center;margin-left:auto;font-family:Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;font-size:17px;letter-spacing:.02em}
+    .nav-links span{white-space:nowrap}
+    .cart{width:44px;height:44px;border:2px solid #111;display:grid;place-items:center;font-size:21px;transform:rotate(-2deg)}
+
+    .hero{height:500px;position:relative;overflow:hidden;background:#0b0b0d url("../assets/black-crumpled-paper-texture-1920x600.png") center/cover no-repeat;color:white}
+    .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(95deg,rgba(0,0,0,.15),rgba(0,0,0,.56) 58%,rgba(109,34,255,.16));mix-blend-mode:screen}
+    .hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:56px;background:var(--paper);clip-path:polygon(0 70%,3% 60%,7% 73%,12% 54%,18% 72%,24% 62%,30% 78%,37% 55%,44% 73%,51% 57%,58% 77%,65% 61%,71% 71%,77% 54%,83% 76%,89% 61%,95% 72%,100% 55%,100% 100%,0 100%)}
+    .hero-inner{position:relative;z-index:2;max-width:var(--max);height:100%;margin:auto;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;padding:20px 16px 45px}
+    .eyebrow{display:inline-block;background:var(--lime);color:#0b0b0d;padding:9px 16px 7px;font-weight:900;font-size:15px;transform:rotate(-2deg);margin-bottom:22px}
+    .hero h1{font-size:92px;line-height:.89;margin:0;max-width:790px;text-shadow:7px 7px 0 var(--purple)}
+    .hero .scribble{font-family:"Marker Felt","Comic Sans MS",cursive;font-size:37px;color:var(--lime);transform:rotate(-5deg);display:inline-block;margin:18px 0 0 390px;text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:7px}
+    .hero-art{position:relative;height:390px;display:grid;place-items:center}
+    .hero-art img{width:590px;max-height:385px;object-fit:contain;filter:drop-shadow(20px 22px 0 rgba(109,34,255,.45));transform:rotate(3deg)}
+    .return-loop{position:absolute;right:18px;top:22px;width:108px;height:108px;border:10px solid var(--lime);border-left-color:transparent;border-radius:50%;transform:rotate(-22deg)}
+    .return-loop::after{content:"";position:absolute;left:-12px;top:58px;border-width:18px 28px 18px 0;border-style:solid;border-color:transparent var(--lime) transparent transparent;transform:rotate(-20deg)}
+    .updated{position:absolute;right:26px;bottom:12px;background:var(--paper-2);color:var(--ink);padding:14px 18px;border:3px solid var(--ink);font-size:13px;font-weight:900;transform:rotate(2deg);box-shadow:7px 7px 0 var(--purple)}
+
+    .intro-wrap{max-width:var(--max);margin:30px auto 70px;padding:0 16px}
+    .intro-paper{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;background:var(--paper-2);border:2px solid #111;padding:40px 46px;box-shadow:14px 15px 0 rgba(11,11,13,.12);clip-path:polygon(0 2%,5% 0,12% 2%,20% 0,27% 2%,35% 0,43% 1%,51% 0,60% 2%,69% 0,78% 2%,87% 0,94% 2%,100% 0,100% 97%,94% 100%,87% 98%,79% 100%,70% 98%,62% 100%,54% 98%,45% 100%,36% 98%,27% 100%,18% 98%,9% 100%,0 98%)}
+    .intro-copy{font-size:24px;line-height:1.45;font-weight:700}
+    .intro-copy p:last-child{margin-bottom:0;color:var(--muted);font-size:19px;font-weight:500}
+    .quick-links{border-left:5px solid var(--purple);padding-left:30px;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;align-content:center}
+    .quick-links b{grid-column:1/-1;font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+    .quick-links a{color:var(--ink);font-size:14px;font-weight:800;text-decoration:none;border-bottom:1px solid #aaa;padding:7px 0}
+
+    .page{max-width:var(--max);margin:0 auto;padding:0 16px 120px}
+    .chapter{position:relative;margin:0 0 92px}
+    .chapter-head{display:flex;align-items:flex-end;gap:22px;margin-bottom:34px;border-bottom:5px solid var(--ink);padding-bottom:14px}
+    .chapter-no{font:76px/.75 Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;color:var(--purple)}
+    .chapter h2{font:52px/.92 Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;text-transform:uppercase;margin:0}
+    .chapter-note{margin-left:auto;font-family:"Marker Felt","Comic Sans MS",cursive;color:var(--purple);font-size:24px;transform:rotate(-4deg)}
+    .policy{position:relative;background:var(--paper-2);border:2px solid var(--ink);padding:32px 34px;margin:0 0 22px;box-shadow:8px 9px 0 rgba(11,11,13,.09)}
+    .policy::before{content:attr(data-num);position:absolute;right:18px;top:5px;font:86px/1 Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;color:rgba(109,34,255,.10)}
+    .policy h3{font:31px/1 Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;text-transform:uppercase;margin-bottom:18px;padding-right:90px}
+    .policy p,.policy li{font-size:18px;line-height:1.55}
+    .policy p:last-child{margin-bottom:0}
+    .policy ul{margin:12px 0 20px;padding-left:24px}
+    .policy li{margin:6px 0;padding-left:5px}
+    .legal{background:var(--lime);box-shadow:11px 12px 0 var(--ink);transform:rotate(-.35deg);padding:38px 40px}
+    .legal::before{color:rgba(11,11,13,.09)}
+    .legal strong{background:#0b0b0d;color:white;padding:4px 7px}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+    .scenario-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .scenario-grid .policy{margin:0;min-height:100%}
+    .scenario-grid .policy:nth-child(2){background:#eee5ff;transform:translateY(20px) rotate(.35deg)}
+    .scenario-grid .policy:nth-child(3){background:#111;color:white;transform:translateY(-12px) rotate(-.3deg)}
+    .scenario-grid .policy:nth-child(3)::before{color:rgba(200,255,0,.15)}
+    .scenario-grid .policy:nth-child(3) h3{color:var(--lime)}
+    .steps{counter-reset:step;list-style:none!important;padding:0!important;margin:18px 0!important}
+    .steps li{counter-increment:step;display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:start;margin:12px 0!important;padding:0!important}
+    .steps li::before{content:counter(step);width:32px;height:32px;background:var(--purple);color:white;display:grid;place-items:center;font-weight:900;transform:rotate(-4deg)}
+    .process-wrap{background:#111;color:#fff;padding:52px;position:relative;box-shadow:14px 14px 0 var(--purple);clip-path:polygon(0 1%,4% 0,9% 1%,15% 0,21% 1%,29% 0,36% 1%,43% 0,50% 1%,58% 0,66% 1%,73% 0,80% 1%,88% 0,94% 1%,100% 0,100% 99%,94% 98%,88% 100%,80% 98%,73% 100%,66% 98%,59% 100%,51% 98%,44% 100%,36% 98%,29% 100%,21% 98%,14% 100%,7% 98%,0 100%)}
+    .process-wrap .policy{background:#1b1b1f;color:#fff;border-color:#fff;box-shadow:none}
+    .process-wrap .policy h3{color:var(--lime)}
+    .email{display:inline-block;color:var(--lime);font-weight:900;font-size:26px;border-bottom:3px solid var(--purple);padding-bottom:4px}
+    .warning{background:var(--lime);color:#111;border:3px solid #111;padding:18px 22px;font-size:18px;font-weight:900;margin-top:20px;transform:rotate(-.6deg);box-shadow:7px 7px 0 var(--purple)}
+    .refund-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .refund-grid .policy{margin:0}
+    .refund-grid .policy:nth-child(2){background:#eee5ff}
+    .refund-grid .policy:nth-child(3){background:#e8ffc2}
+    .contact-section{margin-top:80px;background:var(--purple);color:white;padding:70px 0 80px;position:relative;overflow:hidden}
+    .contact-section::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.16) 0 2px,transparent 2.5px);background-size:19px 19px;opacity:.35}
+    .contact-section::after{content:"NEED A HAND?";position:absolute;right:-25px;top:35px;font:150px/1 Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;color:rgba(255,255,255,.08);transform:rotate(-4deg)}
+    .contact-inner{position:relative;z-index:1;max-width:var(--max);margin:auto;padding:0 16px;display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:center}
+    .contact-inner h2{font:73px/.92 Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;text-transform:uppercase;margin:0 0 16px}
+    .contact-inner .hand{font-family:"Marker Felt","Comic Sans MS",cursive;color:var(--lime);font-size:30px;transform:rotate(-3deg);display:inline-block}
+    .contact-card{background:var(--paper-2);color:#111;border:3px solid #111;padding:34px 38px;box-shadow:14px 14px 0 #111;transform:rotate(.4deg)}
+    .contact-card h3{font:30px/1 Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;text-transform:uppercase;margin-bottom:22px}
+    .contact-row{display:grid;grid-template-columns:155px 1fr;gap:20px;padding:14px 0;border-top:1px solid #bcb8ad;font-size:18px}
+    .contact-row b{text-transform:uppercase;font-size:14px;letter-spacing:.06em}
+    .footer{background:#0b0b0d;color:#fff;padding:58px 0 70px}
+    .footer-inner{max-width:var(--max);margin:auto;padding:0 16px;display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:80px;align-items:start}
+    .footer-brand{font:34px/1 Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;text-transform:uppercase}
+    .footer p{color:#bbb;font-size:14px;line-height:1.6}
+    .footer-links{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;font-size:14px;font-weight:800;text-transform:uppercase}
+    .footer-badge{color:var(--lime);font-weight:900;border:2px solid var(--lime);padding:16px 18px;transform:rotate(-2deg);text-align:center}
+  </style>
+</head>
+<body>
+  <header class="nav-shell">
+    <div class="nav">
+      <div class="brand"><img src="../assets/op-logo-circular-oz-puffify-01.png" alt=""><span>Oz Puffify</span></div>
+      <div class="nav-links"><span>SHOP⌄</span><span>FLASH SALES</span><span>ABOUT US</span><span>CONTACT US</span><span>BLOG</span><span>FAQ</span><span>LOGIN⌄</span><span class="cart">♧</span></div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">CUSTOMER CARE / POLICY 02</span>
+        <h1 class="display">RETURNS &amp;<br>REFUNDS POLICY</h1>
+        <span class="scribble">we'll help sort it out ↗</span>
+      </div>
+      <div class="hero-art">
+        <div class="return-loop"></div>
+        <img src="../assets/oz-puffify-parcel-transparent.png" alt="Oz Puffify parcel illustration">
+        <div class="updated">LAST UPDATED&nbsp;&nbsp; 22 OCTOBER 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="intro-wrap">
+    <div class="intro-paper">
+      <div class="intro-copy">
+        <p>At Oz Puffify, we want every order to arrive as expected. If something isn't right, don't worry! Our friendly team is here to help sort things out.</p>
+        <p>This policy explains how we handle returns, refunds, damaged products and missing deliveries.</p>
+      </div>
+      <nav class="quick-links">
+        <b>Jump to a section</b>
+        <a href="#rights">01 — Your rights</a><a href="#change">02 — Change of mind</a>
+        <a href="#faulty">03 — Faulty or damaged</a><a href="#wrong">04 — Wrong product</a>
+        <a href="#missing">05 — Missing order</a><a href="#request">06 — Request help</a>
+        <a href="#shipping">07 — Return shipping</a><a href="#refund-time">08 — Refund timing</a>
+        <a href="#refund-method">09 — Refund method</a><a href="#declined">10 — Declined request</a>
+        <a href="#support">11 — Contact support</a>
+      </nav>
+    </div>
+  </section>
+
+  <main class="page">
+    <section class="chapter">
+      <div class="chapter-head"><span class="chapter-no">A</span><h2>YOUR RIGHTS &amp; ELIGIBILITY</h2><span class="chapter-note">before you send it back</span></div>
+      <article class="policy legal" id="rights" data-num="01">
+        <h3>1. Your Rights Under Australian Consumer Law</h3>
+        <p>All eligible purchases are covered by consumer guarantees under Australian Consumer Law.</p>
+        <p>If a product has a major problem, you may be entitled to choose a refund or replacement.</p>
+        <p>For minor problems, we may be able to repair the product or provide another appropriate solution.</p>
+        <p><strong>Nothing in this policy limits your rights under Australian Consumer Law.</strong></p>
+      </article>
+      <article class="policy" id="change" data-num="02">
+        <h3>2. Change-of-Mind Returns</h3>
+        <p>We do not generally accept returns or exchanges simply because you've changed your mind, ordered the wrong item or no longer want the product.</p>
+        <p>Please check your order carefully before completing checkout.</p>
+        <p>This does not affect your rights if a product is faulty, damaged, unsafe or not as described.</p>
+      </article>
+    </section>
+
+    <section class="chapter">
+      <div class="chapter-head"><span class="chapter-no">B</span><h2>WHAT WENT WRONG?</h2><span class="chapter-note">pick the situation that fits</span></div>
+      <div class="scenario-grid">
+        <article class="policy" id="faulty" data-num="03">
+          <h3>3. Faulty or Damaged Products</h3>
+          <p>Received something that isn't working properly or arrived damaged? We're sorry about that!</p>
+          <p>Please contact our team at <strong>support@ozpuffify.com</strong> with:</p>
+          <ul><li>Your order number</li><li>A short description of the problem</li><li>Clear photos or videos showing the issue, where possible</li></ul>
+          <p>We'll review the information and help arrange an appropriate solution.</p>
+          <p>Depending on the issue and your rights under Australian Consumer Law, this may include a repair, replacement or refund.</p>
+        </article>
+        <article class="policy" id="wrong" data-num="04">
+          <h3>4. Received the Wrong Product?</h3>
+          <p>If we've accidentally sent you the wrong item, please get in touch with us.</p>
+          <p>Send us your order number and a photo of the product you received.</p>
+          <p>We'll check what happened and arrange an appropriate solution at no additional cost to you.</p>
+        </article>
+        <article class="policy" id="missing" data-num="05">
+          <h3>5. What If My Order Never Arrives?</h3>
+          <p>Haven't received your parcel? No worries, we'll help you look into it!</p>
+          <p>First, check your tracking information and have a quick look around your property in case your parcel was left somewhere safe.</p>
+          <p>If you still can't find it, contact us with your order number and explain what happened.</p>
+          <p>Our team will investigate the delivery with the shipping provider.</p>
+          <p>If your order is confirmed lost or hasn't been delivered, we'll arrange an appropriate solution, which may include a replacement, refund or compensation where applicable.</p>
+          <p><strong>We want to make sure you receive what you've paid for.</strong></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="chapter">
+      <div class="chapter-head"><span class="chapter-no">C</span><h2>REQUEST A RETURN OR REFUND</h2><span class="chapter-note">three easy steps →</span></div>
+      <div class="process-wrap">
+        <div class="two-col">
+          <article class="policy" id="request" data-num="06">
+            <h3>6. How Do I Request a Return or Refund?</h3>
+            <p>Simply email us at <span class="email">support@ozpuffify.com</span> and explain the issue.</p>
+            <p>Please include your order number and any relevant photos or supporting information.</p>
+            <p>Our team will review your request and let you know the next steps.</p>
+            <p>If a return is needed, we'll provide instructions on how to send the item back.</p>
+            <div class="warning">Please don't send products to an address without first contacting us.</div>
+          </article>
+          <article class="policy" id="shipping" data-num="07">
+            <h3>7. Return Shipping Costs</h3>
+            <p>If a product is confirmed to have a problem covered by Australian Consumer Law, we'll reimburse reasonable return shipping costs where required.</p>
+            <p>For products that are large, heavy or difficult to return, we'll arrange collection or cover the return costs as required by law.</p>
+            <ul class="steps"><li>Contact our support team first.</li><li>Wait for return instructions.</li><li>Send the product using the approved method.</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter">
+      <div class="chapter-head"><span class="chapter-no">D</span><h2>REFUND PROCESSING</h2><span class="chapter-note">what happens next?</span></div>
+      <div class="refund-grid">
+        <article class="policy" id="refund-time" data-num="08">
+          <h3>8. How Long Do Refunds Take?</h3>
+          <p>Once your refund has been approved, we'll process it as soon as reasonably possible.</p>
+          <p>The time it takes for the money to reach your account may depend on your bank or payment provider.</p>
+          <p>We'll let you know when your refund has been processed.</p>
+        </article>
+        <article class="policy" id="refund-method" data-num="09">
+          <h3>9. How Will I Receive My Refund?</h3>
+          <p>Approved refunds will generally be returned through your original payment method where possible.</p>
+          <p>If that isn't available, we'll contact you to arrange a suitable alternative.</p>
+          <p><strong>We won't require you to accept store credit instead of a refund when you're legally entitled to a refund.</strong></p>
+        </article>
+        <article class="policy" id="declined" data-num="10">
+          <h3>10. What If My Return Request Is Declined?</h3>
+          <p>If we determine that your request isn't eligible for a return or refund, we'll explain why.</p>
+          <p>You're always welcome to contact us if you have further questions or additional information.</p>
+          <p>We will continue to respect your rights under Australian Consumer Law.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <section class="contact-section" id="support">
+    <div class="contact-inner">
+      <div><h2>11. CONTACT OUR<br>SUPPORT TEAM</h2><span class="hand">Still need a hand? We're always happy to help!</span></div>
+      <div class="contact-card">
+        <h3>Include your order number so we can help you faster.</h3>
+        <div class="contact-row"><b>Business</b><span>Oz Puffify</span></div>
+        <div class="contact-row"><b>Email</b><span><strong>support@ozpuffify.com</strong></span></div>
+        <div class="contact-row"><b>Support Hours</b><span>Monday to Saturday, 10 AM–7 PM AEST.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div><div class="footer-brand">OZ PUFFIFY</div><p>Fast rate express shipping<br>1–3 business days in Australia.</p></div>
+      <div class="footer-links"><span>Home</span><span>IGET One</span><span>Shop</span><span>IGET Bar Pro</span><span>About Us</span><span>ALIBARBAR Ingot</span><span>Contact Us</span><span>Flash Sales</span><span>FAQ</span><span>Blog</span></div>
+      <div class="footer-badge">21+ ONLY · ID VERIFIED AT CHECKOUT</div>
+    </div>
+  </footer>
+</body>
+</html>

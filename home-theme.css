@@ -1,0 +1,223 @@
+/* Homepage and shared review styles, generated from design-tokens.json homeTheme. */
+.home-page.home-hers,
+.journal-page,
+.scenic-footer {
+  --home-paper: var(--color-primary-snow-white);
+  --home-ink: var(--color-primary-seed-green);
+  --home-muted: var(--color-primary-soft-green);
+  --home-stone: var(--home-control-surface);
+  --home-deep: var(--color-primary-seed-green);
+  --home-primary: var(--color-brand-primary);
+  --home-yellow: var(--color-accent-sunflower);
+  --home-line: var(--color-neutral-faded-green-20);
+  --home-photo-grade: saturate(1.07) contrast(1.05) brightness(.99) sepia(.10) hue-rotate(-6deg);
+  --home-product-photo-grade: saturate(.96) contrast(1.02) brightness(1.02);
+  --fill-primary: var(--home-paper);
+  --fill-bright: #ffffff;
+  --fill-secondary: var(--home-surface);
+  --fill-tertiary: var(--home-control-surface);
+  --fill-neutral-medium: var(--home-surface);
+  --text-primary: var(--home-ink);
+  --text-secondary: var(--home-muted);
+  --actions-primary: var(--color-primary-seed-green);
+  --actions-inverse: #ffffff;
+  --fill-brand: var(--home-deep);
+  --fill-brand-subtle: var(--home-muted);
+  --outline-neutral: var(--home-line);
+  --outline-primary: var(--home-ink);
+  --outline-primary-10: var(--color-primary-seed-green-10);
+  --text-inverse-primary: #ffffff;
+  --type-section-size: var(--home-section-size);
+  --type-section-leading: var(--home-section-leading);
+  --type-section-weight: var(--home-section-weight);
+  --type-faq-size: 14px;
+  --display-weight: var(--home-section-weight);
+  --display-tracking: -.02em;
+  --type-card-weight: var(--home-card-weight);
+  --type-compact-weight: var(--type-section-weight);
+  --type-nav-weight: 450;
+  --hero-title-size: var(--home-display-size);
+  --type-display-leading: var(--home-display-leading);
+  --type-display-weight: var(--home-display-weight);
+  --type-display-tracking: -.025em;
+  --button-weight: 500;
+  --section-space: 80px;
+  --home-hero-height: clamp(480px,calc(100svh - var(--home-announcement-space,30px) - 112px),780px);
+  --home-hero-padding: 48px;
+  --home-radius: 4px;
+  --panel-edge: 16px;
+  --home-footer-surface: #29351F;
+  --home-app-surface: #242424;
+  --home-surface: var(--color-neutral-yellowish-white);
+  --home-card-surface: var(--color-primary-white);
+  --home-control-surface: var(--color-neutral-foam-white);
+  --home-reviews-surface: var(--home-control-surface);
+  --home-community-surface: var(--home-paper);
+  --home-inverse-ink: #FFFFFF;
+  --home-inverse-muted: #DDDDDD;
+  --home-focus: var(--home-deep);
+  --sans: "Inter", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif;
+  --mono: var(--sans);
+  --home-display-size: 48px;
+  --home-display-leading: 54px;
+  --home-display-weight: 400;
+  --home-section-size: 28px;
+  --home-section-leading: 36px;
+  --home-section-weight: 400;
+  --home-compact-size: 22px;
+  --home-compact-leading: 30px;
+  --home-card-leading: 26px;
+  --home-card-weight: 450;
+  --home-body-leading: 22px;
+  --home-small-size: 13px;
+  --home-small-leading: 20px;
+  --home-label-leading: 18px;
+  --home-cjk-heading-weight: 400;
+  --type-card-leading: var(--home-card-leading);
+  --type-compact-size: var(--home-compact-size);
+  --type-compact-leading: var(--home-compact-leading);
+  --type-body-leading: var(--home-body-leading);
+  --type-body-weight: 400;
+  --type-body-small-size: var(--home-small-size);
+  --type-body-small-leading: var(--home-small-leading);
+  --type-label-leading: var(--home-label-leading);
+  --type-nav-size: 14px;
+  --type-nav-leading: 20px;
+  --home-radius-panel: var(--home-radius);
+  --home-radius-card: var(--home-radius);
+  --home-radius-product: var(--home-radius);
+  --home-radius-media: var(--spacing-12);
+  --home-radius-small: var(--home-radius);
+  --home-card-padding: 12px;
+  --radius-xl: var(--home-radius-panel);
+  --radius-lg: var(--home-radius-card);
+  --radius-md: var(--home-radius);
+  --radius-sm: var(--home-radius-small);
+  --button-large-font: 14px;
+  --button-large-padding: 24px;
+  --button-medium-font: 13px;
+  --button-medium-padding: 20px;
+  --button-small-font: 13px;
+  --button-small-padding: 16px;
+  --button-icon-height: 44px;
+  --button-radius: var(--size-25000);
+  --button-leading: 18px;
+  --state-layer-outer-focused-fixed: var(--home-focus);
+  --home-flagship-stage-light: #F4F4F4;
+  --home-flagship-stage-mid: #DEDEDE;
+  --home-flagship-stage-paper: #ABABAB;
+  --home-flagship-ink: var(--home-ink);
+  --home-flagship-muted: var(--home-muted);
+  --home-flagship-control: rgba(255,255,255,.24);
+  --home-flagship-line: rgba(0,0,0,.16);
+  --home-flagship-action: var(--home-primary);
+  --home-flagship-action-ink: var(--home-flagship-ink);
+  --home-nav-glass: color-mix(in srgb, var(--home-surface) 54%, transparent);
+  --home-nav-glass-border: rgba(255,255,255,.31);
+  --home-nav-font: 13px;
+}
+.product-page #main {
+  --home-photo-grade: saturate(1.07) contrast(1.05) brightness(.99) sepia(.10) hue-rotate(-6deg);
+  --home-product-photo-grade: saturate(.96) contrast(1.02) brightness(1.02);
+  --type-section-size: var(--home-section-size);
+  --type-section-leading: var(--home-section-leading);
+  --type-section-weight: var(--home-section-weight);
+  --type-faq-size: 14px;
+  --display-weight: var(--home-section-weight);
+  --display-tracking: -.02em;
+  --type-card-weight: var(--home-card-weight);
+  --type-compact-weight: var(--type-section-weight);
+  --home-card-surface: var(--color-primary-white);
+  --home-section-size: 28px;
+  --home-section-leading: 36px;
+  --home-section-weight: 400;
+  --home-compact-size: 22px;
+  --home-compact-leading: 30px;
+  --home-card-leading: 26px;
+  --home-card-weight: 450;
+  --home-body-leading: 22px;
+  --home-small-size: 13px;
+  --home-small-leading: 20px;
+  --home-label-leading: 18px;
+  --type-card-leading: var(--home-card-leading);
+  --type-compact-size: var(--home-compact-size);
+  --type-compact-leading: var(--home-compact-leading);
+  --type-body-leading: var(--home-body-leading);
+  --type-body-weight: 400;
+  --type-body-small-size: var(--home-small-size);
+  --type-body-small-leading: var(--home-small-leading);
+  --type-label-leading: var(--home-label-leading);
+  --home-card-padding: 12px;
+  --button-large-font: 14px;
+  --button-medium-font: 13px;
+  --button-small-font: 13px;
+}
+@media (min-width: 1600px) {
+  .home-page.home-hers,
+  .journal-page,
+  .scenic-footer {
+    --home-display-size: 52px;
+    --home-display-leading: 58px;
+    --home-section-size: 32px;
+    --home-section-leading: 40px;
+  }
+  .product-page #main {
+    --home-section-size: 32px;
+    --home-section-leading: 40px;
+  }
+}
+@media (max-width: 1200px) {
+  .home-page.home-hers,
+  .journal-page,
+  .scenic-footer {
+    --home-display-size: 44px;
+    --home-display-leading: 50px;
+    --home-hero-padding: 36px;
+  }
+}
+@media (max-width: 1000px) {
+  .home-page.home-hers,
+  .journal-page,
+  .scenic-footer {
+    --home-display-size: 40px;
+    --home-display-leading: 46px;
+    --home-hero-padding: 28px;
+    --home-section-size: 28px;
+    --home-section-leading: 36px;
+    --section-space: 64px;
+  }
+  .product-page #main {
+    --home-section-size: 28px;
+    --home-section-leading: 36px;
+  }
+}
+@media (max-width: 760px) {
+  .home-page.home-hers,
+  .journal-page,
+  .scenic-footer {
+    --home-display-size: 34px;
+    --home-display-leading: 40px;
+    --home-section-size: 24px;
+    --home-section-leading: 32px;
+    --home-compact-size: 22px;
+    --home-compact-leading: 30px;
+    --section-space: 48px;
+    --home-hero-padding: 24px;
+    --home-hero-height: clamp(410px,calc(100svh - var(--home-announcement-space,42px) - 144px),650px);
+  }
+  .product-page #main {
+    --home-section-size: 24px;
+    --home-section-leading: 32px;
+    --home-compact-size: 22px;
+    --home-compact-leading: 30px;
+  }
+}
+@media (max-width: 380px) {
+  .home-page.home-hers,
+  .journal-page,
+  .scenic-footer {
+    --home-display-size: 30px;
+    --home-display-leading: 36px;
+    --home-hero-padding: 20px;
+  }
+}

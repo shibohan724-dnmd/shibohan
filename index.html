@@ -1,25 +1,1472 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-    <meta http-equiv="Pragma" content="no-cache" />
-    <meta http-equiv="Expires" content="0" />
-    <title>施博瀚 · 个人作品集</title>
-    <script>
-      try {
-        var l = localStorage.getItem('lithos-locale');
-        document.documentElement.classList.add(l === 'zh' ? 'locale-zh' : 'locale-en');
-      } catch (e) {
-        document.documentElement.classList.add('locale-en');
-      }
-    </script>
-    <script type="module" crossorigin src="/assets/index-F1wBGUjG.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Cl2ypr4V.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oz Puffify · 方案 1</title>
+  <meta name="description" content="Oz Puffify homepage design preview. Compare six design options.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#fcfcf7">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preload" as="font" href="assets/inter-variable.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./seed.css">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./navigation.css">
+  <link rel="stylesheet" href="./home.css">
+  <link rel="stylesheet" href="./home-editorial.css">
+  <link rel="stylesheet" href="./cart.css">
+  <link rel="stylesheet" href="./home-theme.css">
+  <link rel="stylesheet" href="./home-hers.css">
+  <link rel="stylesheet" href="./home-masthead.css">
+  <link rel="stylesheet" href="./home-composition.css">
+  <link rel="stylesheet" href="./scenic-footer.css">
+  <script defer src="./navigation.js"></script>
+  <script defer src="./footer.js"></script>
+  <script defer src="./cart.js"></script>
+  <script defer src="./preview.js"></script>
+  <script defer src="./home-masthead.js"></script>
+  <script defer src="./home-editorial.js"></script>
+  <script defer src="./gift-video.js"></script>
+  <link rel="stylesheet" href="./_forest-home.css">
+  <script defer src="./_forest-photo-viewer.js"></script>
+  <link rel="stylesheet" href="./interaction-colours.css">
+  <link rel="stylesheet" href="./design-preview.css">
+</head>
+<body id="top" class="home-page forest-home home-hers" data-design-plan="1">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="design-preview-bar" aria-labelledby="design-preview-label" lang="zh-Hans">
+    <span id="design-preview-label">设计预览</span>
+    <a href="./index.html" aria-current="page">方案 1</a>
+    <a href="plan-2/index.html">方案 2</a>
+    <a href="plan-3/index.html">方案 3</a>
+    <a href="plan-4/index.html">方案 4</a>
+    <a href="plan-5/index.html">方案 5</a>
+    <a href="plan-6/index.html">方案 6</a>
+  </nav>
+  <aside class="announcement is-static" aria-label="Collection news">
+    <span class="visually-hidden">This website contains information about tobacco and vaping products and is intended for adults aged 18 and over. Fast shipping across Australia.</span>
+    <div class="announcement-window" aria-hidden="true"><div class="announcement-track"><div class="announcement-group"><span>This website contains information about tobacco and vaping products and is intended for adults aged 18 and over. Fast shipping across Australia.</span><span>This website contains information about tobacco and vaping products and is intended for adults aged 18 and over. Fast shipping across Australia.</span></div><div class="announcement-group"><span>This website contains information about tobacco and vaping products and is intended for adults aged 18 and over. Fast shipping across Australia.</span><span>This website contains information about tobacco and vaping products and is intended for adults aged 18 and over. Fast shipping across Australia.</span></div></div></div>
+    <button type="button" class="announcement-toggle motion-toggle" data-pause="Pause announcements" data-play="Play announcements" aria-label="Play announcements" hidden><i aria-hidden="true"></i></button>
+  </aside>
+  <header class="site-header site-navigation home-overlay-navigation" data-home-overlay-nav>
+    <div class="home-header-inner home-inner">
+      <button class="home-menu-trigger header-menu-trigger" type="button" aria-haspopup="dialog" aria-controls="home-menu" aria-expanded="false">Menu</button>
+      <nav class="home-primary-links" aria-label="Main navigation">
+        <a href="#feeders">Shop</a>
+        <a href="#site-account" data-header-dialog="Flash Sales" aria-haspopup="dialog">Flash Sales</a>
+        <a href="#site-footer">About Us</a>
+        <a href="#support">Contact Us</a>
+        <a href="#community">Blog</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <span class="wordmark-dock"><a class="brand-wordmark header-logo" href="#top" aria-label="Home">LOGO</a></span>
+      <div class="header-actions"><div class="header-auth" aria-label="Account"><button type="button" data-header-dialog="Login" aria-controls="site-account" aria-haspopup="dialog">Login</button><button type="button" data-header-dialog="Sign Up" aria-controls="site-account" aria-haspopup="dialog">Sign Up</button></div><div class="header-tools"><button type="button" class="cart-trigger" aria-haspopup="dialog" aria-controls="site-cart" aria-label="Cart" data-label="Cart">
+    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3.8 7.4h16.4l-1.1 13.1H5L3.8 7.4Z"/><path d="M8.7 10V6a3.3 3.3 0 0 1 6.6 0v4"/></svg><span class="cart-count" aria-hidden="true">0</span>
+  </button></div></div>
+    </div>
+  </header>
+  <dialog class="home-menu" id="home-menu" aria-labelledby="home-menu-title">
+    <div class="home-menu-content">
+      <div class="home-menu-heading">
+        <h2 id="home-menu-title">Menu</h2>
+        <form method="dialog"><button class="home-menu-close" aria-label="Close menu">×</button></form>
+      </div>
+      <nav class="forest-overview-links" aria-labelledby="home-menu-title">
+        <ul>
+          <li><a href="#feeders">Shop</a></li>
+          <li><a href="#site-account" data-header-dialog="Flash Sales" aria-haspopup="dialog">Flash Sales</a></li>
+          <li><a href="#site-footer">About Us</a></li>
+          <li><a href="#support">Contact Us</a></li>
+          <li><a href="#community">Blog</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </dialog>
+  <dialog class="account-dialog" id="site-account" aria-labelledby="account-title" aria-describedby="account-message">
+    <div class="account-heading"><h2 id="account-title">My account</h2><form method="dialog"><button class="account-close" aria-label="Close account" autofocus>×</button></form></div>
+    <p id="account-message">Account access will be available once this storefront is connected.</p>
+  </dialog>
+  <main id="main" data-linear-home>
+    <div class="home-chapter"><div class="home-chapter-panel"><section class="home-opening" aria-labelledby="home-title">
+      <div class="home-panel home-hero editorial-hero">
+        <div class="hero-banner">
+          <img class="forest-banner-image" src="./assets/home/iget-hero-dark-rock.png" alt="Three IGET devices above dark volcanic rock" width="1880" height="836" fetchpriority="high">
+        </div>
+        <div class="hero-content">
+          <h1 id="home-title"><span>GOOD</span> <span>FLAVOR</span> <span>BOLDER DAYS.</span></h1>
+          <div class="editorial-hero-details">
+            <div class="forest-hero-actions"><a class="button button-light button-medium" href="#feeders">SHOP NOW</a></div>
+            <p class="hero-intro">Prerium vaping products for a bolder tomorrow.<br>Designed for your lifestyle.</p>
+          </div>
+        </div>
+      </div>
+      <ul class="home-inner trust-inner service-highlights" id="why-zoobuddy" aria-label="Service highlights" role="list">
+        <li class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 20 6v5.2c0 4.3-3.1 7.8-8 10.3-4.9-2.5-8-6-8-10.3V6l8-3.5Z"/><path d="m8.5 11.8 2.3 2.3 4.8-4.8"/></svg>
+          <div><strong>100% Authentic Products</strong><span>Sourced directly from genuine manufacturers.</span></div>
+        </li>
+        <li class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7.5 9-4.8 9 4.8v9l-9 4.8-9-4.8v-9Zm0 0 9 4.8 9-4.8M12 12.3v9m-4.5-16 9 4.8"/></svg>
+          <div><strong>Discreet Packaging</strong><span>Plain, unbranded boxes with total privacy.</span></div>
+        </li>
+        <li class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h11v11H9m6-8h3l3 4v4h-2m-4 0h-2.5M2 10h7m-8 3h6"/><circle cx="7" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></svg>
+          <div><strong>Fast Australia-Wide Post</strong><span>Express tracked delivery dispatched daily.</span></div>
+        </li>
+        <li class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="4.5" width="21" height="15" rx="2.5"/><path d="m4.4 10.2 1.7-1.1v5.8m-1.7 0h3.4"/><ellipse cx="12" cy="10.45" rx="1.65" ry="1.35"/><ellipse cx="12" cy="13.35" rx="1.9" ry="1.55"/><path d="M16.4 12h3.8m-1.9-1.9v3.8"/></svg>
+          <div><strong>18+ Age Verification</strong><span>Strictly for adult smokers &amp; vapers.</span></div>
+        </li>
+      </ul>
+    </section></div></div>
+    <div class="home-chapter"><div class="home-chapter-panel">
+    <section class="lineup-chapter bulk-bundle" id="bulk-bundle" aria-labelledby="bulk-bundle-title">
+      <h2 class="home-inner" id="bulk-bundle-title">Bulk Bundle</h2>
+      <div class="home-inner bulk-bundle-grid">
+        <article class="bulk-bundle-card">
+          <div class="bulk-bundle-product">
+            <span class="bulk-bundle-product-title" aria-hidden="true">IGET ONE BULK</span>
+            <img src="assets/bulk-bundle/iget-one-5-product.png" alt="IGET One Grape Ice packaging" width="1600" height="1600">
+            <div class="bulk-bundle-product-offer" aria-hidden="true">
+              <span>5 PACK</span><strong>$52 <small>EACH</small></strong>
+            </div>
+          </div>
+          <div class="bulk-bundle-copy">
+            <h3>IGET ONE BULK 5 PACK</h3>
+            <p class="bulk-bundle-prices"><del aria-label="Original price $275">$275</del><strong aria-label="Bundle price $260">$260</strong></p>
+            <button class="button button-primary bulk-bundle-cart" type="button" data-add-to-cart="bundle-iget-one-5" aria-label="Add IGET ONE BULK 5 PACK to cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 7.4h16.4l-1.1 13.1H5L3.8 7.4Z"/><path d="M8.7 10V6a3.3 3.3 0 0 1 6.6 0v4"/></svg></button>
+          </div>
+        </article>
+        <article class="bulk-bundle-card">
+          <div class="bulk-bundle-product">
+            <span class="bulk-bundle-product-title" aria-hidden="true">IGET ONE BULK</span>
+            <img src="assets/bulk-bundle/iget-one-10-product.png" alt="IGET One Mountain Spring Mint Ice packaging" width="1600" height="1600">
+            <div class="bulk-bundle-product-offer" aria-hidden="true">
+              <span>10 PACK</span><strong>$50 <small>EACH</small></strong>
+            </div>
+          </div>
+          <div class="bulk-bundle-copy">
+            <h3>IGET ONE BULK 10 PACK</h3>
+            <p class="bulk-bundle-prices"><del aria-label="Original price $550">$550</del><strong aria-label="Bundle price $500">$500</strong></p>
+            <button class="button button-primary bulk-bundle-cart" type="button" data-add-to-cart="bundle-iget-one-10" aria-label="Add IGET ONE BULK 10 PACK to cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 7.4h16.4l-1.1 13.1H5L3.8 7.4Z"/><path d="M8.7 10V6a3.3 3.3 0 0 1 6.6 0v4"/></svg></button>
+          </div>
+        </article>
+        <article class="bulk-bundle-card">
+          <div class="bulk-bundle-product">
+            <span class="bulk-bundle-product-title" aria-hidden="true">IGET BAR PLUS S3 POD</span>
+            <img src="assets/bulk-bundle/iget-bar-plus-s3-5-product.png" alt="IGET Bar Plus S3 Pod · Assorted pods" width="1600" height="1600">
+            <div class="bulk-bundle-product-offer" aria-hidden="true">
+              <span>5 PACK</span><strong>$38 <small>EACH</small></strong>
+            </div>
+          </div>
+          <div class="bulk-bundle-copy">
+            <h3>IGET BAR PLUS S3 POD BULK 5 PACK</h3>
+            <p class="bulk-bundle-prices"><del aria-label="Original price $200">$200</del><strong aria-label="Bundle price $190">$190</strong></p>
+            <button class="button button-primary bulk-bundle-cart" type="button" data-add-to-cart="bundle-iget-bar-plus-s3-5" aria-label="Add IGET BAR PLUS S3 POD BULK 5 PACK to cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 7.4h16.4l-1.1 13.1H5L3.8 7.4Z"/><path d="M8.7 10V6a3.3 3.3 0 0 1 6.6 0v4"/></svg></button>
+          </div>
+        </article>
+        <article class="bulk-bundle-card">
+          <div class="bulk-bundle-product">
+            <span class="bulk-bundle-product-title" aria-hidden="true">IGET BAR PLUS S3 POD</span>
+            <img src="assets/bulk-bundle/iget-bar-plus-s3-10-product.png" alt="IGET Bar Plus S3 Pod · Double Apple" width="1600" height="1600">
+            <div class="bulk-bundle-product-offer" aria-hidden="true">
+              <span>10 PACK</span><strong>$36 <small>EACH</small></strong>
+            </div>
+          </div>
+          <div class="bulk-bundle-copy">
+            <h3>IGET BAR PLUS S3 POD BULK 10 PACK</h3>
+            <p class="bulk-bundle-prices"><del aria-label="Original price $400">$400</del><strong aria-label="Bundle price $360">$360</strong></p>
+            <button class="button button-primary bulk-bundle-cart" type="button" data-add-to-cart="bundle-iget-bar-plus-s3-10" aria-label="Add IGET BAR PLUS S3 POD BULK 10 PACK to cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 7.4h16.4l-1.1 13.1H5L3.8 7.4Z"/><path d="M8.7 10V6a3.3 3.3 0 0 1 6.6 0v4"/></svg></button>
+          </div>
+        </article>
+        <article class="bulk-bundle-card">
+          <div class="bulk-bundle-product">
+            <span class="bulk-bundle-product-title" aria-hidden="true">ALIBARBAR INGOT</span>
+            <img src="assets/bulk-bundle/alibarbar-ingot-5-product.png" alt="Alibarbar Ingot · Strawberry Coconut Watermelon" width="1600" height="1600">
+            <div class="bulk-bundle-product-offer" aria-hidden="true">
+              <span>5 PACK</span><strong>$43 <small>EACH</small></strong>
+            </div>
+          </div>
+          <div class="bulk-bundle-copy">
+            <h3>ALIBARBAR BULK 5 PACK</h3>
+            <p class="bulk-bundle-prices"><del aria-label="Original price $225">$225</del><strong aria-label="Bundle price $215">$215</strong></p>
+            <button class="button button-primary bulk-bundle-cart" type="button" data-add-to-cart="bundle-alibarbar-ingot-5" aria-label="Add ALIBARBAR BULK 5 PACK to cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 7.4h16.4l-1.1 13.1H5L3.8 7.4Z"/><path d="M8.7 10V6a3.3 3.3 0 0 1 6.6 0v4"/></svg></button>
+          </div>
+        </article>
+        <article class="bulk-bundle-card">
+          <div class="bulk-bundle-product">
+            <span class="bulk-bundle-product-title" aria-hidden="true">ALIBARBAR INGOT</span>
+            <img src="assets/bulk-bundle/alibarbar-ingot-10-product.png" alt="Alibarbar Ingot · Strawberry Coconut Watermelon" width="1600" height="1600">
+            <div class="bulk-bundle-product-offer" aria-hidden="true">
+              <span>10 PACK</span><strong>$41 <small>EACH</small></strong>
+            </div>
+          </div>
+          <div class="bulk-bundle-copy">
+            <h3>ALIBARBAR BULK 10 PACK</h3>
+            <p class="bulk-bundle-prices"><del aria-label="Original price $450">$450</del><strong aria-label="Bundle price $410">$410</strong></p>
+            <button class="button button-primary bulk-bundle-cart" type="button" data-add-to-cart="bundle-alibarbar-ingot-10" aria-label="Add ALIBARBAR BULK 10 PACK to cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 7.4h16.4l-1.1 13.1H5L3.8 7.4Z"/><path d="M8.7 10V6a3.3 3.3 0 0 1 6.6 0v4"/></svg></button>
+          </div>
+        </article>
+        <article class="bulk-bundle-card">
+          <div class="bulk-bundle-product">
+            <span class="bulk-bundle-product-title" aria-hidden="true">IGET BAR PRO</span>
+            <img src="assets/bulk-bundle/iget-bar-pro-5-product.png" alt="IGET Bar Pro · Blueberry Ice" width="1600" height="1600">
+            <div class="bulk-bundle-product-offer" aria-hidden="true">
+              <span>5 PACK</span><strong>$43 <small>EACH</small></strong>
+            </div>
+          </div>
+          <div class="bulk-bundle-copy">
+            <h3>IGET BAR PRO BULK 5 PACK</h3>
+            <p class="bulk-bundle-prices"><del aria-label="Original price $225">$225</del><strong aria-label="Bundle price $215">$215</strong></p>
+            <button class="button button-primary bulk-bundle-cart" type="button" data-add-to-cart="bundle-iget-bar-pro-5" aria-label="Add IGET BAR PRO BULK 5 PACK to cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 7.4h16.4l-1.1 13.1H5L3.8 7.4Z"/><path d="M8.7 10V6a3.3 3.3 0 0 1 6.6 0v4"/></svg></button>
+          </div>
+        </article>
+        <article class="bulk-bundle-card">
+          <div class="bulk-bundle-product">
+            <span class="bulk-bundle-product-title" aria-hidden="true">IGET BAR PRO</span>
+            <img src="assets/bulk-bundle/iget-bar-pro-10-product.png" alt="IGET Bar Pro · Strawberry Watermelon Ice" width="1600" height="1600">
+            <div class="bulk-bundle-product-offer" aria-hidden="true">
+              <span>10 PACK</span><strong>$41 <small>EACH</small></strong>
+            </div>
+          </div>
+          <div class="bulk-bundle-copy">
+            <h3>IGET BAR PRO BULK 10 PACK</h3>
+            <p class="bulk-bundle-prices"><del aria-label="Original price $450">$450</del><strong aria-label="Bundle price $410">$410</strong></p>
+            <button class="button button-primary bulk-bundle-cart" type="button" data-add-to-cart="bundle-iget-bar-pro-10" aria-label="Add IGET BAR PRO BULK 10 PACK to cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 7.4h16.4l-1.1 13.1H5L3.8 7.4Z"/><path d="M8.7 10V6a3.3 3.3 0 0 1 6.6 0v4"/></svg></button>
+          </div>
+        </article>
+      </div>
+    </section></div></div>
+    <div class="home-chapter"><div class="home-chapter-panel"><div class="gift-screen">
+    <section class="home-panel gift-panel new-arrival" id="gifts" tabindex="-1" aria-labelledby="gift-title">
+      <div class="gift-visual">
+        <img src="assets/home/new-arrival-iget.png" alt="Red IGET device on a red fabric background" width="2120" height="742" loading="lazy" decoding="async">
+      </div>
+      <div class="gift-content">
+        <div class="gift-copy">
+          <h2 id="gift-title">NEW ARRIVAL</h2>
+          <p>Fresh Flavors. Same attitude. Step into what’s next.</p>
+        </div>
+        <a class="gift-set-card" href="#bulk-bundle" aria-labelledby="gift-set-title gift-set-action" aria-describedby="gift-set-price">
+          <span class="gift-set-info">
+            <strong class="gift-set-title" id="gift-set-title">IGET ONE</strong>
+            <span class="gift-set-description">a premium disposable vape designed for long-lasting convenience with zero charging required.</span>
+          </span>
+          <span class="gift-set-image"><img src="assets/home/new-arrival-iget-one-card.png" alt="Front view of the red IGET One" width="1254" height="1254" loading="lazy" decoding="async"></span>
+          <span class="gift-set-footer">
+            <span class="gift-set-price" id="gift-set-price">
+              <span>PRICE</span>
+              <strong>$55</strong>
+            </span>
+            <span class="button button-primary button-small gift-set-action" id="gift-set-action">SHOP NOW</span>
+          </span>
+        </a>
+      </div>
+    </section>
+    <section class="home-inner recognition-section brand-strip" id="recognition" aria-label="Brands">
+      <svg class="brand-strip-filter" width="0" height="0" aria-hidden="true" focusable="false"><defs><filter id="brand-strip-ink"><feFlood flood-color="#302427"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs></svg>
+      <ul class="recognition-track" role="list">
+        <li class="recognition-card"><img class="recognition-logo" src="assets/brand-logos/iget.png" alt="IGET" decoding="async"></li>
+        <li class="recognition-card"><img class="recognition-logo" src="assets/brand-logos/hqd.png" alt="HQD" decoding="async"></li>
+        <li class="recognition-card"><img class="recognition-logo" src="assets/brand-logos/alibarbar.png" alt="Alibarbar" decoding="async"></li>
+        <li class="recognition-card"><img class="recognition-logo" src="assets/brand-logos/brand-04.svg" alt="Brand logo 4" decoding="async"></li>
+        <li class="recognition-card"><img class="recognition-logo" src="assets/brand-logos/brand-05.svg" alt="Brand logo 5" decoding="async"></li>
+        <li class="recognition-card"><img class="recognition-logo" src="assets/brand-logos/brand-06.svg" alt="Brand logo 6" decoding="async"></li>
+        <li class="recognition-card"><img class="recognition-logo" src="assets/brand-logos/brand-07.svg" alt="Brand logo 7" decoding="async"></li>
+      </ul>
+    </section>
+    </div></div></div>
+    <div class="home-chapter"><div class="home-chapter-panel"><section class="lineup-chapter" id="feeders" tabindex="-1" aria-labelledby="lineup-title">
+      <h2 class="home-inner" id="lineup-title">Vape Category</h2>
+      <div class="home-inner lineup">
+      <div class="lineup-grid">
+        <a href="#gifts" class="lineup-card vape-category-card vape-card--iget-one" aria-labelledby="lineup-iget-one-title" aria-describedby="lineup-iget-one-note">
+            <div class="lineup-picture">
+              <span class="lineup-scene" aria-hidden="true"><img src="assets/lineup/iget-one-strawberry-scene.webp" alt="" width="1254" height="1254" decoding="async"></span>
+              <span class="lineup-art">
+                <img class="lineup-shadow" src="assets/lineup/iget-one-category-product.png" alt="" aria-hidden="true" width="1200" height="1200" decoding="async">
+                <img src="assets/lineup/iget-one-category-product.png" alt="Front view of the red IGET One" width="1200" height="1200" decoding="async">
+              </span>
+            </div>
+            <div class="lineup-copy">
+              <h3 id="lineup-iget-one-title">IGET ONE</h3>
+              <p class="lineup-note" id="lineup-iget-one-note">Explore the IGET One range.</p>
+            </div>
+          </a>
+        <a href="#gifts" class="lineup-card vape-category-card vape-card--bar-pro" aria-labelledby="lineup-bar-pro-title" aria-describedby="lineup-bar-pro-note">
+            <div class="lineup-picture">
+              <span class="lineup-scene" aria-hidden="true"><img src="assets/lineup/iget-bar-pro-blackberry-ice-scene.webp" alt="" width="1122" height="1402" loading="lazy" decoding="async"></span>
+              <span class="lineup-art">
+                <img class="lineup-shadow" src="assets/lineup/iget-bar-pro-card-product.png" alt="" aria-hidden="true" width="1200" height="1200" loading="lazy" decoding="async">
+                <img src="assets/lineup/iget-bar-pro-card-product.png" alt="IGET Bar Pro disposable vape in Blackberry Ice" width="1200" height="1200" loading="lazy" decoding="async">
+              </span>
+            </div>
+            <div class="lineup-copy">
+              <h3 id="lineup-bar-pro-title">IGET BAR PRO</h3>
+              <p class="lineup-note" id="lineup-bar-pro-note">Blackberry Ice</p>
+            </div>
+          </a>
+        <a href="#gifts" class="lineup-card vape-category-card vape-card--bar-plus" aria-labelledby="lineup-bar-plus-title" aria-describedby="lineup-bar-plus-note">
+            <div class="lineup-picture">
+              <span class="lineup-scene" aria-hidden="true"><img src="assets/lineup/iget-bar-plus-s3-banana-ice-scene.webp" alt="" width="1122" height="1402" loading="lazy" decoding="async"></span>
+              <span class="lineup-art">
+                <img class="lineup-shadow" src="assets/lineup/iget-bar-plus-s3-card-product.png" alt="" aria-hidden="true" width="1200" height="1200" loading="lazy" decoding="async">
+                <img src="assets/lineup/iget-bar-plus-s3-card-product.png" alt="IGET Bar Plus S3 Pod in Banana Ice" width="1200" height="1200" loading="lazy" decoding="async">
+              </span>
+            </div>
+            <div class="lineup-copy">
+              <h3 id="lineup-bar-plus-title">IGET BAR PLUS S3 POD</h3>
+              <p class="lineup-note" id="lineup-bar-plus-note">Banana Ice</p>
+            </div>
+          </a>
+        <a href="#gifts" class="lineup-card vape-category-card vape-card--alibarbar" aria-labelledby="lineup-alibarbar-title" aria-describedby="lineup-alibarbar-note">
+            <div class="lineup-picture">
+              <span class="lineup-scene" aria-hidden="true"><img src="assets/lineup/alibarbar-ingot-grape-grapefruit-scene.webp" alt="" width="1122" height="1402" loading="lazy" decoding="async"></span>
+              <span class="lineup-art">
+                <img class="lineup-shadow" src="assets/lineup/alibarbar-ingot-card-product.png" alt="" aria-hidden="true" width="1200" height="1200" loading="lazy" decoding="async">
+                <img src="assets/lineup/alibarbar-ingot-card-product.png" alt="Alibarbar Ingot Original vape in Grape Grapefruit" width="1200" height="1200" loading="lazy" decoding="async">
+              </span>
+            </div>
+            <div class="lineup-copy">
+              <h3 id="lineup-alibarbar-title">ALIBARBAR INGOT</h3>
+              <p class="lineup-note" id="lineup-alibarbar-note">Original · Grape Grapefruit</p>
+            </div>
+          </a>
+        <a href="#gifts" class="lineup-card vape-category-card vape-card--alibarbar-alt" aria-labelledby="lineup-alibarbar-alt-title" aria-describedby="lineup-alibarbar-alt-note">
+            <div class="lineup-picture">
+              <span class="lineup-scene" aria-hidden="true"><img src="assets/lineup/alibarbar-ingot-ltd-watermelon-ice-scene.webp" alt="" width="1122" height="1402" loading="lazy" decoding="async"></span>
+              <span class="lineup-art">
+                <img class="lineup-shadow" src="assets/lineup/alibarbar-ingot-ltd-watermelon-ice-product.png" alt="" aria-hidden="true" width="1200" height="1200" loading="lazy" decoding="async">
+                <img src="assets/lineup/alibarbar-ingot-ltd-watermelon-ice-product.png" alt="Alibarbar Ingot LTD vape in Watermelon Ice" width="1200" height="1200" loading="lazy" decoding="async">
+              </span>
+            </div>
+            <div class="lineup-copy">
+              <h3 id="lineup-alibarbar-alt-title">ALIBARBAR INGOT LTD</h3>
+              <p class="lineup-note" id="lineup-alibarbar-alt-note">Limited edition · Watermelon Ice</p>
+            </div>
+          </a>
+        <a href="#site-account" class="lineup-card vape-category-card vape-card--flash-sale" data-header-dialog="Flash Sales" aria-haspopup="dialog" aria-controls="site-account" aria-labelledby="lineup-flash-sale-title" aria-describedby="lineup-flash-sale-note">
+            <div class="lineup-picture">
+              <span class="lineup-scene" aria-hidden="true"><img src="assets/lineup/flash-sale-worktop.webp" alt="" width="1122" height="1402" loading="lazy" decoding="async"></span>
+              <span class="lineup-art" aria-hidden="true">
+                <img class="lineup-shadow" src="assets/lineup/flash-sale-red-tag.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async">
+                <img src="assets/lineup/flash-sale-red-tag.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async">
+              </span>
+            </div>
+            <div class="lineup-copy">
+              <h3 id="lineup-flash-sale-title">FLASH SALE</h3>
+              <p class="lineup-note" id="lineup-flash-sale-note">View offers</p>
+            </div>
+          </a>
+      </div>
+      </div>
+    </section></div></div>
+    <div class="home-chapter"><div class="home-chapter-panel"><section class="lineup-chapter" id="cigarette" tabindex="-1" aria-labelledby="cigarette-title">
+      <h2 class="home-inner" id="cigarette-title">CIGARETTE</h2>
+      <div class="home-inner lineup">
+        <div class="lineup-grid">
+          <article class="lineup-card cigarette-category-card" id="cigarette-double-happiness">
+            <div class="lineup-picture">
+              <span class="lineup-art"><img src="assets/lineup/cigarette-double-happiness-comic.webp" alt="Illustrated gold and red cigarette pack" width="560" height="850" loading="lazy" decoding="async"></span>
+            </div>
+            <div class="lineup-copy"><h3>DOUBLE HAPPINESS</h3></div>
+          </article>
+          <article class="lineup-card cigarette-category-card" id="cigarette-manchester">
+            <div class="lineup-picture">
+              <span class="lineup-art"><img src="assets/lineup/cigarette-manchester-comic.webp" alt="Illustrated burgundy cigarette pack with a gold stripe" width="560" height="850" loading="lazy" decoding="async"></span>
+            </div>
+            <div class="lineup-copy"><h3>MANCHESTER</h3></div>
+          </article>
+          <article class="lineup-card cigarette-category-card" id="cigarette-marlboro">
+            <div class="lineup-picture">
+              <span class="lineup-art"><img src="assets/lineup/cigarette-marlboro-comic.webp" alt="Illustrated red and white cigarette pack" width="560" height="850" loading="lazy" decoding="async"></span>
+            </div>
+            <div class="lineup-copy"><h3>MARLBORO</h3></div>
+          </article>
+          <article class="lineup-card cigarette-category-card" id="cigarette-esse">
+            <div class="lineup-picture">
+              <span class="lineup-art"><img src="assets/lineup/cigarette-esse-comic.webp" alt="Illustrated white cigarette pack with a blue stripe" width="560" height="850" loading="lazy" decoding="async"></span>
+            </div>
+            <div class="lineup-copy"><h3>ESSE</h3></div>
+          </article>
+          <article class="lineup-card cigarette-category-card" id="cigarette-plain-package">
+            <div class="lineup-picture">
+              <span class="lineup-art"><img src="assets/lineup/cigarette-plain-package-comic.webp" alt="Illustrated plain cigarette pack with one loose cigarette" width="595" height="850" loading="lazy" decoding="async"></span>
+            </div>
+            <div class="lineup-copy"><h3>PLAIN PACKAGE</h3></div>
+          </article>
+          <article class="lineup-card cigarette-category-card" id="cigarette-rolling-tobacco">
+            <div class="lineup-picture">
+              <span class="lineup-art"><img src="assets/lineup/cigarette-rolling-tobacco-comic.webp" alt="Illustrated purple tobacco pouch with rolling paper" width="850" height="612" loading="lazy" decoding="async"></span>
+            </div>
+            <div class="lineup-copy"><h3>ROLLING TOBACCO</h3></div>
+          </article>
+        </div>
+      </div>
+    </section></div></div>
+    <div class="home-chapter"><div class="home-chapter-panel">
+    <section class="online-vape-section" id="online-vape" tabindex="-1" aria-labelledby="online-vape-title">
+      <img class="online-vape-backdrop" src="assets/home/australia-doorstep-delivery.webp" alt="" width="1921" height="819" loading="lazy" decoding="async">
+      <div class="home-inner online-vape-content">
+        <h2 id="online-vape-title">ONLINE VAPE &amp; ONLINE VAPE &amp; AUSTRALIA</h2>
+        <div class="online-vape-cards">
+          <article class="online-vape-card" aria-labelledby="online-vape-trust-title">
+            <header>
+              <p class="online-vape-label">PRODUCT TRUST</p>
+              <h3 id="online-vape-trust-title">Your Trusted Source for Vapes &amp; Cigarettes Across Australia</h3>
+            </header>
+            <p>Oz Puffify is a dedicated online store providing Australian adult consumers with genuine disposable vapes, replacement pod systems, and traditional cigarettes. Whether you are looking for long-lasting high-puff devices like the IGET One and Alibarbar Ingot, or leading cigarette brands and rolling tobacco, we ensure every order meets strict quality standards.</p>
+          </article>
+          <article class="online-vape-card" aria-labelledby="online-vape-delivery-title">
+            <header>
+              <p class="online-vape-label">FAST &amp; DISCREET</p>
+              <h3 id="online-vape-delivery-title">Fast Delivery &amp; Discreet Service</h3>
+            </header>
+            <p>We understand the importance of quick, private ordering. All parcels are packaged discreetly in plain mailers and sent via tracked delivery across Sydney, Melbourne, Brisbane, Perth, and regional Australia. Browse our full collection online and enjoy reliable service with every order.</p>
+          </article>
+        </div>
+      </div>
+    </section></div></div>
+    <div class="home-chapter"><div class="home-chapter-panel"><div class="reviews-screen">
+    <section class="home-inner customer-reviews" id="reviews" tabindex="-1" aria-labelledby="reviews-title" data-carousel>
+      <h2 id="reviews-title">CUSTOMER REVIEWS</h2>
+      <div class="customer-review-carousel">
+        <ul class="customer-review-grid" id="customer-review-track" role="list" tabindex="0" aria-label="Reviews, scroll horizontally" data-carousel-track data-carousel-drag>
+          <li class="customer-review">
+            <span class="customer-review-stars" role="img" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></span>
+            <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Liam Hart">
+              <p>Sample review text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer feugiat, nibh vitae posuere tincidunt, urna sem porta lorem, in malesuada arcu tellus vitae est. Suspendisse sed risus vitae justo congue sollicitudin.</p>
+            </div>
+            <div class="customer-review-meta">
+              <span class="customer-review-avatar" aria-hidden="true">LH</span>
+              <strong>Liam Hart</strong>
+              <time datetime="2026-11-24">24 Nov 2026</time>
+            </div>
+          </li>
+          <li class="customer-review">
+            <span class="customer-review-stars" role="img" aria-label="4 out of 5 stars"><span aria-hidden="true">★★★★☆</span></span>
+            <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Mia Bennett">
+              <p>Sample review text. Praesent vel magna sit amet erat iaculis feugiat. Sed euismod mi et sapien aliquam, eget tempor massa fermentum. Nam sit amet nulla a turpis posuere tristique. Aliquam erat volutpat. Integer vitae sem at metus dictum hendrerit.</p>
+            </div>
+            <div class="customer-review-meta">
+              <span class="customer-review-avatar" aria-hidden="true">MB</span>
+              <strong>Mia Bennett</strong>
+              <time datetime="2026-11-21">21 Nov 2026</time>
+            </div>
+          </li>
+          <li class="customer-review">
+            <span class="customer-review-stars" role="img" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></span>
+            <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Noah Ellis">
+              <p>Sample review text. Nulla facilisi. Donec sit amet mi eu ligula fringilla dignissim. Curabitur posuere sem vitae risus eleifend, eu aliquam metus hendrerit. Fusce non ipsum ut leo varius condimentum. Vivamus sit amet diam vitae diam tincidunt luctus.</p>
+            </div>
+            <div class="customer-review-meta">
+              <span class="customer-review-avatar" aria-hidden="true">NE</span>
+              <strong>Noah Ellis</strong>
+              <time datetime="2026-11-18">18 Nov 2026</time>
+            </div>
+          </li>
+          <li class="customer-review">
+            <span class="customer-review-stars" role="img" aria-label="4 out of 5 stars"><span aria-hidden="true">★★★★☆</span></span>
+            <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Chloe Reed">
+              <p>Sample review text. Maecenas in enim feugiat, interdum diam eu, tristique erat. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nam commodo purus at felis viverra, vitae dictum ipsum interdum.</p>
+            </div>
+            <div class="customer-review-meta">
+              <span class="customer-review-avatar" aria-hidden="true">CR</span>
+              <strong>Chloe Reed</strong>
+              <time datetime="2026-11-15">15 Nov 2026</time>
+            </div>
+          </li>
+          <li class="customer-review">
+            <span class="customer-review-stars" role="img" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></span>
+            <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Amelia Brooks">
+              <p>Sample review text. Aenean sit amet lorem nec velit tempor consequat. Sed finibus pulvinar dui, ac commodo lacus tincidunt at. Nulla condimentum odio vel lacus mollis, ut volutpat sem feugiat. Donec ac velit eu sapien aliquam pretium, quis mattis felis vulputate.</p>
+            </div>
+            <div class="customer-review-meta">
+              <span class="customer-review-avatar" aria-hidden="true">AB</span>
+              <strong>Amelia Brooks</strong>
+              <time datetime="2026-11-13">13 Nov 2026</time>
+            </div>
+          </li>
+          <li class="customer-review">
+            <span class="customer-review-stars" role="img" aria-label="4 out of 5 stars"><span aria-hidden="true">★★★★☆</span></span>
+            <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Oliver Hayes">
+              <p>Sample review text. Vivamus faucibus fringilla dui, et porttitor enim convallis ut. Curabitur non massa at nisl finibus ornare in ut nibh. Integer nec metus sit amet justo lacinia tincidunt. Fusce quis velit vitae magna suscipit volutpat, ut auctor velit feugiat.</p>
+            </div>
+            <div class="customer-review-meta">
+              <span class="customer-review-avatar" aria-hidden="true">OH</span>
+              <strong>Oliver Hayes</strong>
+              <time datetime="2026-11-11">11 Nov 2026</time>
+            </div>
+          </li>
+          <li class="customer-review">
+            <span class="customer-review-stars" role="img" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></span>
+            <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Isla Morgan">
+              <p>Sample review text. Duis nec sem a tortor congue congue. Ut id sapien ut libero ultrices aliquam quis ut sem. Morbi tincidunt orci sed velit tristique, ac pretium ante egestas. Aenean vel erat sed tortor vehicula aliquet eget ut massa. Nunc vitae nibh eu nibh varius ullamcorper.</p>
+            </div>
+            <div class="customer-review-meta">
+              <span class="customer-review-avatar" aria-hidden="true">IM</span>
+              <strong>Isla Morgan</strong>
+              <time datetime="2026-11-09">9 Nov 2026</time>
+            </div>
+          </li>
+          <li class="customer-review">
+            <span class="customer-review-stars" role="img" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></span>
+            <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Lucas Quinn">
+              <p>Sample review text. Phasellus laoreet dolor sed ultrices posuere. Mauris congue sem nec felis tincidunt, vitae pulvinar est tempus. Ut consectetur enim vel dui tincidunt, vitae pharetra nulla volutpat. Aliquam laoreet nunc ac urna rhoncus, in tempor augue faucibus.</p>
+            </div>
+            <div class="customer-review-meta">
+              <span class="customer-review-avatar" aria-hidden="true">LQ</span>
+              <strong>Lucas Quinn</strong>
+              <time datetime="2026-11-08">8 Nov 2026</time>
+            </div>
+          </li>
+          <li class="customer-review">
+            <span class="customer-review-stars" role="img" aria-label="4 out of 5 stars"><span aria-hidden="true">★★★★☆</span></span>
+            <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Ruby Foster">
+              <p>Sample review text. Ut tincidunt erat non tempor hendrerit. Nullam et dui ut quam suscipit ornare. Donec egestas urna non ante mollis, id facilisis nulla elementum. Cras placerat justo at eros eleifend, at consectetur ipsum imperdiet. Praesent vitae erat vel nisi feugiat blandit.</p>
+            </div>
+            <div class="customer-review-meta">
+              <span class="customer-review-avatar" aria-hidden="true">RF</span>
+              <strong>Ruby Foster</strong>
+              <time datetime="2026-11-07">7 Nov 2026</time>
+            </div>
+          </li>
+          <li class="customer-review">
+            <span class="customer-review-stars" role="img" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></span>
+            <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Jack Cooper">
+              <p>Sample review text. Etiam eget augue sit amet quam iaculis facilisis. Pellentesque ut ipsum ut tortor dignissim tincidunt id vel est. Sed non mauris non justo posuere viverra. Nam feugiat justo a nibh dignissim, sit amet gravida urna pharetra. Vestibulum lacinia auctor tellus.</p>
+            </div>
+            <div class="customer-review-meta">
+              <span class="customer-review-avatar" aria-hidden="true">JC</span>
+              <strong>Jack Cooper</strong>
+              <time datetime="2026-11-06">6 Nov 2026</time>
+            </div>
+          </li>
+          <li class="customer-review">
+            <span class="customer-review-stars" role="img" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></span>
+            <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Grace Ward">
+              <p>Sample review text. Quisque accumsan lectus in orci sodales, vitae faucibus lacus pretium. Praesent scelerisque quam a libero blandit pellentesque. Suspendisse id arcu et mauris pretium maximus. Cras et augue vitae dolor hendrerit finibus nec at risus.</p>
+            </div>
+            <div class="customer-review-meta">
+              <span class="customer-review-avatar" aria-hidden="true">GW</span>
+              <strong>Grace Ward</strong>
+              <time datetime="2026-11-05">5 Nov 2026</time>
+            </div>
+          </li>
+          <li class="customer-review">
+            <span class="customer-review-stars" role="img" aria-label="4 out of 5 stars"><span aria-hidden="true">★★★★☆</span></span>
+            <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Ethan Clarke">
+              <p>Sample review text. Morbi aliquet odio ut libero pretium scelerisque. In sit amet nibh a ipsum blandit dignissim. Nunc congue magna sed dolor vulputate, non dictum est facilisis. Curabitur hendrerit mi vel lacus maximus, et vulputate est lobortis. Vestibulum eget odio sed magna tincidunt.</p>
+            </div>
+            <div class="customer-review-meta">
+              <span class="customer-review-avatar" aria-hidden="true">EC</span>
+              <strong>Ethan Clarke</strong>
+              <time datetime="2026-11-04">4 Nov 2026</time>
+            </div>
+          </li>
+          <li class="customer-review">
+            <span class="customer-review-stars" role="img" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></span>
+            <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Sophie Lane">
+              <p>Sample review text. Sed ac nibh ultricies, consequat nisi at, vulputate ipsum. Maecenas posuere tellus vel sem feugiat, at mattis arcu tempus. Proin quis risus quis nunc tincidunt gravida. Aliquam eu nisi eu nulla commodo suscipit, quis bibendum erat ultrices.</p>
+            </div>
+            <div class="customer-review-meta">
+              <span class="customer-review-avatar" aria-hidden="true">SL</span>
+              <strong>Sophie Lane</strong>
+              <time datetime="2026-11-03">3 Nov 2026</time>
+            </div>
+          </li>
+          <li class="customer-review">
+            <span class="customer-review-stars" role="img" aria-label="4 out of 5 stars"><span aria-hidden="true">★★★★☆</span></span>
+            <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Mason Bell">
+              <p>Sample review text. Integer placerat massa sed nunc sodales, ac sagittis sem lacinia. Donec lobortis nulla vel enim facilisis, in condimentum velit consequat. Duis fringilla urna sit amet eros viverra, eget varius felis rhoncus. Nam in nibh at justo ullamcorper cursus.</p>
+            </div>
+            <div class="customer-review-meta">
+              <span class="customer-review-avatar" aria-hidden="true">MB</span>
+              <strong>Mason Bell</strong>
+              <time datetime="2026-11-02">2 Nov 2026</time>
+            </div>
+          </li>
+          <li class="customer-review">
+            <span class="customer-review-stars" role="img" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></span>
+            <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Ella Price">
+              <p>Sample review text. Aliquam pharetra lectus vel mattis laoreet. Fusce eleifend orci id sapien auctor, nec lobortis orci feugiat. Donec vitae nibh a mauris consequat hendrerit. Sed viverra nulla quis nisi tincidunt, ac dapibus est scelerisque. Donec semper velit ac ipsum consequat.</p>
+            </div>
+            <div class="customer-review-meta">
+              <span class="customer-review-avatar" aria-hidden="true">EP</span>
+              <strong>Ella Price</strong>
+              <time datetime="2026-11-01">1 Nov 2026</time>
+            </div>
+          </li>
+          <li class="customer-review">
+            <span class="customer-review-stars" role="img" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></span>
+            <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Hugo Miles">
+              <p>Sample review text. Pellentesque euismod nisi at augue convallis, sed ultrices libero tristique. Integer dapibus neque nec metus dapibus, et efficitur velit tincidunt. Suspendisse vehicula lorem vitae vehicula tincidunt. Quisque fermentum turpis in mauris commodo, vitae porta orci luctus.</p>
+            </div>
+            <div class="customer-review-meta">
+              <span class="customer-review-avatar" aria-hidden="true">HM</span>
+              <strong>Hugo Miles</strong>
+              <time datetime="2026-10-31">31 Oct 2026</time>
+            </div>
+          </li>
+        </ul>
+        <div class="customer-review-controls gallery-paging gallery-paging-icons" role="group" aria-label="Browse reviews" data-gallery-paging hidden>
+          <button type="button" data-direction="-1" aria-controls="customer-review-track" aria-label="Previous review" disabled><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+          <button type="button" data-direction="1" aria-controls="customer-review-track" aria-label="Next review"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section class="home-inner support-panel" id="support" aria-label="Before and after you order">
+      <dl class="support-grid"><div><dt><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true" focusable="false"><path d="M2 6a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v3h3.6a1 1 0 0 1 .7.3l3.4 3.4a1 1 0 0 1 .3.7V17h-1.6a3.5 3.5 0 0 0-6.8 0H9.4a3.5 3.5 0 0 0-6.8 0H2V6Zm14 5v2.5h3.9L17.4 11H16Z"/><circle cx="6" cy="18" r="2.2"/><circle cx="17" cy="18" r="2.2"/></svg>Shipping</dt><dd>Delivery areas, costs and estimates.</dd></div><div><dt><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true" focusable="false"><path d="M5 3h11a2 2 0 0 1 2 2v4.3a5.8 5.8 0 0 0-7.33 8.7H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm1.5 4V8.5h8V7h-8Zm0 3.5V12h3v-1.5h-3Z"/><path d="M15.5 10a4.5 4.5 0 0 1 3.8 6.9l2.9 2.9-1.4 1.4-2.9-2.9a4.5 4.5 0 1 1-2.4-8.3Zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"/></svg>Order tracking</dt><dd>Check your order status and shipment updates.</dd></div><div><dt><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true" focusable="false"><path d="M9 4a.65.65 0 0 1 1.1.47V8h4.4a6.5 6.5 0 0 1 0 13H12v-3h2.5a3.5 3.5 0 1 0 0-7H10v3.53a.65.65 0 0 1-1.1.47l-5.7-5.03a.65.65 0 0 1 0-.97L9 4Z"/></svg>Returns &amp; exchanges</dt><dd>Eligibility and how to start a return or exchange.</dd></div><div><dt><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true" focusable="false"><path d="M12 2.3 21 6v5.1c0 5.08-3.67 8.75-9 10.7-5.33-1.95-9-5.62-9-10.7V6l9-3.7Zm4.66 7.07-1.32-1.29-4.38 4.47-2.2-2.17-1.3 1.32 3.52 3.46 5.68-5.79Z"/></svg>Warranty &amp; help</dt><dd>Warranty coverage, setup and troubleshooting.</dd></div></dl>
+    </section>
+    </div></div></div>
+    <div class="home-chapter"><div class="home-chapter-panel"><section class="community-section podcast-section" id="community" tabindex="-1" aria-labelledby="community-title" data-carousel>
+    <div class="home-inner community-layout">
+      <div class="community-controls gallery-paging gallery-paging-icons" data-gallery-paging hidden>
+        <button type="button" data-direction="-1" aria-controls="community-gallery" aria-label="Previous episode" disabled><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+        <button type="button" data-direction="1" aria-controls="community-gallery" aria-label="Next episode"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+      </div>
+      <div class="community-gallery" id="community-gallery" aria-labelledby="community-title" role="region" tabindex="0" data-carousel-track>
+        <header class="community-intro"><h2 id="community-title">PODCAST</h2></header>
+        <a class="community-photo" href="assets/home/podcast/tobacco-growing.webp" data-community-photo="tobacco-growing" data-story-photo draggable="false" aria-label="Enlarge episode cover · How Tobacco Is Grown" data-preview-label="Podcast" data-preview-title="How Tobacco Is Grown">
+          <figure>
+            <span class="community-image"><img src="assets/home/podcast/tobacco-growing.webp" alt="Broad green tobacco leaves growing in a field" width="1254" height="1254" loading="lazy" decoding="async"></span>
+            <figcaption><span>How Tobacco Is Grown</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></figcaption>
+          </figure>
+        </a>
+        <a class="community-photo" href="assets/home/podcast/tobacco-curing.webp" data-community-photo="tobacco-curing" data-story-photo draggable="false" aria-label="Enlarge episode cover · How Tobacco Leaves Are Cured" data-preview-label="Podcast" data-preview-title="How Tobacco Leaves Are Cured">
+          <figure>
+            <span class="community-image"><img src="assets/home/podcast/tobacco-curing.webp" alt="Amber tobacco leaves hanging from beams in a curing barn" width="1254" height="1254" loading="lazy" decoding="async"></span>
+            <figcaption><span>How Tobacco Leaves Are Cured</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></figcaption>
+          </figure>
+        </a>
+        <a class="community-photo" href="assets/home/podcast/cigarette-anatomy.webp" data-community-photo="cigarette-anatomy" data-story-photo draggable="false" aria-label="Enlarge episode cover · Anatomy of a Cigarette" data-preview-label="Podcast" data-preview-title="Anatomy of a Cigarette">
+          <figure>
+            <span class="community-image"><img src="assets/home/podcast/cigarette-anatomy.webp" alt="An unlit cigarette and separate samples of its materials" width="1024" height="1536" loading="lazy" decoding="async"></span>
+            <figcaption><span>Anatomy of a Cigarette</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></figcaption>
+          </figure>
+        </a>
+        <a class="community-photo" href="assets/home/podcast/cigarette-factory.webp" data-community-photo="cigarette-factory" data-story-photo draggable="false" aria-label="Enlarge episode cover · Inside a Cigarette Factory" data-preview-label="Podcast" data-preview-title="Inside a Cigarette Factory">
+          <figure>
+            <span class="community-image"><img src="assets/home/podcast/cigarette-factory.webp" alt="Rows of unlit cigarettes on an industrial conveyor" width="1024" height="1536" loading="lazy" decoding="async"></span>
+            <figcaption><span>Inside a Cigarette Factory</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></figcaption>
+          </figure>
+        </a>
+        <a class="community-photo" href="assets/home/podcast/cigarette-smoke.webp" data-community-photo="cigarette-smoke" data-story-photo draggable="false" aria-label="Enlarge episode cover · What’s in Cigarette Smoke?" data-preview-label="Podcast" data-preview-title="What’s in Cigarette Smoke?">
+          <figure>
+            <span class="community-image"><img src="assets/home/podcast/cigarette-smoke.webp" alt="Smoke inside a clear laboratory sampling chamber" width="1024" height="1536" loading="lazy" decoding="async"></span>
+            <figcaption><span>What’s in Cigarette Smoke?</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></figcaption>
+          </figure>
+        </a>
+        <a class="community-photo" href="assets/home/podcast/cigarette-history.webp" data-community-photo="cigarette-history" data-story-photo draggable="false" aria-label="Enlarge episode cover · A Brief History of Cigarettes" data-preview-label="Podcast" data-preview-title="A Brief History of Cigarettes">
+          <figure>
+            <span class="community-image"><img src="assets/home/podcast/cigarette-history.webp" alt="Old paper cigarette packets and a tin on an archive table" width="1448" height="1086" loading="lazy" decoding="async"></span>
+            <figcaption><span>A Brief History of Cigarettes</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></figcaption>
+          </figure>
+        </a>
+        <a class="community-photo" href="assets/home/podcast/filter-materials.webp" data-community-photo="filter-materials" data-story-photo draggable="false" aria-label="Enlarge episode cover · What Does a Filter Do?" data-preview-label="Podcast" data-preview-title="What Does a Filter Do?">
+          <figure>
+            <span class="community-image"><img src="assets/home/podcast/filter-materials.webp" alt="Close-up of the exposed white fibers of a cigarette filter" width="1254" height="1254" loading="lazy" decoding="async"></span>
+            <figcaption><span>What Does a Filter Do?</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></figcaption>
+          </figure>
+        </a>
+        <a class="community-photo" href="assets/home/podcast/cigarette-paper.webp" data-community-photo="cigarette-paper" data-story-photo draggable="false" aria-label="Enlarge episode cover · How Cigarette Paper Is Made" data-preview-label="Podcast" data-preview-title="How Cigarette Paper Is Made">
+          <figure>
+            <span class="community-image"><img src="assets/home/podcast/cigarette-paper.webp" alt="A broad roll of white paper passing through metal rollers" width="1024" height="1536" loading="lazy" decoding="async"></span>
+            <figcaption><span>How Cigarette Paper Is Made</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></figcaption>
+          </figure>
+        </a>
+      </div>
+    </div>
+    </section></div></div>
+    <div class="home-chapter"><div class="home-chapter-panel"><section class="home-inner faq home-faq" id="faq" tabindex="-1" aria-labelledby="faq-title" style="--faq-rows: 10">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <div class="faq-items">
+          <details>
+            <summary>What payment methods do you accept?</summary>
+            <p>We currently accept bank transfers only. You'll receive our payment details during checkout so you can complete your payment securely through your banking app or internet banking.</p>
+          </details>
+          <details>
+            <summary>How long does it take to confirm my bank transfer?</summary>
+            <p>Most bank transfers are processed within a few hours, but some banks may take 1–2 business days. We'll process your order once the payment shows up in our account.</p>
+          </details>
+          <details>
+            <summary>Do you offer next-day dispatch?</summary>
+            <p>Yes! Once your bank transfer has been received and confirmed, we'll get your order packed and dispatched by the next business day.</p>
+            <p>Please remember that next-day dispatch means your order leaves our warehouse by the next business day, not that it arrives the next day.</p>
+          </details>
+          <details>
+            <summary>Where are your products shipped from?</summary>
+            <p>All our products are stocked right here in Australia and shipped from our local warehouse. That means no waiting for overseas deliveries or dealing with customs delays.</p>
+          </details>
+          <details>
+            <summary>How can I track my order?</summary>
+            <p>Easy! Once your parcel has been dispatched, we'll email you a tracking number and a link to Australia Post.</p>
+            <p>You can use the link to check where your parcel is and when it's expected to arrive.</p>
+          </details>
+          <details>
+            <summary>Do you offer free shipping?</summary>
+            <p>We no longer offer free shipping. Instead, we provide flat-rate shipping through Standard Post.</p>
+          </details>
+          <details>
+            <summary>Can I pick up my order from your warehouse?</summary>
+            <p>Sorry, we don't currently offer local pickup. All orders are sent directly to customers through our delivery service.</p>
+          </details>
+          <details>
+            <summary>Why is my delivery taking longer than expected?</summary>
+            <p>Sometimes Australia Post experiences delays due to busy periods, public holidays, weather or transport issues.</p>
+            <p>If your parcel contains batteries, Australia Post may also move it by road instead of air for safety reasons, which can add extra delivery time.</p>
+            <p>If you're worried about your parcel, just get in touch and we'll help you check what's happening.</p>
+          </details>
+          <details>
+            <summary>What Happens If I Don't Receive My Order?</summary>
+            <p>Haven't received your order? No worries, we're here to help!</p>
+            <p>First, check your Australia Post tracking details and have a quick look around your property in case your parcel was left somewhere safe.</p>
+            <p>If you still can't find it, simply head to our Contact Us page and tell us what happened. Please include your order number so our team can look into it.</p>
+            <p>If your parcel is confirmed lost or hasn't been delivered, we'll work with you to sort things out and arrange a replacement, refund or suitable compensation, depending on the situation.</p>
+            <p>We want to make sure you get what you've paid for.</p>
+          </details>
+          <details>
+            <summary>Why Don't You Offer Express Shipping?</summary>
+            <p>We know everyone wants their order to arrive as quickly as possible!</p>
+            <p>Unfortunately, some of our products are subject to Australia Post's transport restrictions, which means they may need to travel by road instead of air.</p>
+            <p>Even when parcels are sent through Express Post, Australia Post may transfer them to road transport at their sorting facilities. This can cause unexpected delays and sometimes make Express Post no faster than Standard Post.</p>
+            <p>That's why we've decided to stick with Standard Shipping for now. It helps us keep delivery costs reasonable and gives customers more realistic delivery expectations.</p>
+            <p>Don't worry, we still aim to dispatch your order by the next business day once your payment is confirmed. You'll also receive a tracking number so you can follow your parcel all the way.</p>
+          </details>
+        </div>
+    </section></div></div>
+  </main>
+  <dialog class="editorial-dialog" id="editorial-preview" aria-labelledby="editorial-preview-title">
+    <div class="editorial-dialog-header"><p class="editorial-eyebrow" data-editorial-label></p><form method="dialog"><button class="editorial-dialog-close" aria-label="Close" autofocus><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></form></div>
+    <div class="editorial-dialog-content"><h2 id="editorial-preview-title"></h2><div data-editorial-content></div></div>
+  </dialog>
+  <a class="home-back-to-top" href="#top" aria-label="Back to top" title="Back to top" data-home-back-to-top hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></a>
+  <dialog class="cart-drawer" id="site-cart" aria-labelledby="cart-title">
+    <div class="cart-layout">
+      <div class="cart-heading"><h2 id="cart-title">Your cart</h2><form method="dialog"><button class="cart-close" aria-label="Close cart" autofocus>×</button></form></div>
+      <div class="cart-content">
+        <div class="cart-empty"><span class="cart-empty-bag" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3.8 7.4h16.4l-1.1 13.1H5L3.8 7.4Z"/><path d="M8.7 10V6a3.3 3.3 0 0 1 6.6 0v4"/></svg></span><p>Your cart is empty.</p><a class="button button-primary" href="#bulk-bundle">Browse bundles</a></div>
+        <ul class="cart-items" hidden>
+          <li class="cart-row" data-variant="bundle-iget-one-5" hidden>
+            <img src="assets/bulk-bundle/iget-one-5-product.png" alt="" width="88" height="88">
+            <div class="cart-item-copy"><h3>IGET ONE BULK 5 PACK</h3><small>$260.00</small></div>
+            <div class="cart-item-actions">
+              <div class="quantity-stepper" role="group" aria-label="Quantity for IGET ONE BULK 5 PACK">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-remove aria-label="Remove IGET ONE BULK 5 PACK">Remove</button>
+            </div>
+          </li>
+          <li class="cart-row" data-variant="bundle-iget-one-10" hidden>
+            <img src="assets/bulk-bundle/iget-one-10-product.png" alt="" width="88" height="88">
+            <div class="cart-item-copy"><h3>IGET ONE BULK 10 PACK</h3><small>$500.00</small></div>
+            <div class="cart-item-actions">
+              <div class="quantity-stepper" role="group" aria-label="Quantity for IGET ONE BULK 10 PACK">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-remove aria-label="Remove IGET ONE BULK 10 PACK">Remove</button>
+            </div>
+          </li>
+          <li class="cart-row" data-variant="bundle-iget-bar-plus-s3-5" hidden>
+            <img src="assets/bulk-bundle/iget-bar-plus-s3-5-product.png" alt="" width="88" height="88">
+            <div class="cart-item-copy"><h3>IGET BAR PLUS S3 POD BULK 5 PACK</h3><small>$190.00</small></div>
+            <div class="cart-item-actions">
+              <div class="quantity-stepper" role="group" aria-label="Quantity for IGET BAR PLUS S3 POD BULK 5 PACK">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-remove aria-label="Remove IGET BAR PLUS S3 POD BULK 5 PACK">Remove</button>
+            </div>
+          </li>
+          <li class="cart-row" data-variant="bundle-iget-bar-plus-s3-10" hidden>
+            <img src="assets/bulk-bundle/iget-bar-plus-s3-10-product.png" alt="" width="88" height="88">
+            <div class="cart-item-copy"><h3>IGET BAR PLUS S3 POD BULK 10 PACK</h3><small>$360.00</small></div>
+            <div class="cart-item-actions">
+              <div class="quantity-stepper" role="group" aria-label="Quantity for IGET BAR PLUS S3 POD BULK 10 PACK">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-remove aria-label="Remove IGET BAR PLUS S3 POD BULK 10 PACK">Remove</button>
+            </div>
+          </li>
+          <li class="cart-row" data-variant="bundle-alibarbar-ingot-5" hidden>
+            <img src="assets/bulk-bundle/alibarbar-ingot-5-product.png" alt="" width="88" height="88">
+            <div class="cart-item-copy"><h3>ALIBARBAR BULK 5 PACK</h3><small>$215.00</small></div>
+            <div class="cart-item-actions">
+              <div class="quantity-stepper" role="group" aria-label="Quantity for ALIBARBAR BULK 5 PACK">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-remove aria-label="Remove ALIBARBAR BULK 5 PACK">Remove</button>
+            </div>
+          </li>
+          <li class="cart-row" data-variant="bundle-alibarbar-ingot-10" hidden>
+            <img src="assets/bulk-bundle/alibarbar-ingot-10-product.png" alt="" width="88" height="88">
+            <div class="cart-item-copy"><h3>ALIBARBAR BULK 10 PACK</h3><small>$410.00</small></div>
+            <div class="cart-item-actions">
+              <div class="quantity-stepper" role="group" aria-label="Quantity for ALIBARBAR BULK 10 PACK">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-remove aria-label="Remove ALIBARBAR BULK 10 PACK">Remove</button>
+            </div>
+          </li>
+          <li class="cart-row" data-variant="bundle-iget-bar-pro-5" hidden>
+            <img src="assets/bulk-bundle/iget-bar-pro-5-product.png" alt="" width="88" height="88">
+            <div class="cart-item-copy"><h3>IGET BAR PRO BULK 5 PACK</h3><small>$215.00</small></div>
+            <div class="cart-item-actions">
+              <div class="quantity-stepper" role="group" aria-label="Quantity for IGET BAR PRO BULK 5 PACK">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-remove aria-label="Remove IGET BAR PRO BULK 5 PACK">Remove</button>
+            </div>
+          </li>
+          <li class="cart-row" data-variant="bundle-iget-bar-pro-10" hidden>
+            <img src="assets/bulk-bundle/iget-bar-pro-10-product.png" alt="" width="88" height="88">
+            <div class="cart-item-copy"><h3>IGET BAR PRO BULK 10 PACK</h3><small>$410.00</small></div>
+            <div class="cart-item-actions">
+              <div class="quantity-stepper" role="group" aria-label="Quantity for IGET BAR PRO BULK 10 PACK">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-remove aria-label="Remove IGET BAR PRO BULK 10 PACK">Remove</button>
+            </div>
+          </li><li class="cart-row" data-variant="olive" hidden>
+      <img loading="lazy" src="assets/green.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Flagship</h3><p>Olive Green</p><small>$149.00</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Flagship · Olive Green">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Flagship · Olive Green">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Flagship · Olive Green">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Flagship · Olive Green">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="light-wood" hidden>
+      <img loading="lazy" src="assets/light-wood.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Flagship</h3><p>Light Woodgrain</p><small>$149.00</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Flagship · Light Woodgrain">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Flagship · Light Woodgrain">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Flagship · Light Woodgrain">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Flagship · Light Woodgrain">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="dark-wood" hidden>
+      <img loading="lazy" src="assets/dark-wood.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Flagship</h3><p>Dark Woodgrain</p><small>$149.00</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Flagship · Dark Woodgrain">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Flagship · Dark Woodgrain">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Flagship · Dark Woodgrain">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Flagship · Dark Woodgrain">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="minimal-white--monthly--none" hidden>
+      <img loading="lazy" src="assets/minimal/studio-small.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Open Frame</h3><p>White Woodgrain · Monthly plan · No add-ons</p><small>$149.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Open Frame · White Woodgrain · Monthly plan · No add-ons">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Open Frame · White Woodgrain · Monthly plan · No add-ons">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Open Frame · White Woodgrain · Monthly plan · No add-ons">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Open Frame · White Woodgrain · Monthly plan · No add-ons">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="minimal-white--monthly--pole" hidden>
+      <img loading="lazy" src="assets/minimal/studio-small.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Open Frame</h3><p>White Woodgrain · Monthly plan · Pole-mount kit</p><small>$149.00 + $19.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Open Frame · White Woodgrain · Monthly plan · Pole-mount kit">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Open Frame · White Woodgrain · Monthly plan · Pole-mount kit">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Open Frame · White Woodgrain · Monthly plan · Pole-mount kit">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Open Frame · White Woodgrain · Monthly plan · Pole-mount kit">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="minimal-white--monthly--cup" hidden>
+      <img loading="lazy" src="assets/minimal/studio-small.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Open Frame</h3><p>White Woodgrain · Monthly plan · Flower feeding cup</p><small>$149.00 + $12.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Open Frame · White Woodgrain · Monthly plan · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Open Frame · White Woodgrain · Monthly plan · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Open Frame · White Woodgrain · Monthly plan · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Open Frame · White Woodgrain · Monthly plan · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="minimal-white--monthly--pole-cup" hidden>
+      <img loading="lazy" src="assets/minimal/studio-small.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Open Frame</h3><p>White Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup</p><small>$149.00 + $19.00 + $12.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Open Frame · White Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Open Frame · White Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Open Frame · White Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Open Frame · White Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="minimal-white--annual--none" hidden>
+      <img loading="lazy" src="assets/minimal/studio-small.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Open Frame</h3><p>White Woodgrain · Annual plan · No add-ons</p><small>$149.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Open Frame · White Woodgrain · Annual plan · No add-ons">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Open Frame · White Woodgrain · Annual plan · No add-ons">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Open Frame · White Woodgrain · Annual plan · No add-ons">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Open Frame · White Woodgrain · Annual plan · No add-ons">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="minimal-white--annual--pole" hidden>
+      <img loading="lazy" src="assets/minimal/studio-small.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Open Frame</h3><p>White Woodgrain · Annual plan · Pole-mount kit</p><small>$149.00 + $19.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Open Frame · White Woodgrain · Annual plan · Pole-mount kit">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Open Frame · White Woodgrain · Annual plan · Pole-mount kit">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Open Frame · White Woodgrain · Annual plan · Pole-mount kit">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Open Frame · White Woodgrain · Annual plan · Pole-mount kit">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="minimal-white--annual--cup" hidden>
+      <img loading="lazy" src="assets/minimal/studio-small.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Open Frame</h3><p>White Woodgrain · Annual plan · Flower feeding cup</p><small>$149.00 + $12.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Open Frame · White Woodgrain · Annual plan · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Open Frame · White Woodgrain · Annual plan · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Open Frame · White Woodgrain · Annual plan · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Open Frame · White Woodgrain · Annual plan · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="minimal-white--annual--pole-cup" hidden>
+      <img loading="lazy" src="assets/minimal/studio-small.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Open Frame</h3><p>White Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup</p><small>$149.00 + $19.00 + $12.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Open Frame · White Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Open Frame · White Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Open Frame · White Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Open Frame · White Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="slanted-roof-yellow--monthly--none" hidden>
+      <img loading="lazy" src="assets/home/catalog/slanted-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Slanted Roof</h3><p>Light Yellow · Monthly plan · No add-ons</p><small>$149.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Slanted Roof · Light Yellow · Monthly plan · No add-ons">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Slanted Roof · Light Yellow · Monthly plan · No add-ons">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Slanted Roof · Light Yellow · Monthly plan · No add-ons">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Slanted Roof · Light Yellow · Monthly plan · No add-ons">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="slanted-roof-yellow--monthly--pole" hidden>
+      <img loading="lazy" src="assets/home/catalog/slanted-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Slanted Roof</h3><p>Light Yellow · Monthly plan · Pole-mount kit</p><small>$149.00 + $19.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Slanted Roof · Light Yellow · Monthly plan · Pole-mount kit">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Slanted Roof · Light Yellow · Monthly plan · Pole-mount kit">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Slanted Roof · Light Yellow · Monthly plan · Pole-mount kit">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Slanted Roof · Light Yellow · Monthly plan · Pole-mount kit">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="slanted-roof-yellow--monthly--cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/slanted-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Slanted Roof</h3><p>Light Yellow · Monthly plan · Flower feeding cup</p><small>$149.00 + $12.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Slanted Roof · Light Yellow · Monthly plan · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Slanted Roof · Light Yellow · Monthly plan · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Slanted Roof · Light Yellow · Monthly plan · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Slanted Roof · Light Yellow · Monthly plan · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="slanted-roof-yellow--monthly--pole-cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/slanted-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Slanted Roof</h3><p>Light Yellow · Monthly plan · Pole-mount kit · Flower feeding cup</p><small>$149.00 + $19.00 + $12.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Slanted Roof · Light Yellow · Monthly plan · Pole-mount kit · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Slanted Roof · Light Yellow · Monthly plan · Pole-mount kit · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Slanted Roof · Light Yellow · Monthly plan · Pole-mount kit · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Slanted Roof · Light Yellow · Monthly plan · Pole-mount kit · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="slanted-roof-yellow--annual--none" hidden>
+      <img loading="lazy" src="assets/home/catalog/slanted-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Slanted Roof</h3><p>Light Yellow · Annual plan · No add-ons</p><small>$149.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Slanted Roof · Light Yellow · Annual plan · No add-ons">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Slanted Roof · Light Yellow · Annual plan · No add-ons">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Slanted Roof · Light Yellow · Annual plan · No add-ons">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Slanted Roof · Light Yellow · Annual plan · No add-ons">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="slanted-roof-yellow--annual--pole" hidden>
+      <img loading="lazy" src="assets/home/catalog/slanted-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Slanted Roof</h3><p>Light Yellow · Annual plan · Pole-mount kit</p><small>$149.00 + $19.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Slanted Roof · Light Yellow · Annual plan · Pole-mount kit">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Slanted Roof · Light Yellow · Annual plan · Pole-mount kit">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Slanted Roof · Light Yellow · Annual plan · Pole-mount kit">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Slanted Roof · Light Yellow · Annual plan · Pole-mount kit">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="slanted-roof-yellow--annual--cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/slanted-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Slanted Roof</h3><p>Light Yellow · Annual plan · Flower feeding cup</p><small>$149.00 + $12.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Slanted Roof · Light Yellow · Annual plan · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Slanted Roof · Light Yellow · Annual plan · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Slanted Roof · Light Yellow · Annual plan · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Slanted Roof · Light Yellow · Annual plan · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="slanted-roof-yellow--annual--pole-cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/slanted-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Slanted Roof</h3><p>Light Yellow · Annual plan · Pole-mount kit · Flower feeding cup</p><small>$149.00 + $19.00 + $12.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Slanted Roof · Light Yellow · Annual plan · Pole-mount kit · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Slanted Roof · Light Yellow · Annual plan · Pole-mount kit · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Slanted Roof · Light Yellow · Annual plan · Pole-mount kit · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Slanted Roof · Light Yellow · Annual plan · Pole-mount kit · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="folding-roof-white--monthly--none" hidden>
+      <img loading="lazy" src="assets/home/catalog/folding-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Folded Roof</h3><p>White Woodgrain · Monthly plan · No add-ons</p><small>$149.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Folded Roof · White Woodgrain · Monthly plan · No add-ons">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Folded Roof · White Woodgrain · Monthly plan · No add-ons">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Folded Roof · White Woodgrain · Monthly plan · No add-ons">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Folded Roof · White Woodgrain · Monthly plan · No add-ons">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="folding-roof-white--monthly--pole" hidden>
+      <img loading="lazy" src="assets/home/catalog/folding-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Folded Roof</h3><p>White Woodgrain · Monthly plan · Pole-mount kit</p><small>$149.00 + $19.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Folded Roof · White Woodgrain · Monthly plan · Pole-mount kit">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Folded Roof · White Woodgrain · Monthly plan · Pole-mount kit">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Folded Roof · White Woodgrain · Monthly plan · Pole-mount kit">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Folded Roof · White Woodgrain · Monthly plan · Pole-mount kit">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="folding-roof-white--monthly--cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/folding-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Folded Roof</h3><p>White Woodgrain · Monthly plan · Flower feeding cup</p><small>$149.00 + $12.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Folded Roof · White Woodgrain · Monthly plan · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Folded Roof · White Woodgrain · Monthly plan · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Folded Roof · White Woodgrain · Monthly plan · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Folded Roof · White Woodgrain · Monthly plan · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="folding-roof-white--monthly--pole-cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/folding-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Folded Roof</h3><p>White Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup</p><small>$149.00 + $19.00 + $12.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Folded Roof · White Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Folded Roof · White Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Folded Roof · White Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Folded Roof · White Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="folding-roof-white--annual--none" hidden>
+      <img loading="lazy" src="assets/home/catalog/folding-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Folded Roof</h3><p>White Woodgrain · Annual plan · No add-ons</p><small>$149.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Folded Roof · White Woodgrain · Annual plan · No add-ons">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Folded Roof · White Woodgrain · Annual plan · No add-ons">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Folded Roof · White Woodgrain · Annual plan · No add-ons">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Folded Roof · White Woodgrain · Annual plan · No add-ons">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="folding-roof-white--annual--pole" hidden>
+      <img loading="lazy" src="assets/home/catalog/folding-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Folded Roof</h3><p>White Woodgrain · Annual plan · Pole-mount kit</p><small>$149.00 + $19.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Folded Roof · White Woodgrain · Annual plan · Pole-mount kit">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Folded Roof · White Woodgrain · Annual plan · Pole-mount kit">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Folded Roof · White Woodgrain · Annual plan · Pole-mount kit">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Folded Roof · White Woodgrain · Annual plan · Pole-mount kit">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="folding-roof-white--annual--cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/folding-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Folded Roof</h3><p>White Woodgrain · Annual plan · Flower feeding cup</p><small>$149.00 + $12.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Folded Roof · White Woodgrain · Annual plan · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Folded Roof · White Woodgrain · Annual plan · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Folded Roof · White Woodgrain · Annual plan · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Folded Roof · White Woodgrain · Annual plan · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="folding-roof-white--annual--pole-cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/folding-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Folded Roof</h3><p>White Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup</p><small>$149.00 + $19.00 + $12.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Folded Roof · White Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Folded Roof · White Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Folded Roof · White Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Folded Roof · White Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="hexagon-wood--monthly--none" hidden>
+      <img loading="lazy" src="assets/home/catalog/hexagon.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Hexagon</h3><p>Natural Woodgrain · Monthly plan · No add-ons</p><small>$149.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Hexagon · Natural Woodgrain · Monthly plan · No add-ons">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Hexagon · Natural Woodgrain · Monthly plan · No add-ons">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Hexagon · Natural Woodgrain · Monthly plan · No add-ons">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Hexagon · Natural Woodgrain · Monthly plan · No add-ons">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="hexagon-wood--monthly--pole" hidden>
+      <img loading="lazy" src="assets/home/catalog/hexagon.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Hexagon</h3><p>Natural Woodgrain · Monthly plan · Pole-mount kit</p><small>$149.00 + $19.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Hexagon · Natural Woodgrain · Monthly plan · Pole-mount kit">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Hexagon · Natural Woodgrain · Monthly plan · Pole-mount kit">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Hexagon · Natural Woodgrain · Monthly plan · Pole-mount kit">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Hexagon · Natural Woodgrain · Monthly plan · Pole-mount kit">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="hexagon-wood--monthly--cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/hexagon.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Hexagon</h3><p>Natural Woodgrain · Monthly plan · Flower feeding cup</p><small>$149.00 + $12.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Hexagon · Natural Woodgrain · Monthly plan · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Hexagon · Natural Woodgrain · Monthly plan · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Hexagon · Natural Woodgrain · Monthly plan · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Hexagon · Natural Woodgrain · Monthly plan · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="hexagon-wood--monthly--pole-cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/hexagon.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Hexagon</h3><p>Natural Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup</p><small>$149.00 + $19.00 + $12.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Hexagon · Natural Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Hexagon · Natural Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Hexagon · Natural Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Hexagon · Natural Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="hexagon-wood--annual--none" hidden>
+      <img loading="lazy" src="assets/home/catalog/hexagon.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Hexagon</h3><p>Natural Woodgrain · Annual plan · No add-ons</p><small>$149.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Hexagon · Natural Woodgrain · Annual plan · No add-ons">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Hexagon · Natural Woodgrain · Annual plan · No add-ons">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Hexagon · Natural Woodgrain · Annual plan · No add-ons">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Hexagon · Natural Woodgrain · Annual plan · No add-ons">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="hexagon-wood--annual--pole" hidden>
+      <img loading="lazy" src="assets/home/catalog/hexagon.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Hexagon</h3><p>Natural Woodgrain · Annual plan · Pole-mount kit</p><small>$149.00 + $19.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Hexagon · Natural Woodgrain · Annual plan · Pole-mount kit">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Hexagon · Natural Woodgrain · Annual plan · Pole-mount kit">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Hexagon · Natural Woodgrain · Annual plan · Pole-mount kit">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Hexagon · Natural Woodgrain · Annual plan · Pole-mount kit">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="hexagon-wood--annual--cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/hexagon.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Hexagon</h3><p>Natural Woodgrain · Annual plan · Flower feeding cup</p><small>$149.00 + $12.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Hexagon · Natural Woodgrain · Annual plan · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Hexagon · Natural Woodgrain · Annual plan · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Hexagon · Natural Woodgrain · Annual plan · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Hexagon · Natural Woodgrain · Annual plan · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="hexagon-wood--annual--pole-cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/hexagon.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Hexagon</h3><p>Natural Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup</p><small>$149.00 + $19.00 + $12.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Hexagon · Natural Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Hexagon · Natural Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Hexagon · Natural Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Hexagon · Natural Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="curved-white--monthly--none" hidden>
+      <img loading="lazy" src="assets/home/catalog/curved.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Curve</h3><p>White Woodgrain · Monthly plan · No add-ons</p><small>$149.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Curve · White Woodgrain · Monthly plan · No add-ons">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Curve · White Woodgrain · Monthly plan · No add-ons">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Curve · White Woodgrain · Monthly plan · No add-ons">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Curve · White Woodgrain · Monthly plan · No add-ons">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="curved-white--monthly--pole" hidden>
+      <img loading="lazy" src="assets/home/catalog/curved.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Curve</h3><p>White Woodgrain · Monthly plan · Pole-mount kit</p><small>$149.00 + $19.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Curve · White Woodgrain · Monthly plan · Pole-mount kit">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Curve · White Woodgrain · Monthly plan · Pole-mount kit">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Curve · White Woodgrain · Monthly plan · Pole-mount kit">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Curve · White Woodgrain · Monthly plan · Pole-mount kit">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="curved-white--monthly--cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/curved.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Curve</h3><p>White Woodgrain · Monthly plan · Flower feeding cup</p><small>$149.00 + $12.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Curve · White Woodgrain · Monthly plan · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Curve · White Woodgrain · Monthly plan · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Curve · White Woodgrain · Monthly plan · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Curve · White Woodgrain · Monthly plan · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="curved-white--monthly--pole-cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/curved.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Curve</h3><p>White Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup</p><small>$149.00 + $19.00 + $12.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Curve · White Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Curve · White Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Curve · White Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Curve · White Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="curved-white--annual--none" hidden>
+      <img loading="lazy" src="assets/home/catalog/curved.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Curve</h3><p>White Woodgrain · Annual plan · No add-ons</p><small>$149.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Curve · White Woodgrain · Annual plan · No add-ons">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Curve · White Woodgrain · Annual plan · No add-ons">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Curve · White Woodgrain · Annual plan · No add-ons">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Curve · White Woodgrain · Annual plan · No add-ons">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="curved-white--annual--pole" hidden>
+      <img loading="lazy" src="assets/home/catalog/curved.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Curve</h3><p>White Woodgrain · Annual plan · Pole-mount kit</p><small>$149.00 + $19.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Curve · White Woodgrain · Annual plan · Pole-mount kit">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Curve · White Woodgrain · Annual plan · Pole-mount kit">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Curve · White Woodgrain · Annual plan · Pole-mount kit">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Curve · White Woodgrain · Annual plan · Pole-mount kit">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="curved-white--annual--cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/curved.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Curve</h3><p>White Woodgrain · Annual plan · Flower feeding cup</p><small>$149.00 + $12.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Curve · White Woodgrain · Annual plan · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Curve · White Woodgrain · Annual plan · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Curve · White Woodgrain · Annual plan · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Curve · White Woodgrain · Annual plan · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="curved-white--annual--pole-cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/curved.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Curve</h3><p>White Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup</p><small>$149.00 + $19.00 + $12.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Curve · White Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Curve · White Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Curve · White Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Curve · White Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="square-dark--monthly--none" hidden>
+      <img loading="lazy" src="assets/home/catalog/square.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Square House</h3><p>Dark Woodgrain · Monthly plan · No add-ons</p><small>$149.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Square House · Dark Woodgrain · Monthly plan · No add-ons">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Square House · Dark Woodgrain · Monthly plan · No add-ons">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Square House · Dark Woodgrain · Monthly plan · No add-ons">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Square House · Dark Woodgrain · Monthly plan · No add-ons">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="square-dark--monthly--pole" hidden>
+      <img loading="lazy" src="assets/home/catalog/square.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Square House</h3><p>Dark Woodgrain · Monthly plan · Pole-mount kit</p><small>$149.00 + $19.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Square House · Dark Woodgrain · Monthly plan · Pole-mount kit">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Square House · Dark Woodgrain · Monthly plan · Pole-mount kit">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Square House · Dark Woodgrain · Monthly plan · Pole-mount kit">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Square House · Dark Woodgrain · Monthly plan · Pole-mount kit">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="square-dark--monthly--cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/square.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Square House</h3><p>Dark Woodgrain · Monthly plan · Flower feeding cup</p><small>$149.00 + $12.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Square House · Dark Woodgrain · Monthly plan · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Square House · Dark Woodgrain · Monthly plan · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Square House · Dark Woodgrain · Monthly plan · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Square House · Dark Woodgrain · Monthly plan · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="square-dark--monthly--pole-cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/square.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Square House</h3><p>Dark Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup</p><small>$149.00 + $19.00 + $12.00 + $4.99/mo</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Square House · Dark Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Square House · Dark Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Square House · Dark Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Square House · Dark Woodgrain · Monthly plan · Pole-mount kit · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="square-dark--annual--none" hidden>
+      <img loading="lazy" src="assets/home/catalog/square.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Square House</h3><p>Dark Woodgrain · Annual plan · No add-ons</p><small>$149.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Square House · Dark Woodgrain · Annual plan · No add-ons">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Square House · Dark Woodgrain · Annual plan · No add-ons">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Square House · Dark Woodgrain · Annual plan · No add-ons">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Square House · Dark Woodgrain · Annual plan · No add-ons">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="square-dark--annual--pole" hidden>
+      <img loading="lazy" src="assets/home/catalog/square.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Square House</h3><p>Dark Woodgrain · Annual plan · Pole-mount kit</p><small>$149.00 + $19.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Square House · Dark Woodgrain · Annual plan · Pole-mount kit">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Square House · Dark Woodgrain · Annual plan · Pole-mount kit">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Square House · Dark Woodgrain · Annual plan · Pole-mount kit">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Square House · Dark Woodgrain · Annual plan · Pole-mount kit">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="square-dark--annual--cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/square.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Square House</h3><p>Dark Woodgrain · Annual plan · Flower feeding cup</p><small>$149.00 + $12.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Square House · Dark Woodgrain · Annual plan · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Square House · Dark Woodgrain · Annual plan · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Square House · Dark Woodgrain · Annual plan · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Square House · Dark Woodgrain · Annual plan · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="square-dark--annual--pole-cup" hidden>
+      <img loading="lazy" src="assets/home/catalog/square.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>ZooBuddy Square House</h3><p>Dark Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup</p><small>$149.00 + $19.00 + $12.00 + $49.99/yr</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · ZooBuddy Square House · Dark Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">
+          <button type="button" data-qty="-1" aria-label="Remove one · ZooBuddy Square House · Dark Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · ZooBuddy Square House · Dark Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · ZooBuddy Square House · Dark Woodgrain · Annual plan · Pole-mount kit · Flower feeding cup">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="classic-red-roof" hidden>
+      <img loading="lazy" src="assets/home/catalog/red-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>Red Roof</h3><p>Classic Series</p><small>$149.00</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · Red Roof · Classic Series">
+          <button type="button" data-qty="-1" aria-label="Remove one · Red Roof · Classic Series">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · Red Roof · Classic Series">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · Red Roof · Classic Series">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="classic-classic-roof" hidden>
+      <img loading="lazy" src="assets/home/catalog/classic-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>Classic House</h3><p>Classic Series</p><small>$149.00</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · Classic House · Classic Series">
+          <button type="button" data-qty="-1" aria-label="Remove one · Classic House · Classic Series">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · Classic House · Classic Series">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · Classic House · Classic Series">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="classic-open-tray" hidden>
+      <img loading="lazy" src="assets/home/catalog/open-tray.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>Open Tray</h3><p>Classic Series</p><small>$149.00</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · Open Tray · Classic Series">
+          <button type="button" data-qty="-1" aria-label="Remove one · Open Tray · Classic Series">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · Open Tray · Classic Series">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · Open Tray · Classic Series">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="classic-hanging" hidden>
+      <img loading="lazy" src="assets/home/catalog/hanging.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>Garden Hanging</h3><p>Classic Series</p><small>$149.00</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · Garden Hanging · Classic Series">
+          <button type="button" data-qty="-1" aria-label="Remove one · Garden Hanging · Classic Series">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · Garden Hanging · Classic Series">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · Garden Hanging · Classic Series">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="classic-pinecone" hidden>
+      <img loading="lazy" src="assets/home/catalog/pinecone.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>Pinecone Roof</h3><p>Classic Series</p><small>$149.00</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · Pinecone Roof · Classic Series">
+          <button type="button" data-qty="-1" aria-label="Remove one · Pinecone Roof · Classic Series">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · Pinecone Roof · Classic Series">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · Pinecone Roof · Classic Series">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="materials-minimal" hidden>
+      <img loading="lazy" src="assets/home/catalog/minimal.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>Open Frame</h3><p>New Materials Series</p><small>$149.00</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · Open Frame · New Materials Series">
+          <button type="button" data-qty="-1" aria-label="Remove one · Open Frame · New Materials Series">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · Open Frame · New Materials Series">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · Open Frame · New Materials Series">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="materials-slanted-roof" hidden>
+      <img loading="lazy" src="assets/home/catalog/slanted-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>Slanted Roof</h3><p>New Materials Series</p><small>$149.00</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · Slanted Roof · New Materials Series">
+          <button type="button" data-qty="-1" aria-label="Remove one · Slanted Roof · New Materials Series">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · Slanted Roof · New Materials Series">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · Slanted Roof · New Materials Series">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="materials-folding-roof" hidden>
+      <img loading="lazy" src="assets/home/catalog/folding-roof.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>Folded Roof</h3><p>New Materials Series</p><small>$149.00</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · Folded Roof · New Materials Series">
+          <button type="button" data-qty="-1" aria-label="Remove one · Folded Roof · New Materials Series">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · Folded Roof · New Materials Series">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · Folded Roof · New Materials Series">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="materials-hexagon" hidden>
+      <img loading="lazy" src="assets/home/catalog/hexagon.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>Hexagon</h3><p>New Materials Series</p><small>$149.00</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · Hexagon · New Materials Series">
+          <button type="button" data-qty="-1" aria-label="Remove one · Hexagon · New Materials Series">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · Hexagon · New Materials Series">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · Hexagon · New Materials Series">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="materials-curved" hidden>
+      <img loading="lazy" src="assets/home/catalog/curved.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>Curve</h3><p>New Materials Series</p><small>$149.00</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · Curve · New Materials Series">
+          <button type="button" data-qty="-1" aria-label="Remove one · Curve · New Materials Series">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · Curve · New Materials Series">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · Curve · New Materials Series">Remove</button>
+      </div>
+    </li><li class="cart-row" data-variant="materials-square" hidden>
+      <img loading="lazy" src="assets/home/catalog/square.webp" alt="" width="88" height="88">
+      <div class="cart-item-copy"><h3>Square House</h3><p>New Materials Series</p><small>$149.00</small></div>
+      <div class="cart-item-actions">
+        <div class="quantity-stepper" role="group" aria-label="Items · Square House · New Materials Series">
+          <button type="button" data-qty="-1" aria-label="Remove one · Square House · New Materials Series">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Add one · Square House · New Materials Series">+</button>
+        </div>
+        <button class="cart-remove" type="button" data-remove aria-label="Remove · Square House · New Materials Series">Remove</button>
+      </div>
+    </li></ul>
+      </div>
+      <div class="cart-foot"><form method="dialog"><button class="button button-primary">Continue browsing</button></form></div>
+      <p class="visually-hidden" data-cart-status role="status" data-units="Items"></p>
+    </div>
+  </dialog>
+  <div class="footer-reveal-edge" id="footer-reveal" aria-hidden="true"></div>
+  <footer class="home-footer scenic-footer" id="site-footer">
+    <div class="footer-backdrop" aria-hidden="true">
+      <img src="assets/home/footer-cinematic.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+      <video class="footer-film" muted playsinline preload="none" poster="assets/home/footer-cinematic.webp" data-src="assets/home/footer-cinematic.mp4"></video>
+    </div>
+    <div class="footer-inner">
+      <div class="footer-main" id="site-map">
+        <address class="footer-contact" id="footer-contact">
+          <p>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span>Mon–Fri, 9:00 am–6:00 pm (AEST)</span>
+          </p>
+          <a href="mailto:support@ozpuffify.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+            <span>support@ozpuffify.com</span>
+          </a>
+        </address>
+        <nav aria-label="Site links">
+          <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#recognition">Brand</a></li>
+            <li><a href="#online-vape">About Us</a></li>
+            <li><a href="#footer-contact">Contact Us</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Product links">
+          <ul>
+            <li><a href="#lineup-iget-one-title">IGET ONE</a></li>
+            <li><a href="#lineup-bar-plus-title">IGET BAR PLUS S3 POD</a></li>
+            <li><a href="#lineup-bar-pro-title">IGET BAR PRO</a></li>
+            <li><a href="#lineup-alibarbar-title">ALIBARBAR INGOT</a></li>
+            <li><a href="#site-account" data-header-dialog="Flash Sales" aria-haspopup="dialog" aria-controls="site-account">Flash Sales</a></li>
+          </ul>
+        </nav>
+        <section class="footer-newsletter" aria-labelledby="footer-newsletter-title">
+          <h3 id="footer-newsletter-title">Join the Movement</h3>
+          <p>Get exclusive deals, discounts and more.</p>
+          <form class="footer-email-form" data-newsletter data-unavailable="Newsletter signup will be available once the storefront is connected.">
+            <label class="visually-hidden" for="footer-email">Email address</label>
+            <div class="footer-email-control">
+              <input id="footer-email" type="email" autocomplete="email" inputmode="email" placeholder="Your email" required disabled>
+              <button class="button button-primary button-medium" type="submit" aria-label="Subscribe" disabled>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+              </button>
+            </div>
+            <p class="footer-newsletter-status" role="status"></p>
+          </form>
+        </section>
+      </div>
+      <div class="footer-meta">
+        <div class="footer-payment">
+          <span>Supported payment</span>
+          <span class="footer-payment-method">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-5 9 5H3zm2 11h14M7 12v5m5-5v5m5-5v5"/></svg>
+            Bank transfer
+          </span>
+        </div>
+        <nav class="footer-utilities" aria-label="Footer links">
+          <ul>
+            <li><span aria-disabled="true">Privacy</span></li>
+            <li><span aria-disabled="true">Terms</span></li>
+            <li><a href="./design-previews/returns-refunds-policy.html">Return</a></li>
+            <li><a href="#site-map">Sitemap</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-end">
+        <a class="footer-top" href="#top"><span>Back to top</span><span class="footer-top-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></span></a>
+        <a class="footer-signature" href="#top" aria-label="Oz Puffify home">
+          <span class="footer-signature-badge" aria-hidden="true">LOGO</span>
+          <span class="footer-signature-wordmark" aria-hidden="true">LOGO</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
 </html>

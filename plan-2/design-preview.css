@@ -1,0 +1,52 @@
+.home-hers.forest-home:has(.design-preview-bar) {
+  --design-preview-height: 48px;
+  --chapter-nav-space: calc(76px + var(--design-preview-height));
+}
+
+.design-preview-bar {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 31;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: var(--design-preview-height);
+  padding-inline: 12px;
+  background: #301c21;
+  color: #fff3f1;
+  font-size: calc(14px / var(--home-desktop-scale, 1));
+  line-height: 1;
+  white-space: nowrap;
+  zoom: var(--home-desktop-scale, 1);
+}
+
+#design-preview-label { margin-inline-end: 10px; color: #e3c5cb; }
+
+.design-preview-bar a {
+  display: grid;
+  place-items: center;
+  min-block-size: 40px;
+  padding-inline: 14px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: inherit;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.design-preview-bar a:hover { background: #4c2c35; }
+.design-preview-bar a[aria-current="page"] { color: #5b2631; background: #ffe5e5; }
+.design-preview-bar a:focus-visible { outline: 2px solid #fff3f1; outline-offset: 2px; }
+.home-hers.forest-home:has(.design-preview-bar) .home-overlay-navigation { inset-block-start: var(--design-preview-height); }
+.home-hers.forest-home:has(.design-preview-bar) .skip-link { z-index: 32; }
+
+@media (max-width: 460px) {
+  .design-preview-bar { gap: 3px; padding-inline: 8px; font-size: 12px; }
+  .design-preview-bar a { padding-inline: 5px; }
+  #design-preview-label { margin-inline-end: 2px; }
+}
+
+@media (max-width: 360px) {
+  #design-preview-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}

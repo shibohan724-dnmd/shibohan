@@ -1,0 +1,127 @@
+/* Second-site interaction palette. See docs/SECOND-SITE-INTERACTION-COLOURS.md. */
+:root {
+  --interaction-red: #d91b2b;
+  --interaction-hover: #b81323;
+  --interaction-pressed: #931424;
+  --interaction-tint: #fff0ef;
+  --interaction-tint-hover: #fbd9d9;
+  --interaction-on-red: #fff;
+  --interaction-disabled-bg: #ece8e5;
+  --interaction-disabled-text: #645a58;
+}
+
+/* Warm surfaces and ink support the red actions across the English homepage. */
+.home-page.home-hers.forest-home {
+  --surface-paper: #fdfbf9;
+  --surface-warm: #f3eae5;
+  --surface-ink: #291f1e;
+  --surface-muted-ink: #514744;
+  --surface-line: #dbcac5;
+  --surface-deep: #572128;
+  --surface-light-accent: #ffb9b7;
+  --home-section-ink: var(--interaction-pressed);
+
+  --forest-paper: var(--surface-paper);
+  --forest-linen: var(--interaction-tint);
+  --forest-fog: var(--surface-warm);
+  --forest-ink: var(--surface-ink);
+  --forest-charcoal: var(--surface-muted-ink);
+  --forest-obsidian: #1c1716;
+  --forest-line: var(--surface-line);
+  --forest-lime: var(--interaction-red);
+  --home-primary: var(--interaction-red);
+  --home-yellow: var(--interaction-red);
+  --home-footer-surface: var(--surface-deep);
+  --color-primary-seed-green: var(--surface-ink);
+  --color-primary-seed-green-10: rgb(41 31 30 / .10);
+  --color-primary-soft-green: var(--surface-muted-ink);
+  --color-primary-snow-white: var(--surface-paper);
+  --color-neutral-faded-green-20: var(--surface-line);
+  --color-neutral-faded-green-40: #a58d86;
+  --color-neutral-foam-white: var(--surface-warm);
+  --color-neutral-yellowish-white: var(--interaction-tint);
+  --color-brand-primary: var(--interaction-red);
+  --color-brand-primary-hover: var(--interaction-hover);
+  --color-series-classic-rgb: 87 33 40;
+  --color-series-materials-rgb: 104 52 55;
+  background-color: var(--surface-paper);
+}
+
+.home-hers.forest-home .announcement {
+  background: var(--interaction-tint);
+  color: var(--interaction-pressed);
+}
+
+.home-hers.forest-home :is(.editorial-hero, .new-arrival, .online-vape-section, .scenic-footer) {
+  --home-section-ink: var(--surface-light-accent);
+}
+.home-hers.forest-home .scenic-footer { --home-footer-surface: var(--surface-deep); }
+.home-hers.forest-home .lineup-card:has(#lineup-classic-title) .lineup-picture { background: var(--surface-warm); }
+.home-hers.forest-home .lineup-card:has(#lineup-materials-title) .lineup-picture { background: var(--interaction-tint); }
+.home-hers.forest-home .series-screen::before { background: rgb(65 22 29 / .77); }
+.home-hers.forest-home .app-download-stage { --home-primary: var(--surface-light-accent); }
+.home-hers.forest-home .app-step-number,
+.home-hers.forest-home .forest-app-bar small { color: var(--surface-light-accent); }
+.home-hers.forest-home .forest-hero-actions .text-link { color: var(--interaction-pressed); }
+
+
+.home-hers.forest-home :is(.forest-hero-actions .button, .button-primary, .collection-cart-button, .footer-email-control button):not(:disabled):not([aria-disabled="true"]),
+.home-hers.forest-home :is(.series-switch button, .structure-part):is([aria-pressed="true"], [aria-current="true"]):not(:disabled, [aria-disabled="true"]) {
+  color: var(--interaction-on-red);
+  background: var(--interaction-red);
+  border-color: var(--interaction-red);
+}
+
+.home-hers.forest-home :is(.button-secondary, .button-light):not(.forest-hero-actions .button, :disabled, [aria-disabled="true"]) {
+  color: var(--interaction-pressed);
+  background: var(--interaction-tint);
+  border-color: var(--interaction-tint-hover);
+}
+
+.home-hers.forest-home .app-index a[aria-current="step"] { color: var(--interaction-pressed); }
+.home-hers.forest-home .app-index li:has(> a[aria-current="step"]) { border-block-end-color: var(--interaction-red); }
+.home-hers.forest-home .app-index a[aria-current="step"]::after { background: var(--interaction-red); }
+
+.home-hers.forest-home :is(.home-menu-trigger, .cart-trigger)[aria-expanded="true"],
+.home-hers.forest-home details[open] > summary {
+  color: var(--interaction-pressed);
+  background-color: var(--interaction-tint);
+}
+
+.home-hers.forest-home .home-faq details[open] > summary {
+  background-color: var(--interaction-tint-hover);
+}
+
+@media (hover: hover) {
+  .home-hers.forest-home :is(.forest-hero-actions .button, .button-primary, .collection-cart-button, .footer-email-control button, .series-switch button[aria-pressed="true"], .structure-part[aria-pressed="true"], .structure-part[aria-current="true"]):not(:disabled):not([aria-disabled="true"]):hover {
+    color: var(--interaction-on-red);
+    background: var(--interaction-hover);
+    border-color: var(--interaction-hover);
+  }
+
+  .home-hers.forest-home :is(.button-secondary, .button-light, .home-overlay-navigation .home-primary-links a, .home-overlay-navigation .header-menu-trigger, .header-auth button, .cart-trigger, .forest-overview-links a, .home-menu-close, .account-close, .cart-close, .quantity-stepper button, .gallery-paging-icons button, button[data-direction], .series-switch button, .structure-part):not(:disabled, [aria-disabled="true"], [aria-pressed="true"], [aria-current="true"], .forest-hero-actions .button, .button-primary, .collection-cart-button):hover {
+    color: var(--interaction-pressed);
+    background-color: var(--interaction-tint-hover);
+  }
+
+  .home-hers.forest-home .home-faq summary:hover { color: var(--interaction-pressed); }
+  .home-hers.forest-home :is(.text-link, .app-index a):hover { color: var(--interaction-hover); }
+}
+
+.home-hers.forest-home :is(.button, .collection-cart-button, .footer-email-control button, .series-switch button, .structure-part, .header-auth button, .cart-trigger, .home-primary-links a, .home-menu-trigger, button[data-direction], .quantity-stepper button):not(:disabled):not([aria-disabled="true"]):active {
+  color: var(--interaction-on-red);
+  background: var(--interaction-pressed);
+  border-color: var(--interaction-pressed);
+}
+
+.home-hers.forest-home :is(.button, .collection-cart-button, .footer-email-control button):is(:disabled, [aria-disabled="true"]) {
+  color: var(--interaction-disabled-text);
+  background: var(--interaction-disabled-bg);
+  border-color: var(--interaction-disabled-bg);
+}
+
+.home-hers.forest-home :is(a, button, summary, input, select):focus-visible {
+  outline: 2px solid var(--interaction-red);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--interaction-on-red);
+}
