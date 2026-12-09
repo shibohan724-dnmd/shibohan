@@ -1,37 +1,3 @@
-const arrivalSelector = document.querySelector('.arrival-selector');
-if (arrivalSelector) {
-  const tabs = [...arrivalSelector.querySelectorAll('[role="tab"]')];
-  const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
-
-  function selectArrival(index) {
-    tabs.forEach((tab, position) => {
-      const selected = position === index;
-      tab.setAttribute('aria-selected', String(selected));
-      tab.tabIndex = selected ? 0 : -1;
-      panels[position].hidden = !selected;
-    });
-  }
-
-  tabs.forEach((tab, index) => tab.addEventListener('click', () => selectArrival(index)));
-  arrivalSelector.addEventListener('keydown', event => {
-    const index = tabs.indexOf(event.target);
-    if (index === -1) return;
-
-    let nextIndex;
-    switch (event.key) {
-      case 'ArrowRight': nextIndex = (index + 1) % tabs.length; break;
-      case 'ArrowLeft': nextIndex = (index - 1 + tabs.length) % tabs.length; break;
-      case 'Home': nextIndex = 0; break;
-      case 'End': nextIndex = tabs.length - 1; break;
-      default: return;
-    }
-    event.preventDefault();
-    selectArrival(nextIndex);
-    tabs[nextIndex].focus();
-  });
-  arrivalSelector.hidden = false;
-}
-
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 for (const carousel of document.querySelectorAll('[data-carousel]')) {
   const track = carousel.querySelector('[data-carousel-track]');
