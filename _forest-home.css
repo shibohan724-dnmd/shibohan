@@ -1,4 +1,3 @@
-/* Wise reference applied to ZooBuddy's existing bilingual homepage. */
 html:has(.forest-home, .forest-product) { scroll-behavior: auto; }
 
 .home-page.home-hers.forest-home,

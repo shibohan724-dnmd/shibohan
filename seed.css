@@ -55,7 +55,7 @@
   --size-025: 0.0625rem;
   --size-037: 0.09375rem;
 
-  /* ZooBuddy brand accent */
+  /* Brand accent */
   --color-accent-sunflower: var(--color-brand-primary);
   --color-rating-star: #FFC928;
 
@@ -369,7 +369,7 @@
   --wordmark-space: clamp(120px, calc(48svh - var(--header-height) - var(--announcement-height) - var(--hero-edge)), 420px);
   --wordmark-open-width: clamp(285px, 46vw, 870px);
   --wordmark-sprig-opacity: .25;
-  --wordmark-bird-opacity: .36;
+  --wordmark-symbol-opacity: .36;
   --wordmark-art-fade-distance: .62;
   --hero-open-inset: clamp(18px, 4.8vw, 108px);
   --mast-inset: clamp(20px, 4.4vw, 92px);
@@ -392,7 +392,7 @@
     --wordmark-space: clamp(82px, 14svh, 142px);
     --wordmark-open-width: min(83vw, 480px);
     --wordmark-art-clearance: clamp(14px, 2.4svh, 24px);
-    --wordmark-bird-opacity: .46;
+    --wordmark-symbol-opacity: .46;
     --hero-open-inset: clamp(5px, 1.7vw, 12px);
     --mast-inset: 16px;
     --hero-title-size: var(--type-display-size);

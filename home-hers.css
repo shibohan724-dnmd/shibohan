@@ -78,7 +78,6 @@
 .home-hers .recognition-note { max-width: none; }
 .home-hers .recognition-card { min-height: 96px; border: 0; border-radius: 0; background: transparent; }
 .home-hers .recognition-logo { display: block; width: 100%; max-width: 168px; height: 52px; object-fit: contain; filter: brightness(0); opacity: .65; }
-.home-hers [data-recognition-logo="birdlife"] .recognition-logo { max-width: 86px; height: 64px; }
 .home-hers .reviews-panel { color: var(--home-ink); background: transparent; }
 .home-hers .review-card { color: var(--home-ink); background: var(--home-card-surface); border: 0; border-radius: var(--home-radius-product); }
 .home-hers .review-author { font-weight: 500; }
@@ -303,7 +302,6 @@
 .home-hers .recognition-track { grid-template-columns: repeat(6,minmax(0,1fr)); grid-auto-flow: row; gap: 12px; margin: 0; padding: 0; overflow: visible; }
 .home-hers .recognition-card { min-height: 48px; padding: 4px; }
 .home-hers .recognition-logo { max-width: 112px; height: 32px; filter: brightness(0) saturate(100%) invert(19%) sepia(26%) saturate(580%) hue-rotate(73deg) brightness(90%) contrast(94%); opacity: 1; }
-.home-hers [data-recognition-logo="birdlife"] .recognition-logo { max-width: 62px; height: 42px; }
 .home-hers .support-panel { color: var(--home-ink); background: transparent; }
 .home-hers .support-grid { --support-icon-size: 32px; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px clamp(12px, 2vw, 28px); margin-top: 0; }
 .home-hers .support-grid > div {

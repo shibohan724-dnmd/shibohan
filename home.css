@@ -55,7 +55,7 @@ html:has(.home-page) { --header-height: var(--site-nav-height); }
   width: min(17vw, calc(var(--wordmark-space) * .68), 280px);
   aspect-ratio: 638 / 596;
   background-image: url("assets/home/masthead-budgie.webp");
-  opacity: var(--wordmark-bird-opacity);
+  opacity: var(--wordmark-symbol-opacity);
 }
 @media (min-width: 761px) and (max-width: 940px) and (orientation: portrait) {
   .wordmark-enhanced .wordmark-stage::before { left: -4%; width: 20vw; }

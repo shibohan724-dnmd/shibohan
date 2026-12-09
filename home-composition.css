@@ -136,7 +136,7 @@
   line-height: var(--type-section-leading);
   font-weight: var(--type-section-weight);
 }
-/* Keep the feeder inside the scene crop on wide, short viewports. */
+/* Keep the product inside the scene crop on wide, short viewports. */
 .home-hers .lineup-chapter > .home-inner {
   width: min(calc(100% - 2 * var(--page-inset)), var(--grid-width), calc(3 * var(--lineup-media-height) * var(--lineup-wide-ratio) + 2 * var(--lineup-gap)));
 }

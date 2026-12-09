@@ -6,7 +6,7 @@
   const items = drawer.querySelector('.cart-items');
   const status = drawer.querySelector('[data-cart-status]');
   const rows = [...items.querySelectorAll('[data-variant]')];
-  const key = 'zoobuddy-review-cart-v1';
+  const key = 'ozpuffify-preview-cart-v1';
   const offline = location.protocol === 'file:';
   let quantities = {};
   let storageAvailable = true;
@@ -66,7 +66,7 @@
   }
   if (offline) {
     // Local-file storage can be isolated per HTML file. Carry selections between offline pages.
-    const incoming = new URL(location.href).searchParams.get('zb-cart');
+    const incoming = new URL(location.href).searchParams.get('preview-cart');
     if (incoming !== null) {
       try { saveCart(JSON.parse(incoming)); } catch { /* Ignore invalid links. */ }
     }
@@ -74,8 +74,8 @@
       const link = event.target.closest('a[href]');
       if (!link || link.getAttribute('href').startsWith('#')) return;
       const url = new URL(link.href);
-      if (url.protocol !== 'file:' || !/\/(?:index|product(?:-[a-z-]+)?|flagship|design-system)\.html$/.test(url.pathname) || url.pathname === location.pathname) return;
-      url.searchParams.set('zb-cart', JSON.stringify(quantities));
+      if (url.protocol !== 'file:' || !/\/(?:index|design-options)\.html$/.test(url.pathname) || url.pathname === location.pathname) return;
+      url.searchParams.set('preview-cart', JSON.stringify(quantities));
       link.href = url.href;
     }, true);
   }
@@ -94,22 +94,6 @@
     const row = control.closest('[data-variant]');
     await change(row.dataset.variant, Number(control.dataset.qty || 0), control.hasAttribute('data-remove'));
     if (row.hidden) (items.querySelector('li:not([hidden]) button') || empty.querySelector('a')).focus();
-  });
-  document.addEventListener('click', async event => {
-    if (!event.target.closest('#cart-preview')) return;
-    const swatch = document.querySelector('[data-finish-id][aria-pressed="true"]');
-    const configuration = document.querySelector('[data-purchase-config]');
-    let id = swatch.dataset.finishId;
-    if (configuration) {
-      const plan = configuration.querySelector('[name="product-subscription"]:checked').value;
-      const accessories = [...configuration.querySelectorAll('[name="product-accessory"]:checked')].map(input => input.value);
-      id = configuration.dataset.baseVariant + '--' + plan + '--' + (accessories.join('-') || 'none');
-    }
-    await change(id, 1);
-    const message = document.querySelector('#cart-message');
-    const selection = configuration?.querySelector('[data-configuration-summary]').textContent;
-    message.textContent = [swatch.dataset.finishLabel, selection, message.dataset.feedback].filter(Boolean).join(' · ');
-    openCart();
   });
   window.addEventListener('storage', event => {
     if (event.key === key || event.key === null) {
