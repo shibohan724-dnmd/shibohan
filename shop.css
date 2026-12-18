@@ -1,0 +1,458 @@
+.shop-page .mobile-nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: .35em;
+  text-decoration-thickness: 2px;
+}
+
+.shop-page-heading {
+  padding-block: var(--space);
+  color: var(--white);
+  background: var(--brand-blue-readable);
+}
+
+.shop-breadcrumb ol {
+  display: flex;
+  gap: 8px;
+  margin: 0 0 12px;
+  padding: 0;
+  color: var(--white);
+  list-style: none;
+  font-size: var(--home-small);
+}
+
+.shop-breadcrumb a, .shop-bundles-link {
+  text-decoration-color: var(--accent);
+  text-underline-offset: .25em;
+}
+
+.shop-breadcrumb a:hover, .shop-bundles-link:hover { text-decoration-color: var(--white); }
+.shop-page-heading :focus-visible { outline-color: var(--accent); }
+
+.shop-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px var(--gap);
+}
+
+.shop-page-intro {
+  margin-block-start: 14px;
+  color: var(--white);
+  font-size: var(--home-body);
+  line-height: 1.5625;
+}
+
+.shop-bundles-link {
+  flex: none;
+  color: var(--white);
+  font-weight: 700;
+}
+
+.shop-category-intro { padding-block: var(--space); }
+.shop-catalog-group { padding-block: var(--space); }
+/* Two permanently open category cards with an inset portrait and complete supplied copy. */
+.shop-category-heading { margin-block-end: var(--gap); }
+
+.shop-category-heading .section-intro {
+  color: var(--muted);
+  font-size: var(--home-body);
+  line-height: 1.5625;
+}
+
+.shop-gateway-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gap);
+}
+
+.shop-gateway {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--white);
+  text-decoration: none;
+  border-radius: 32px;
+  background: var(--brand-blue);
+}
+
+.shop-gateway-cigarettes {
+  color: var(--night);
+  background: var(--accent);
+}
+
+.shop-gateway-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .94fr);
+  align-items: stretch;
+  gap: var(--gap);
+  height: 100%;
+  padding: clamp(18px, 1.5vw, 28px);
+}
+
+.shop-gateway-art {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 20px;
+  background: var(--brand-blue-soft);
+}
+
+.shop-gateway-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.shop-gateway-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 22px;
+  min-width: 0;
+}
+
+.shop-gateway-label {
+  margin-block-end: 8px;
+  color: var(--accent);
+  font-size: var(--home-small);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.shop-gateway-cigarettes .shop-gateway-label { color: var(--night); }
+
+.shop-gateway h3 {
+  font: var(--display-weight) var(--home-section)/1.06 var(--display);
+  letter-spacing: -.04em;
+}
+
+.shop-page .footer-main h2 {
+  font: var(--display-weight) var(--home-subhead)/1.14 var(--display);
+  letter-spacing: -.025em;
+}
+
+.shop-gateway-details {
+  display: grid;
+  justify-items: start;
+  gap: 14px;
+}
+
+.shop-gateway-details p {
+  max-width: 20ch;
+  font-size: var(--type-note-size);
+  font-weight: 700;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.shop-gateway-cta {
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-width: min(100%, 162px);
+  padding-inline: 14px;
+  background: var(--accent);
+  color: var(--night);
+}
+
+.shop-gateway-cta > span {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.shop-gateway-cigarettes .shop-gateway-cta {
+  background: var(--brand-blue-readable);
+  color: var(--white);
+}
+
+.shop-gateway:is(:hover, :focus-visible) .shop-gateway-cta { background: var(--accent-hover); }
+
+.shop-gateway-cigarettes:is(:hover, :focus-visible) .shop-gateway-cta {
+  background: var(--brand-blue);
+}
+
+.shop-gateway:is(:hover, :focus-visible) .shop-gateway-photo { scale: 1.035; }
+
+.shop-entry-arrow {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 29px;
+  aspect-ratio: 1;
+  color: var(--brand-blue);
+  font-size: 18px;
+  line-height: 1;
+}
+
+.shop-service-band { background: var(--tint); }
+
+.shop-service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px var(--gap);
+  padding-block: clamp(20px, 1.65vw, 32px);
+  list-style: none;
+}
+
+.shop-service-grid li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: start;
+  gap: 2px 8px;
+}
+
+.shop-service-icon { display: grid; place-items: center; width: 31px; height: 29px; color: var(--night); }
+.shop-service-icon svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+.shop-service-grid strong { font-size: var(--type-note-size); line-height: 29px; }
+.shop-service-grid p { grid-column: 2; color: var(--muted); font-size: var(--type-note-size); line-height: var(--type-note-line-height); }
+.shop-service-grid a { color: var(--brand-blue); text-decoration-color: var(--accent-border); text-underline-offset: .24em; }
+
+/* Offset collection cards, with the empty columns kept as intentional whitespace. */
+.shop-catalog-vapes {
+  background: var(--paper);
+  color: var(--night);
+  border-block-end: 1px solid var(--line);
+}
+
+.shop-collection-editorial {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: var(--gap);
+}
+
+.shop-collection-editorial-heading {
+  grid-area: 1 / 1 / 2 / 5;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--gap);
+  padding: 9px 0 5px;
+}
+
+.shop-collection-editorial-heading h2 { text-align: left; }
+
+.shop-collection-editorial-decoration {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: var(--accent);
+  font: 400 76px/1 var(--font-body);
+}
+
+.shop-collection-editorial-decoration span + span {
+  margin-top: 8px;
+  color: var(--brand-primary);
+  font-size: 27px;
+}
+
+.shop-collection-editorial > :nth-child(2) { grid-area: 1 / 5 / 2 / 7; }
+.shop-collection-editorial > :nth-child(3) { grid-area: 1 / 7 / 2 / 9; }
+.shop-collection-editorial > :nth-child(4) { grid-area: 1 / 9 / 2 / 11; }
+.shop-collection-editorial > :nth-child(5) { grid-area: 2 / 2 / 3 / 4; }
+.shop-collection-editorial > :nth-child(6) { grid-area: 2 / 4 / 3 / 6; }
+.shop-collection-editorial > :nth-child(7) { grid-area: 2 / 6 / 3 / 8; }
+.shop-collection-editorial > :nth-child(8) { grid-area: 2 / 8 / 3 / 10; }
+
+.shop-collection-editorial-card {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-width: 0;
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--night);
+  background: var(--white);
+  border: 1px solid color-mix(in srgb, var(--brand-primary) 42%, var(--line));
+  border-radius: var(--radius-card);
+}
+
+.shop-collection-editorial-photo {
+  position: relative;
+  aspect-ratio: 1.05;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.shop-collection-editorial-photo img {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: auto;
+  max-width: none;
+  height: 112%;
+  object-fit: contain;
+  translate: -50% -50%;
+  filter: drop-shadow(3px 6px 5px #101d3e1f);
+}
+
+.shop-collection-editorial-sale img {
+  width: 64%;
+  height: auto;
+  filter: hue-rotate(-13deg) saturate(.9) brightness(.98) drop-shadow(3px 6px 5px #101d3e1f);
+}
+
+.shop-collection-editorial-info {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  padding: 8px clamp(12px, 1.05vw, 20px) clamp(12px, 1.05vw, 20px);
+  gap: 7px;
+}
+
+.shop-collection-editorial-info h3 {
+  min-height: 2lh;
+  font: 700 var(--type-note-size)/1.26 var(--font-body);
+  letter-spacing: -.01em;
+  overflow-wrap: anywhere;
+}
+
+.shop-collection-editorial-actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.shop-series-brand {
+  width: min(100%, 108px);
+  height: 25px;
+  object-fit: contain;
+  object-position: left center;
+  filter: brightness(0);
+}
+
+.shop-collection-editorial-card .round-arrow {
+  width: 29px;
+  grid-column: 2;
+  justify-self: end;
+  background: var(--accent);
+  color: var(--night);
+  font-size: 18px;
+}
+
+.shop-collection-editorial-card:is(:hover, :focus-visible, :target) {
+  border-color: var(--brand-blue-readable);
+}
+
+.shop-collection-editorial-card:is(:hover, :focus-visible) .shop-collection-editorial-photo img { scale: 1.045; }
+.shop-collection-editorial-card:is(:hover, :focus-visible) .round-arrow { background: var(--accent-hover); }
+
+.shop-collection-editorial-more {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-content: end;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  padding: clamp(12px, 1.05vw, 20px);
+  border-radius: var(--radius-card);
+  color: var(--night);
+  background: var(--accent);
+  font: 700 var(--home-subhead)/1.25 var(--font-body);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.shop-collection-editorial-more .shop-entry-arrow { width: 23px; color: inherit; }
+.shop-collection-editorial-more:is(:hover, :focus-visible) { background: var(--accent-hover); }
+
+/* The cigarette directory shares the same card proportions and uses a warm section tint. */
+.shop-catalog-cigarettes {
+  background: var(--tint);
+  color: var(--night);
+}
+
+.shop-catalog-cigarettes .shop-collection-editorial-photo img { height: 89%; }
+.shop-catalog-cigarettes #shop-rolling-tobacco .shop-collection-editorial-photo img { height: 95%; }
+
+.shop-catalog-cigarettes .shop-collection-editorial-more {
+  background: var(--brand-primary);
+  color: var(--white);
+}
+
+.shop-catalog-cigarettes .shop-collection-editorial-more .shop-entry-arrow { color: inherit; }
+.shop-catalog-cigarettes .shop-collection-editorial-more:is(:hover, :focus-visible) { background: var(--brand-blue-readable); }
+
+#shop-brands .brand-marquee-list a { display: grid; place-items: center; min-height: 44px; }
+#shop-brands .brand-marquee-list a:hover { opacity: .72; }
+
+@media (prefers-reduced-motion: no-preference) {
+  #shop-brands.is-scrolling:has(a:hover) .brand-marquee-track { animation-play-state: paused; }
+  #shop-brands.is-scrolling:has(a:focus-visible) .brand-marquee-track {
+    width: 100%;
+    flex: 1;
+    animation: none;
+  }
+  #shop-brands.is-scrolling:has(a:focus-visible) .brand-marquee-list {
+    flex: initial;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 8px clamp(16px, 3.2vw, 56px);
+    padding-inline: var(--edge);
+  }
+  #shop-brands.is-scrolling:has(a:focus-visible) .brand-marquee-list[aria-hidden="true"] { display: none; }
+}
+
+.shop-reviews-layout .section-heading { margin-block-end: var(--gap); }
+.shop-page .customer-review-meta time { font-size: var(--home-small); }
+.editorial-dialog-content .shop-preview-link { margin-top: 16px; }
+
+.shop-page .footer-main { grid-template-columns: 1fr 1fr 1.1fr; gap: var(--gap); }
+.shop-page .footer-main ul { gap: 8px; }
+.shop-page :is(.footer-heading nav, .footer-main ul, .footer-end, .footer-utilities ul) { font-size: var(--home-small); }
+.shop-page .footer-wordmark { height: auto; line-height: 1.1; font-size: clamp(48px, 10vw, 180px); }
+
+@media (max-width: 1320px) {
+  .shop-collection-editorial {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: auto;
+  }
+  .shop-collection-editorial > :nth-child(n) { grid-area: auto; }
+  .shop-collection-editorial > :is(.shop-collection-editorial-heading, .shop-collection-editorial-more) { grid-column: 1 / -1; }
+  .shop-collection-editorial-heading { flex-direction: row; align-items: center; padding: 0; }
+  .shop-collection-editorial-heading br { display: none; }
+  .shop-collection-editorial-more { align-items: center; }
+  .shop-collection-editorial-photo { aspect-ratio: 1.15; }
+}
+
+@media (max-width: 860px) {
+  .shop-gateway-grid { grid-template-columns: minmax(0, 1fr); }
+  .shop-service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 740px) {
+  .shop-collection-editorial { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .shop-collection-editorial-decoration { font-size: 42px; gap: 4px; }
+  .shop-collection-editorial-decoration span + span { font-size: 16px; }
+  .shop-collection-editorial-info { padding: 8px 12px 12px; }
+  .shop-collection-editorial-photo img { height: 118%; }
+  .shop-collection-editorial-sale img { height: auto; }
+  .shop-collection-editorial-card .round-arrow { width: 23px; font-size: 16px; }
+  .shop-series-brand { height: 21px; }
+  .shop-gateway-grid { grid-template-columns: minmax(0, 1fr); gap: var(--gap); }
+  .shop-gateway { border-radius: 24px; }
+  .shop-gateway-panel { padding: 16px; gap: 12px; }
+  .shop-gateway-art { border-radius: 16px; }
+  .shop-gateway-copy { gap: 16px; }
+  .shop-gateway h3 { font-size: var(--home-subhead); }
+  .shop-gateway-details { gap: 12px; }
+  .shop-gateway-cta { min-width: 0; padding-inline: 10px; gap: 6px; }
+  .shop-service-grid p { grid-column: 1 / -1; }
+
+  .shop-page .footer-main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
+  .shop-page .footer-main section { grid-column: 1 / -1; }
+}
+
+@media (max-width: 360px) {
+  .shop-gateway-panel { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .shop-gateway-photo, .shop-catalog img { transition: scale .18s ease-out; }
+  .shop-entry-arrow { transition: translate .18s ease-out; }
+}

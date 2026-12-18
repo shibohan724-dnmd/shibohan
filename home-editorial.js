@@ -66,7 +66,11 @@ for (const gallery of document.querySelectorAll('#community-gallery, [data-carou
     dialog.dataset.kind = kind;
     content.replaceChildren();
     if (kind === 'photo') {
-      const photo = source.querySelector('img').cloneNode();
+      const photo = source.querySelector('img')?.cloneNode() ?? new Image();
+      if (!photo.src) {
+        photo.src = source.href;
+        photo.alt = [source.dataset.previewTitle, source.dataset.previewNote].filter(Boolean).join(' · ');
+      }
       photo.removeAttribute('style');
       photo.loading = 'eager';
       photo.className = 'editorial-dialog-photo';
@@ -76,6 +80,13 @@ for (const gallery of document.querySelectorAll('#community-gallery, [data-carou
         note.className = 'editorial-dialog-note';
         note.textContent = source.dataset.previewNote;
         content.append(note);
+      }
+      if (source.dataset.previewLink) {
+        const link = document.createElement('a');
+        link.className = 'button button-primary shop-preview-link';
+        link.href = source.dataset.previewLink;
+        link.textContent = 'View bundles';
+        content.append(link);
       }
     } else {
       const photo = source.querySelector('.journal-image').cloneNode(true);
@@ -110,7 +121,11 @@ for (const gallery of document.querySelectorAll('#community-gallery, [data-carou
     if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
   });
   dialog.addEventListener('close', () => {
+    if (dialog.open) return;
     content.replaceChildren();
-    trigger?.focus({ preventScroll: true });
+    const fallback = document.getElementById(trigger?.dataset.previewReturn);
+    const returnTo = trigger?.getClientRects().length ? trigger : fallback;
+    const target = returnTo?.getClientRects().length ? returnTo : document.querySelector('.home-menu-trigger');
+    target?.focus({ preventScroll: true });
   });
 })();

@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse vape devices, replacement pods and cigarette collections from Oz Puffify.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#5381ec">
+  <title>Shop | Oz Puffify</title>
+  <meta property="og:title" content="Shop | Oz Puffify">
+  <meta property="og:description" content="Browse vape devices, replacement pods and cigarette collections from Oz Puffify.">
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/favicon.png">
+  <link rel="preload" as="font" href="assets/fonts/baloo-2-800.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="assets/fonts/andika-400.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="cart.css">
+  <link rel="stylesheet" href="plan.css">
+  <link rel="stylesheet" href="type-scale.css">
+  <link rel="stylesheet" href="shop.css">
+  <script defer src="navigation.js"></script>
+  <script defer src="cart.js"></script>
+  <script defer src="footer.js"></script>
+  <script defer src="home-editorial.js"></script>
+  <script defer src="plan.js"></script>
+</head>
+<body id="top" class="shop-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-sheet">
+  <header class="site-header">
+    <div class="masthead">
+      <button type="button" class="home-menu-trigger" aria-controls="home-menu" aria-haspopup="dialog" aria-expanded="false">Menu</button>
+      <a class="wordmark" href="index.html"><span class="wordmark-symbol" aria-hidden="true"></span>Oz Puffify</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <div class="shop-nav-entry">
+          <a class="masthead-link shop-nav-link" href="shop.html" aria-current="page">Shop</a>
+          <button class="shop-nav-toggle" id="shop-menu-toggle" type="button" aria-label="Browse Shop collections" aria-expanded="false" aria-controls="shop-menu" hidden>
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+          </button>
+          <div class="shop-menu" id="shop-menu" hidden></div>
+        </div>
+        <a class="masthead-link" href="#shop-categories">Collections</a>
+        <a class="masthead-link" href="#site-account" data-header-dialog="Flash Sales" aria-controls="site-account" aria-haspopup="dialog">Flash Sales</a>
+        <a class="masthead-link" href="index.html#online-vape">About</a>
+        <a class="masthead-link" href="#footer-contact">Contact</a>
+        <a class="masthead-link" href="index.html#faq">FAQ</a>
+      </nav>
+      <div class="masthead-right">
+        <button type="button" class="masthead-link account-link" data-header-dialog="Login" aria-controls="site-account" aria-haspopup="dialog">Login</button>
+        <button type="button" class="masthead-link account-link" data-header-dialog="Sign Up" aria-controls="site-account" aria-haspopup="dialog">Sign Up</button>
+        <button type="button" class="cart-trigger" aria-haspopup="dialog" aria-controls="site-cart" aria-label="Cart" data-label="Cart">
+    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3.8 7.4h16.4l-1.1 13.1H5L3.8 7.4Z"/><path d="M8.7 10V6a3.3 3.3 0 0 1 6.6 0v4"/></svg><span class="cart-count" aria-hidden="true">0</span>
+  </button>
+      </div>
+    </div>
+  </header>
+  <dialog class="home-menu" id="home-menu" aria-labelledby="home-menu-title">
+    <div class="dialog-heading">
+      <h2 id="home-menu-title">Menu</h2>
+      <form method="dialog"><button class="dialog-close" aria-label="Close menu">×</button></form>
+    </div>
+    <nav class="mobile-nav" aria-labelledby="home-menu-title">
+        <a href="index.html">Home</a>
+        <div class="mobile-shop-entry">
+          <a href="shop.html" aria-current="page">Shop</a>
+          <button class="mobile-shop-toggle" type="button" aria-expanded="false" aria-controls="shop-menu" hidden>Browse collections</button>
+        </div>
+        <a href="#shop-categories">Collections</a>
+        <a href="#site-account" data-header-dialog="Flash Sales" aria-controls="site-account" aria-haspopup="dialog">Flash Sales</a>
+        <a href="index.html#online-vape">About</a>
+        <a href="#footer-contact">Contact</a>
+        <a href="index.html#faq">FAQ</a>
+        <button type="button" data-header-dialog="Login" aria-controls="site-account" aria-haspopup="dialog">Login</button>
+        <button type="button" data-header-dialog="Sign Up" aria-controls="site-account" aria-haspopup="dialog">Sign Up</button>
+    </nav>
+  </dialog>
+  <dialog class="account-dialog" id="site-account" aria-labelledby="account-title" aria-describedby="account-message">
+    <div class="account-heading"><h2 id="account-title">My account</h2><form method="dialog"><button class="account-close" aria-label="Close account" autofocus>×</button></form></div>
+    <p id="account-message">Account access will be available once this storefront is connected.</p>
+  </dialog>
+  <main id="main">
+    <header class="shop-page-heading">
+      <div class="shell shop-page-heading-inner">
+        <nav class="shop-breadcrumb" aria-label="Breadcrumb">
+          <ol><li><a href="index.html">Home</a></li><li aria-current="page"><span aria-hidden="true">/</span> Shop</li></ol>
+        </nav>
+        <div class="shop-title-row">
+          <h1 class="collection-title" id="shop-title">SHOP</h1>
+          <a class="shop-bundles-link" href="index.html#bulk-bundle">View bundles <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="shop-page-intro">We’re guessing you are looking for the next best disposable vape. Well, you are in luck, as we only offer the most innovative and top the line disposable vapes that are currently on the market such us IGET and Alibarbar, narrowing your options down only to the best products that use the highest grade of quality materials. Grab yourself a disposable vape now and enjoy our same-day dispatch and $10 flat rate shipping service. If you want to tknow more about the disposable vapes, we strongly recommend you to read the FAQ down the bottom of the page.</p>
+      </div>
+    </header>
+
+    <section class="shell shop-category-intro" id="shop-categories" aria-labelledby="shop-categories-title">
+      <header class="shop-category-heading">
+        <h2 class="collection-title" id="shop-categories-title">Genuine cigarettes &amp; vapes, delivered fast.</h2>
+        <p class="section-intro">Straight From The Brands, Dispatched Next Business Day With Tracked Delivery. Pick A Category To Start.</p>
+      </header>
+      <div class="shop-gateway-grid">
+        <a class="shop-gateway shop-gateway-vapes" href="#vape-collections">
+          <div class="shop-gateway-panel">
+            <div class="shop-gateway-copy">
+              <div>
+                <p class="shop-gateway-label">VAPE</p>
+                <h3>VAPES<br>WITH VIBE.</h3>
+              </div>
+              <div class="shop-gateway-details">
+                <p>DISPOSABLES &amp; PODS, MULTIPLE FLAVOURS</p>
+                <span class="button shop-gateway-cta">BROWSE VAPES <span aria-hidden="true">→</span></span>
+              </div>
+            </div>
+            <div class="shop-gateway-art" aria-hidden="true">
+              <img class="shop-gateway-photo" src="assets/shop/vape-poster-portrait.webp" width="800" height="1000" alt="" decoding="async">
+            </div>
+          </div>
+        </a>
+        <a class="shop-gateway shop-gateway-cigarettes" href="#cigarette-series">
+          <div class="shop-gateway-panel">
+            <div class="shop-gateway-copy">
+              <div>
+                <p class="shop-gateway-label">CIGARETTES</p>
+                <h3>CIGS,<br>YOUR WAY.</h3>
+              </div>
+              <div class="shop-gateway-details">
+                <p>SHOP BY BRAND</p>
+                <span class="button shop-gateway-cta">BROWSE CIGS <span aria-hidden="true">→</span></span>
+              </div>
+            </div>
+            <div class="shop-gateway-art" aria-hidden="true">
+              <img class="shop-gateway-photo" src="assets/shop/cigarette-poster-portrait.webp" width="800" height="1000" alt="" decoding="async">
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="shop-service-band" aria-label="Shopping with Oz Puffify">
+      <ul class="shell shop-service-grid">
+        <li>
+          <span class="shop-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 2.5 20 6v5.2c0 4.3-3.1 7.8-8 10.3-4.9-2.5-8-6-8-10.3V6l8-3.5Z"/><path d="m8.5 11.8 2.3 2.3 4.8-4.8"/></svg></span>
+          <strong>Genuine products</strong>
+          <p>Sourced from brand suppliers.</p>
+        </li>
+        <li>
+          <span class="shop-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <strong>Fast dispatch</strong>
+          <p>We aim to ship by the next business day after payment clears.</p>
+        </li>
+        <li>
+          <span class="shop-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 6h11v11H9m6-8h3l3 4v4h-2.5M2 10h7m-8 3h6"/><circle cx="7" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></svg></span>
+          <strong>Tracked delivery</strong>
+          <p>Track your parcel across Australia.</p>
+        </li>
+        <li>
+          <span class="shop-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-2.9-5.6 2.9 1.1-6.2L3 9.6l6.2-.9L12 3Z"/></svg></span>
+          <strong>Customer reviews</strong>
+          <p><a href="#reviews">View the reviews section</a></p>
+        </li>
+      </ul>
+    </section>
+
+    <div class="shop-catalog">
+      <section class="shop-catalog-group shop-catalog-vapes" id="vape-collections" aria-labelledby="vape-collections-title">
+        <div class="shell shop-collection-editorial">
+          <header class="shop-collection-editorial-heading">
+            <h2 class="collection-title" id="vape-collections-title">Vape<br> collections</h2>
+            <div class="shop-collection-editorial-decoration" aria-hidden="true"><span>✦</span><span>✦</span></div>
+          </header>
+          <a class="shop-collection-editorial-card" id="shop-iget-one" href="assets/lineup/iget-one-category-product.webp" aria-labelledby="lineup-iget-one-title" data-story-photo data-preview-label="Vape collections" data-preview-title="IGET One" data-preview-note="Explore the IGET One range." data-preview-link="index.html#bundle-iget-one">
+            <div class="shop-collection-editorial-photo"><img src="assets/lineup/iget-one-category-product.webp" alt="IGET One" width="1200" height="1200" loading="lazy" decoding="async"></div>
+            <div class="shop-collection-editorial-info">
+              <h3 id="lineup-iget-one-title">IGET One</h3>
+              <div class="shop-collection-editorial-actions">
+                <img class="shop-series-brand" src="assets/brand-logos/iget.png" alt="" loading="lazy" decoding="async">
+                <span class="round-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+          <a class="shop-collection-editorial-card" id="shop-iget-bar-pro" href="assets/lineup/iget-bar-pro-card-product.webp" aria-labelledby="lineup-bar-pro-title" data-story-photo data-preview-label="Vape collections" data-preview-title="IGET Bar Pro" data-preview-note="Explore the IGET Bar Pro range." data-preview-link="index.html#bundle-iget-bar-pro">
+            <div class="shop-collection-editorial-photo"><img src="assets/lineup/iget-bar-pro-card-product.webp" alt="IGET Bar Pro" width="1200" height="1200" loading="lazy" decoding="async"></div>
+            <div class="shop-collection-editorial-info">
+              <h3 id="lineup-bar-pro-title">IGET Bar Pro</h3>
+              <div class="shop-collection-editorial-actions">
+                <img class="shop-series-brand" src="assets/brand-logos/iget.png" alt="" loading="lazy" decoding="async">
+                <span class="round-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+          <a class="shop-collection-editorial-card" id="shop-iget-s3" href="assets/lineup/iget-bar-plus-s3-card-product.webp" aria-labelledby="lineup-bar-plus-title" data-story-photo data-preview-label="Vape collections" data-preview-title="IGET Bar Plus S3 Pod" data-preview-note="Replacement pods for the IGET Bar Plus S3." data-preview-link="index.html#bundle-iget-s3">
+            <div class="shop-collection-editorial-photo"><img src="assets/lineup/iget-bar-plus-s3-card-product.webp" alt="IGET Bar Plus S3 Pod" width="1200" height="1200" loading="lazy" decoding="async"></div>
+            <div class="shop-collection-editorial-info">
+              <h3 id="lineup-bar-plus-title">IGET Bar Plus S3 Pod</h3>
+              <div class="shop-collection-editorial-actions">
+                <img class="shop-series-brand" src="assets/brand-logos/iget.png" alt="" loading="lazy" decoding="async">
+                <span class="round-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+          <a class="shop-collection-editorial-card" id="shop-alibarbar" href="assets/lineup/alibarbar-ingot-card-product.webp" aria-labelledby="lineup-alibarbar-title" data-story-photo data-preview-label="Vape collections" data-preview-title="Alibarbar Ingot" data-preview-note="Explore the original Alibarbar Ingot range." data-preview-link="index.html#bundle-alibarbar">
+            <div class="shop-collection-editorial-photo"><img src="assets/lineup/alibarbar-ingot-card-product.webp" alt="Alibarbar Ingot" width="1200" height="1200" loading="lazy" decoding="async"></div>
+            <div class="shop-collection-editorial-info">
+              <h3 id="lineup-alibarbar-title">Alibarbar Ingot</h3>
+              <div class="shop-collection-editorial-actions">
+                <img class="shop-series-brand" src="assets/brand-logos/alibarbar.png" alt="" loading="lazy" decoding="async">
+                <span class="round-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+          <a class="shop-collection-editorial-card" id="shop-alibarbar-ltd" href="assets/lineup/alibarbar-ingot-ltd-watermelon-ice-product.webp" aria-labelledby="lineup-alibarbar-alt-title" data-story-photo data-preview-label="Vape collections" data-preview-title="Alibarbar Ingot LTD">
+            <div class="shop-collection-editorial-photo"><img src="assets/lineup/alibarbar-ingot-ltd-watermelon-ice-product.webp" alt="Alibarbar Ingot LTD" width="1200" height="1200" loading="lazy" decoding="async"></div>
+            <div class="shop-collection-editorial-info">
+              <h3 id="lineup-alibarbar-alt-title">Alibarbar Ingot LTD</h3>
+              <div class="shop-collection-editorial-actions">
+                <img class="shop-series-brand" src="assets/brand-logos/alibarbar.png" alt="" loading="lazy" decoding="async">
+                <span class="round-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+          <a class="shop-collection-editorial-card shop-collection-editorial-sale" href="#site-account" data-header-dialog="Flash Sales" aria-haspopup="dialog" aria-controls="site-account" aria-labelledby="lineup-flash-sale-title">
+            <div class="shop-collection-editorial-photo"><img src="assets/campaign/offer-tag.webp" alt="" width="766" height="700" loading="lazy" decoding="async"></div>
+            <div class="shop-collection-editorial-info">
+              <h3 id="lineup-flash-sale-title">Flash Sales</h3>
+              <div class="shop-collection-editorial-actions">
+                <span class="round-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+          <a class="shop-collection-editorial-more" href="index.html#bulk-bundle">
+            <span>Explore our bundles</span>
+            <span class="shop-entry-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+      <section class="shop-catalog-group shop-catalog-cigarettes" id="cigarette-series" aria-labelledby="cigarette-series-title">
+        <div class="shell shop-collection-editorial">
+          <header class="shop-collection-editorial-heading">
+            <h2 class="collection-title" id="cigarette-series-title">Cigarette<br> collections</h2>
+            <div class="shop-collection-editorial-decoration" aria-hidden="true"><span>✦</span><span>✦</span></div>
+          </header>
+          <a class="shop-collection-editorial-card" id="shop-double-happiness" href="assets/cigarette/double-happiness-cutout.webp" aria-labelledby="shop-double-happiness-title" data-story-photo data-preview-label="Cigarette collections" data-preview-title="Double Happiness">
+            <div class="shop-collection-editorial-photo"><img src="assets/cigarette/double-happiness-cutout.webp" alt="Double Happiness packaging" width="1536" height="1024" loading="lazy" decoding="async"></div>
+            <div class="shop-collection-editorial-info">
+              <h3 id="shop-double-happiness-title">Double Happiness</h3>
+              <div class="shop-collection-editorial-actions">
+                <img class="shop-series-brand" src="assets/brand-logos/double-happiness.svg" alt="" loading="lazy" decoding="async">
+                <span class="round-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+          <a class="shop-collection-editorial-card" id="shop-manchester" href="assets/cigarette/manchester-cutout.webp" aria-labelledby="shop-manchester-title" data-story-photo data-preview-label="Cigarette collections" data-preview-title="Manchester">
+            <div class="shop-collection-editorial-photo"><img src="assets/cigarette/manchester-cutout.webp" alt="Manchester packaging" width="1536" height="1024" loading="lazy" decoding="async"></div>
+            <div class="shop-collection-editorial-info">
+              <h3 id="shop-manchester-title">Manchester</h3>
+              <div class="shop-collection-editorial-actions">
+                <img class="shop-series-brand" src="assets/brand-logos/manchester.svg" alt="" loading="lazy" decoding="async">
+                <span class="round-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+          <a class="shop-collection-editorial-card" id="shop-marlboro" href="assets/cigarette/marlboro-cutout.webp" aria-labelledby="shop-marlboro-title" data-story-photo data-preview-label="Cigarette collections" data-preview-title="Marlboro">
+            <div class="shop-collection-editorial-photo"><img src="assets/cigarette/marlboro-cutout.webp" alt="Marlboro packaging" width="1536" height="1024" loading="lazy" decoding="async"></div>
+            <div class="shop-collection-editorial-info">
+              <h3 id="shop-marlboro-title">Marlboro</h3>
+              <div class="shop-collection-editorial-actions">
+                <img class="shop-series-brand" src="assets/brand-logos/marlboro.svg" alt="" loading="lazy" decoding="async">
+                <span class="round-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+          <a class="shop-collection-editorial-card" id="shop-esse" href="assets/cigarette/esse-cutout.webp" aria-labelledby="shop-esse-title" data-story-photo data-preview-label="Cigarette collections" data-preview-title="ESSE">
+            <div class="shop-collection-editorial-photo"><img src="assets/cigarette/esse-cutout.webp" alt="ESSE packaging" width="1536" height="1024" loading="lazy" decoding="async"></div>
+            <div class="shop-collection-editorial-info">
+              <h3 id="shop-esse-title">ESSE</h3>
+              <div class="shop-collection-editorial-actions">
+                <img class="shop-series-brand" src="assets/brand-logos/esse.svg" alt="" loading="lazy" decoding="async">
+                <span class="round-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+          <a class="shop-collection-editorial-card" id="shop-plain-package" href="assets/cigarette/plain-white-carton-cutout.webp" aria-labelledby="shop-plain-package-title" data-story-photo data-preview-label="Cigarette collections" data-preview-title="Plain Package">
+            <div class="shop-collection-editorial-photo"><img src="assets/cigarette/plain-white-carton-cutout.webp" alt="Plain Package packaging" width="1536" height="1024" loading="lazy" decoding="async"></div>
+            <div class="shop-collection-editorial-info">
+              <h3 id="shop-plain-package-title">Plain Package</h3>
+              <div class="shop-collection-editorial-actions">
+                <span class="round-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+          <a class="shop-collection-editorial-card" id="shop-rolling-tobacco" href="assets/cigarette/rolling-cutout.webp" aria-labelledby="shop-rolling-tobacco-title" data-story-photo data-preview-label="Cigarette collections" data-preview-title="Rolling Tobacco">
+            <div class="shop-collection-editorial-photo"><img src="assets/cigarette/rolling-cutout.webp" alt="Rolling Tobacco packaging" width="1536" height="1024" loading="lazy" decoding="async"></div>
+            <div class="shop-collection-editorial-info">
+              <h3 id="shop-rolling-tobacco-title">Rolling Tobacco</h3>
+              <div class="shop-collection-editorial-actions">
+                <span class="round-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+          <a class="shop-collection-editorial-more" href="#shop-brands">
+            <span>Browse by brand</span>
+            <span class="shop-entry-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+
+    <section class="brands" id="shop-brands" aria-label="Browse by brand" data-brand-marquee>
+      <div class="brand-marquee-track">
+        <ul class="brand-marquee-list" role="list">
+          <li><a href="#shop-iget-one"><img src="assets/brand-logos/iget.png" alt="IGET" width="467" height="89" decoding="async"></a></li>
+          <li><a href="#shop-alibarbar"><img src="assets/brand-logos/alibarbar.png" alt="Alibarbar" width="783" height="152" decoding="async"></a></li>
+          <li><a href="#shop-double-happiness"><img src="assets/brand-logos/double-happiness.svg" alt="Double Happiness" width="1000" height="300" decoding="async"></a></li>
+          <li><a href="#shop-manchester"><img src="assets/brand-logos/manchester.svg" alt="Manchester" width="130" height="45" decoding="async"></a></li>
+          <li><a href="#shop-marlboro"><img src="assets/brand-logos/marlboro.svg" alt="Marlboro" width="1040" height="345" decoding="async"></a></li>
+          <li><a href="#shop-esse"><img src="assets/brand-logos/esse.svg" alt="ESSE" width="1000" height="300" decoding="async"></a></li>
+        </ul>
+      </div>
+    </section>
+    <section class="review-section home-review-section" id="reviews" aria-labelledby="reviews-title" data-carousel>
+      <div class="section shell shop-reviews-layout">
+        <div class="section-heading">
+          <div><h2 class="collection-title" id="reviews-title">Customer Reviews</h2><p class="section-intro">Sample reviews for this design preview.</p></div>
+          <div class="paging gallery-paging-icons" role="group" aria-label="Browse reviews" data-gallery-paging hidden>
+          <button type="button" data-direction="-1" aria-controls="customer-review-track" aria-label="Previous review" disabled>←</button>
+          <button type="button" data-direction="1" aria-controls="customer-review-track" aria-label="Next review">→</button>
+        </div>
+        </div>
+        <div class="review-shelf">
+          <ul class="customer-review-grid" id="customer-review-track" role="list" tabindex="0" aria-label="Reviews, scroll horizontally" data-carousel-track data-carousel-drag>
+            <li class="customer-review">
+              <span class="customer-review-stars" role="img" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></span>
+              <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Liam Hart">
+                <p>Sample review text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer feugiat, nibh vitae posuere tincidunt, urna sem porta lorem, in malesuada arcu tellus vitae est. Suspendisse sed risus vitae justo congue sollicitudin.</p>
+              </div>
+              <div class="customer-review-meta">
+                <span class="customer-review-avatar" aria-hidden="true">LH</span>
+                <strong>Liam Hart</strong>
+                <time datetime="2026-11-24">24 Nov 2026</time>
+              </div>
+            </li>
+            <li class="customer-review">
+              <span class="customer-review-stars" role="img" aria-label="4 out of 5 stars"><span aria-hidden="true">★★★★☆</span></span>
+              <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Mia Bennett">
+                <p>Sample review text. Praesent vel magna sit amet erat iaculis feugiat. Sed euismod mi et sapien aliquam, eget tempor massa fermentum. Nam sit amet nulla a turpis posuere tristique. Aliquam erat volutpat. Integer vitae sem at metus dictum hendrerit.</p>
+              </div>
+              <div class="customer-review-meta">
+                <span class="customer-review-avatar" aria-hidden="true">MB</span>
+                <strong>Mia Bennett</strong>
+                <time datetime="2026-11-21">21 Nov 2026</time>
+              </div>
+            </li>
+            <li class="customer-review">
+              <span class="customer-review-stars" role="img" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></span>
+              <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Noah Ellis">
+                <p>Sample review text. Nulla facilisi. Donec sit amet mi eu ligula fringilla dignissim. Curabitur posuere sem vitae risus eleifend, eu aliquam metus hendrerit. Fusce non ipsum ut leo varius condimentum. Vivamus sit amet diam vitae diam tincidunt luctus.</p>
+              </div>
+              <div class="customer-review-meta">
+                <span class="customer-review-avatar" aria-hidden="true">NE</span>
+                <strong>Noah Ellis</strong>
+                <time datetime="2026-11-18">18 Nov 2026</time>
+              </div>
+            </li>
+            <li class="customer-review">
+              <span class="customer-review-stars" role="img" aria-label="4 out of 5 stars"><span aria-hidden="true">★★★★☆</span></span>
+              <div class="customer-review-text" tabindex="0" role="region" aria-label="Sample review by Chloe Reed">
+                <p>Sample review text. Maecenas in enim feugiat, interdum diam eu, tristique erat. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nam commodo purus at felis viverra, vitae dictum ipsum interdum.</p>
+              </div>
+              <div class="customer-review-meta">
+                <span class="customer-review-avatar" aria-hidden="true">CR</span>
+                <strong>Chloe Reed</strong>
+                <time datetime="2026-11-15">15 Nov 2026</time>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <dialog class="editorial-dialog" id="editorial-preview" aria-labelledby="editorial-preview-title">
+    <div class="editorial-dialog-header"><p class="editorial-eyebrow" data-editorial-label></p><form method="dialog"><button class="editorial-dialog-close" aria-label="Close" autofocus><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></form></div>
+    <div class="editorial-dialog-content"><h2 id="editorial-preview-title"></h2><div data-editorial-content></div></div>
+  </dialog>
+  <dialog class="cart-drawer" id="site-cart" aria-labelledby="cart-title">
+    <div class="cart-layout">
+      <div class="cart-heading"><h2 id="cart-title">Your cart</h2><form method="dialog"><button class="cart-close" aria-label="Close cart" autofocus>×</button></form></div>
+      <div class="cart-content">
+        <div class="cart-empty"><span class="cart-empty-bag" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3.8 7.4h16.4l-1.1 13.1H5L3.8 7.4Z"/><path d="M8.7 10V6a3.3 3.3 0 0 1 6.6 0v4"/></svg></span><p>Your cart is empty.</p><a class="button button-primary" href="index.html#bulk-bundle">Explore bundles</a></div>
+        <ul class="cart-items" hidden>
+          <li class="cart-row" data-variant="bundle-iget-one-5" hidden>
+            <img src="assets/bulk-bundle/iget-one-5-product.webp" alt="" width="88" height="88">
+            <div class="cart-item-copy"><h3>IGET ONE BULK 5 PACK</h3><small>$260.00</small></div>
+            <div class="cart-item-actions">
+              <div class="quantity-stepper" role="group" aria-label="Quantity for IGET ONE BULK 5 PACK">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-remove aria-label="Remove IGET ONE BULK 5 PACK">Remove</button>
+            </div>
+          </li>
+          <li class="cart-row" data-variant="bundle-iget-one-10" hidden>
+            <img src="assets/bulk-bundle/iget-one-10-product.webp" alt="" width="88" height="88">
+            <div class="cart-item-copy"><h3>IGET ONE BULK 10 PACK</h3><small>$500.00</small></div>
+            <div class="cart-item-actions">
+              <div class="quantity-stepper" role="group" aria-label="Quantity for IGET ONE BULK 10 PACK">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-remove aria-label="Remove IGET ONE BULK 10 PACK">Remove</button>
+            </div>
+          </li>
+          <li class="cart-row" data-variant="bundle-iget-bar-plus-s3-5" hidden>
+            <img src="assets/bulk-bundle/iget-bar-plus-s3-5-product.webp" alt="" width="88" height="88">
+            <div class="cart-item-copy"><h3>IGET BAR PLUS S3 POD BULK 5 PACK</h3><small>$190.00</small></div>
+            <div class="cart-item-actions">
+              <div class="quantity-stepper" role="group" aria-label="Quantity for IGET BAR PLUS S3 POD BULK 5 PACK">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-remove aria-label="Remove IGET BAR PLUS S3 POD BULK 5 PACK">Remove</button>
+            </div>
+          </li>
+          <li class="cart-row" data-variant="bundle-iget-bar-plus-s3-10" hidden>
+            <img src="assets/bulk-bundle/iget-bar-plus-s3-10-product.webp" alt="" width="88" height="88">
+            <div class="cart-item-copy"><h3>IGET BAR PLUS S3 POD BULK 10 PACK</h3><small>$360.00</small></div>
+            <div class="cart-item-actions">
+              <div class="quantity-stepper" role="group" aria-label="Quantity for IGET BAR PLUS S3 POD BULK 10 PACK">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-remove aria-label="Remove IGET BAR PLUS S3 POD BULK 10 PACK">Remove</button>
+            </div>
+          </li>
+          <li class="cart-row" data-variant="bundle-alibarbar-ingot-5" hidden>
+            <img src="assets/bulk-bundle/alibarbar-ingot-5-product.webp" alt="" width="88" height="88">
+            <div class="cart-item-copy"><h3>ALIBARBAR BULK 5 PACK</h3><small>$215.00</small></div>
+            <div class="cart-item-actions">
+              <div class="quantity-stepper" role="group" aria-label="Quantity for ALIBARBAR BULK 5 PACK">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-remove aria-label="Remove ALIBARBAR BULK 5 PACK">Remove</button>
+            </div>
+          </li>
+          <li class="cart-row" data-variant="bundle-alibarbar-ingot-10" hidden>
+            <img src="assets/bulk-bundle/alibarbar-ingot-10-product.webp" alt="" width="88" height="88">
+            <div class="cart-item-copy"><h3>ALIBARBAR BULK 10 PACK</h3><small>$410.00</small></div>
+            <div class="cart-item-actions">
+              <div class="quantity-stepper" role="group" aria-label="Quantity for ALIBARBAR BULK 10 PACK">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-remove aria-label="Remove ALIBARBAR BULK 10 PACK">Remove</button>
+            </div>
+          </li>
+          <li class="cart-row" data-variant="bundle-iget-bar-pro-5" hidden>
+            <img src="assets/bulk-bundle/iget-bar-pro-5-product.webp" alt="" width="88" height="88">
+            <div class="cart-item-copy"><h3>IGET BAR PRO BULK 5 PACK</h3><small>$215.00</small></div>
+            <div class="cart-item-actions">
+              <div class="quantity-stepper" role="group" aria-label="Quantity for IGET BAR PRO BULK 5 PACK">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-remove aria-label="Remove IGET BAR PRO BULK 5 PACK">Remove</button>
+            </div>
+          </li>
+          <li class="cart-row" data-variant="bundle-iget-bar-pro-10" hidden>
+            <img src="assets/bulk-bundle/iget-bar-pro-10-product.webp" alt="" width="88" height="88">
+            <div class="cart-item-copy"><h3>IGET BAR PRO BULK 10 PACK</h3><small>$410.00</small></div>
+            <div class="cart-item-actions">
+              <div class="quantity-stepper" role="group" aria-label="Quantity for IGET BAR PRO BULK 10 PACK">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><span data-quantity></span><button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="cart-remove" type="button" data-remove aria-label="Remove IGET BAR PRO BULK 10 PACK">Remove</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="cart-foot"><form method="dialog"><button class="button button-primary">Continue browsing</button></form></div>
+      <p class="visually-hidden" data-cart-status role="status" data-units="Items"></p>
+    </div>
+  </dialog>
+  <footer class="site-footer" id="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-heading" id="site-map">
+        <a class="wordmark" href="index.html"><span class="wordmark-symbol" aria-hidden="true"></span>Oz Puffify</a>
+        <nav aria-label="Site links">
+          <a href="index.html#faq">FAQ</a><a href="#shop-categories">Products</a><a href="index.html#online-vape">About</a><a href="#shop-brands">Brands</a><a href="#footer-contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-main">
+        <nav aria-label="Customer service">
+          <h2>Customer service</h2>
+          <ul>
+            <li><a href="index.html#faq">Frequently asked questions</a></li>
+            <li><a href="policies/returns-refunds.html">Returns &amp; refunds</a></li>
+            <li><a href="index.html#online-vape">Packaging &amp; delivery</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-collections-title">
+          <h2 id="footer-collections-title">Collections</h2>
+          <ul>
+            <li><a href="#shop-iget-one">IGET One</a></li>
+            <li><a href="#shop-iget-bar-pro">IGET Bar Pro</a></li>
+            <li><a href="#shop-iget-s3">IGET Bar Plus S3 Pod</a></li>
+            <li><a href="#shop-alibarbar">Alibarbar Ingot</a></li>
+            <li><a href="#shop-alibarbar-ltd">Alibarbar Ingot LTD</a></li>
+            <li><a href="#site-account" data-header-dialog="Flash Sales" aria-haspopup="dialog" aria-controls="site-account">Flash Sales</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="footer-contact-title">
+          <h2 id="footer-contact-title">Contact us</h2>
+          <address class="footer-contact" id="footer-contact">
+            <p>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span>Mon–Fri, 9:00 am–6:00 pm (AEST)</span>
+            </p>
+            <a href="mailto:support@ozpuffify.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+              <span>support@ozpuffify.com</span>
+            </a>
+          </address>
+          <p class="footer-payment">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-5 9 5H3zm2 11h14M7 12v5m5-5v5m5-5v5"/></svg>
+            <span>Payment by bank transfer</span>
+          </p>
+        </section>
+      </div>
+      <div class="footer-end">
+        <span>© Oz Puffify</span>
+        <nav class="footer-utilities" aria-label="Footer links">
+          <ul>
+            <li><span aria-disabled="true">Privacy</span></li>
+            <li><span aria-disabled="true">Terms</span></li>
+            <li><a href="policies/returns-refunds.html">Returns</a></li>
+            <li><a href="#site-map">Sitemap</a></li>
+          </ul>
+        </nav>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+    <div class="shell footer-wordmark" aria-hidden="true"><span>Oz Puffify</span></div>
+  </footer>
+  </div>
+</body>
+</html>

@@ -6,7 +6,7 @@
   const items = drawer.querySelector('.cart-items');
   const status = drawer.querySelector('[data-cart-status]');
   const rows = [...items.querySelectorAll('[data-variant]')];
-  const key = 'ozpuffify-preview-cart-v1';
+  const key = 'ozpuffify-storefront-cart-v1';
   const offline = location.protocol === 'file:';
   let quantities = {};
   let storageAvailable = true;
@@ -63,21 +63,6 @@
   function openCart() {
     loadCart();
     if (!drawer.open) drawer.showModal();
-  }
-  if (offline) {
-    // Local-file storage can be isolated per HTML file. Carry selections between offline pages.
-    const incoming = new URL(location.href).searchParams.get('preview-cart');
-    if (incoming !== null) {
-      try { saveCart(JSON.parse(incoming)); } catch { /* Ignore invalid links. */ }
-    }
-    document.addEventListener('click', event => {
-      const link = event.target.closest('a[href]');
-      if (!link || link.getAttribute('href').startsWith('#')) return;
-      const url = new URL(link.href);
-      if (url.protocol !== 'file:' || !/\/(?:index|design-options)\.html$/.test(url.pathname) || url.pathname === location.pathname) return;
-      url.searchParams.set('preview-cart', JSON.stringify(quantities));
-      link.href = url.href;
-    }, true);
   }
   loadCart();
   trigger.addEventListener('click', openCart);
