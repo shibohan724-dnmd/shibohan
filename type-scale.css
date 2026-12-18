@@ -1,0 +1,22 @@
+/* Shared type scale for the homepage and Shop. */
+:root {
+  --home-hero: clamp(56px, 5.4vw, 104px);
+  --home-section: clamp(32px, 2.65vw, 50px);
+  --home-subhead: 24px;
+  --home-body: 16px;
+  --home-small: 14px;
+}
+
+.collection-title {
+  font-size: var(--home-section);
+  line-height: 1.06;
+  text-wrap: balance;
+}
+
+@media (max-width: 860px) {
+  :root { --home-hero: clamp(43px, 10vw, 70px); }
+}
+
+@media (max-width: 740px) {
+  :root { --home-subhead: 20px; --home-section: 31px; }
+}

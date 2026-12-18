@@ -1,0 +1,338 @@
+.category-section {
+  padding-block: clamp(25px, 2.65vw, 51px) var(--space);
+  background: var(--category-stage);
+}
+
+.category-poster {
+  container-type: inline-size;
+}
+
+.category-poster--vape {
+  --category-stage: linear-gradient(180deg, var(--night), #142647);
+  --poster-artwork: url("assets/collections/vape-workbench-blueprint.webp");
+  --poster-paper: #dce8f4;
+  --poster-narrow-focus: 74%;
+  border-block-start: 1px solid #ffffff24;
+}
+
+.category-poster--cigarette {
+  --category-stage: #f4eadd;
+  --poster-artwork: url("assets/collections/cigarette-black-chalk.webp");
+  --poster-paper: #171b22;
+  --poster-narrow-focus: 56%;
+  --poster-link-accent: var(--accent);
+}
+
+.category-poster-board {
+  position: relative;
+  overflow: clip;
+  border-radius: var(--radius-card);
+  color: var(--ink);
+  background: var(--poster-paper);
+}
+
+.category-poster-board::before {
+  position: absolute;
+  inset: 0;
+  background: var(--poster-artwork) center / cover no-repeat;
+  pointer-events: none;
+  content: "";
+}
+
+.category-section-copy {
+  margin-block-end: max(18px, var(--gap));
+}
+
+.category-section-copy .section-intro {
+  max-inline-size: 112ch;
+}
+
+.category-poster--vape .category-section-copy { color: var(--white); }
+.category-poster--vape .category-section-copy .section-intro { color: #e6eaf5; }
+
+.category-poster-items {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 24px 15px 23px;
+  list-style: none;
+}
+
+.category-poster-link {
+  display: grid;
+  grid-template-rows: clamp(108px, 34cqw, 151px) auto;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  height: 100%;
+  border-radius: 8px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.category-poster-art {
+  position: relative;
+}
+
+.category-poster-art img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: auto;
+  max-width: none;
+  height: var(--mobile-sample-height, 136%);
+  translate: -50% -50%;
+  rotate: var(--sample-angle);
+  filter: drop-shadow(1.05cqw 1.37cqw .76cqw #27190f57) drop-shadow(.25cqw .38cqw .13cqw #33251a30);
+  pointer-events: none;
+}
+
+.category-poster-caption {
+  position: relative;
+  min-width: 0;
+}
+
+.category-poster-name {
+  display: block;
+  font-size: max(17px, 1.875cqw);
+  font-weight: 700;
+  line-height: 1.13;
+  letter-spacing: -.035em;
+}
+
+.category-poster-detail {
+  display: block;
+  margin-block-start: 4px;
+  color: var(--brand-blue);
+  font-size: max(var(--type-note-size), 1.5cqw);
+  line-height: 1.18;
+}
+
+.vape-poster-one { --sample-angle: -13deg; }
+.vape-poster-pro { --sample-angle: 12deg; }
+.vape-poster-s3 { --sample-angle: -10deg; }
+.vape-poster-ingot { --sample-angle: 17deg; }
+.vape-poster-ltd { --sample-angle: -15deg; }
+.vape-poster-sale { --sample-angle: -6deg; --mobile-sample-height: 85%; }
+
+.vape-poster-sale .category-poster-art img {
+  max-width: 96%;
+  object-fit: contain;
+  filter: hue-rotate(-24deg) saturate(.68) brightness(.96) drop-shadow(.88cqw 1.25cqw .63cqw #27190f4c);
+}
+
+.vape-poster-sale .category-poster-name {
+  font: var(--display-weight) max(23px, 2.5cqw)/.95 var(--display);
+  letter-spacing: -.045em;
+}
+
+.category-poster-link:focus-visible .category-poster-name,
+.category-poster-link:active .category-poster-name {
+  text-decoration: underline;
+  text-decoration-color: var(--poster-link-accent, var(--accent-border));
+  text-underline-offset: .2em;
+}
+
+.category-poster--cigarette .category-poster-art img {
+  height: var(--mobile-sample-height, 110%);
+  filter: drop-shadow(-.12cqw -.1cqw .12cqw #fff9e52e) drop-shadow(.85cqw 1cqw .52cqw #020307ae);
+}
+
+.category-poster--cigarette .category-poster-name {
+  color: var(--paper);
+  text-shadow: 0 1px 3px #11151b;
+}
+
+.category-poster--cigarette .category-poster-link:focus-visible {
+  outline-color: var(--accent);
+}
+
+.cigarette-poster-double-happiness { --sample-angle: -11deg; }
+.cigarette-poster-marlboro { --sample-angle: 8deg; }
+.cigarette-poster-manchester { --sample-angle: -13deg; }
+.cigarette-poster-esse { --sample-angle: 9deg; }
+.cigarette-poster-plain { --sample-angle: -12deg; --mobile-sample-height: 102%; }
+.cigarette-poster-rolling { --sample-angle: -8deg; --mobile-sample-height: 100%; }
+
+@container (min-width: 495px) {
+  .category-poster-items { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@container (width < 495px) {
+  .category-poster--cigarette .category-poster-board::before {
+    background-position: var(--poster-narrow-focus) 20%;
+    background-size: auto 110%;
+  }
+}
+
+@container (width < 780px) {
+  .category-poster-board::before { background-position: var(--poster-narrow-focus) center; }
+  .category-poster--vape .category-poster-caption { text-shadow: 0 1px 3px #f8fbff, 0 0 6px #f8fbff; }
+  .category-poster--cigarette .category-poster-items { padding-block-end: 40px; }
+  .category-poster--cigarette .category-poster-name {
+    paint-order: stroke fill;
+    -webkit-text-stroke: 2.5px var(--poster-paper);
+  }
+}
+
+@container (min-width: 780px) {
+  .category-poster-board { aspect-ratio: 8 / 5; }
+
+  .category-poster-items {
+    position: absolute;
+    inset: 0;
+    display: block;
+    padding: 0;
+    pointer-events: none;
+  }
+
+  .category-poster-item {
+    position: absolute;
+    top: var(--slot-top);
+    left: var(--slot-left);
+    width: var(--slot-width);
+    height: var(--slot-height);
+    pointer-events: auto;
+  }
+
+  .category-poster-link {
+    position: relative;
+    display: block;
+    text-align: start;
+  }
+
+  .category-poster-art,
+  .category-poster-caption {
+    position: absolute;
+  }
+
+  .category-poster-art {
+    top: var(--sample-y);
+    left: var(--sample-x);
+    width: var(--sample-size);
+    height: var(--sample-size);
+    translate: -50% -50%;
+    pointer-events: none;
+  }
+
+  .category-poster-art img,
+  .category-poster--cigarette .category-poster-art img {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .category-poster-caption {
+    top: var(--label-y);
+    left: var(--label-x);
+    right: 0;
+  }
+
+  .category-poster-name { line-height: .98; }
+  .category-poster-detail { margin-block-start: .44cqw; }
+
+  .vape-poster-one {
+    --slot-top: 7.5%; --slot-left: 5.5%; --slot-width: 31%; --slot-height: 49.5%;
+    --sample-x: 39%; --sample-y: 43%; --sample-size: 36cqw;
+    --label-x: 11%; --label-y: 84%;
+  }
+
+  .vape-poster-one .category-poster-name { font-size: max(22px, 2.69cqw); }
+  .vape-poster-one .category-poster-detail { font-size: max(var(--type-note-size), 1.75cqw); }
+
+  .vape-poster-pro {
+    --slot-top: 8%; --slot-left: 62%; --slot-width: 33%; --slot-height: 36%;
+    --sample-x: 29%; --sample-y: 48%; --sample-size: 27cqw;
+    --label-x: 52%; --label-y: 58%;
+  }
+
+  .vape-poster-s3 {
+    --slot-top: 39%; --slot-left: 40%; --slot-width: 34%; --slot-height: 26%;
+    --sample-x: 68%; --sample-y: 44%; --sample-size: 21cqw;
+    --label-x: 2%; --label-y: 82%;
+  }
+
+  .vape-poster-ingot {
+    --slot-top: 60%; --slot-left: 7%; --slot-width: 28%; --slot-height: 33%;
+    --sample-x: 74%; --sample-y: 45%; --sample-size: 25cqw;
+    --label-x: 3%; --label-y: 62%;
+  }
+
+  .vape-poster-ltd {
+    --slot-top: 65%; --slot-left: 42%; --slot-width: 26%; --slot-height: 31%;
+    --sample-x: 70%; --sample-y: 36%; --sample-size: 24cqw;
+    --label-x: 20%; --label-y: 81%;
+  }
+
+  .vape-poster-sale {
+    --slot-top: 53%; --slot-left: 78%; --slot-width: 17%; --slot-height: 34%;
+    --sample-x: 50%; --sample-y: 43%; --sample-size: 14.5cqw;
+    --label-x: 0%; --label-y: 77%;
+  }
+
+  :is(.vape-poster-ltd, .vape-poster-sale) .category-poster-caption {
+    text-align: center;
+  }
+
+  .cigarette-poster-double-happiness {
+    --slot-top: 13%; --slot-left: 10%; --slot-width: 23%; --slot-height: 47%;
+    --sample-x: 48%; --sample-y: 44%; --sample-size: 37cqw;
+    --label-x: 0%; --label-y: 86%;
+  }
+
+  .cigarette-poster-double-happiness .category-poster-name {
+    font-size: max(17px, 2.25cqw);
+    letter-spacing: -.045em;
+  }
+
+  .cigarette-poster-marlboro {
+    --slot-top: 17%; --slot-left: 57%; --slot-width: 37%; --slot-height: 31%;
+    --sample-x: 33%; --sample-y: 48%; --sample-size: 29cqw;
+    --label-x: 56%; --label-y: 70%;
+  }
+
+  .cigarette-poster-manchester {
+    --slot-top: 60%; --slot-left: 13%; --slot-width: 18%; --slot-height: 33%;
+    --sample-x: 50%; --sample-y: 42%; --sample-size: 25cqw;
+    --label-x: 0%; --label-y: 85%;
+  }
+
+  .cigarette-poster-esse {
+    --slot-top: 63%; --slot-left: 33%; --slot-width: 17%; --slot-height: 31%;
+    --sample-x: 50%; --sample-y: 42%; --sample-size: 25cqw;
+    --label-x: 0%; --label-y: 85%;
+  }
+
+  .cigarette-poster-plain {
+    --slot-top: 49%; --slot-left: 53%; --slot-width: 19%; --slot-height: 34%;
+    --sample-x: 53%; --sample-y: 43%; --sample-size: 22cqw;
+    --label-x: 0%; --label-y: 83%;
+  }
+
+  .cigarette-poster-rolling {
+    --slot-top: 62%; --slot-left: 73%; --slot-width: 24%; --slot-height: 31%;
+    --sample-x: 51%; --sample-y: 44%; --sample-size: 29cqw;
+    --label-x: 0%; --label-y: 84%;
+  }
+
+  .category-poster--cigarette .category-poster-item:not(.cigarette-poster-marlboro) .category-poster-caption {
+    text-align: center;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .category-poster-link:hover .category-poster-name {
+    text-decoration: underline;
+    text-decoration-color: var(--poster-link-accent, var(--accent-border));
+    text-underline-offset: .2em;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .category-poster-art img {
+    transition: scale .18s ease;
+  }
+
+  .category-poster-link:hover .category-poster-art img { scale: 1.07; }
+}
