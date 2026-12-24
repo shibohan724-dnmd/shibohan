@@ -1,15 +1,17 @@
 <!doctype html>
 <html lang="en-AU">
 <head>
+<meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Explore IGET One, replacement pods and cigarette collections from Oz Puffify.">
   <meta name="robots" content="noindex, follow">
-  <meta name="theme-color" content="#5381ec">
-  <title>Oz Puffify</title>
+  <meta name="theme-color" content="#1b2420">
+  <title>Oz Puffify | UI Design Prototype — Not a Store</title>
   <meta property="og:title" content="Oz Puffify">
   <meta property="og:description" content="Explore IGET One, replacement pods and cigarette collections from Oz Puffify.">
   <link rel="icon" type="image/png" sizes="256x256" href="assets/favicon.png">
+  <link rel="preload" as="font" href="assets/fonts/barlow-condensed-800.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="assets/fonts/baloo-2-800.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="assets/fonts/andika-400.woff2" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="cart.css">
@@ -17,13 +19,35 @@
   <link rel="stylesheet" href="bundle-art.css">
   <link rel="stylesheet" href="category-poster.css">
   <link rel="stylesheet" href="type-scale.css">
-  <link rel="stylesheet" href="home.css">
-  <script defer src="navigation.js"></script>
+  <link rel="stylesheet" href="home.css?v=dot-footer-reveal-20261224-17">
+  <link rel="stylesheet" href="dot-pixel-review-faq-menu.css?v=dot-pixel-directory-20261224-14">
+  <script defer src="navigation.js?v=dot-pixel-directory-20261224-14"></script>
   <script defer src="cart.js"></script>
   <script defer src="footer.js"></script>
   <script defer src="home-editorial.js"></script>
   <script defer src="plan.js"></script>
-  <script defer src="flavours.js"></script>
+  <style>
+    /* Pixel image template 03: confined to the preview's Bulk Bundle cards. */
+    #bulk-bundle .bundle-card-photo.bundle-pixel-art {
+      display: block;
+      aspect-ratio: 1.25;
+      background: #dcefd4;
+    }
+    #bulk-bundle .bundle-pixel-art > .bundle-pixel-art-image {
+      position: absolute;
+      inset: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+      max-width: 100%;
+      object-fit: contain;
+      filter: none;
+      translate: none;
+      mask-image: none;
+    }
+  </style>
+  <script defer src="dot-footer-reveal.js?v=dot-footer-reveal-20261224-18"></script>
+  <link rel="stylesheet" href="dot-title-typography.css?v=dot-space-grotesk-20261224-19">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,21 +58,21 @@
       <a class="wordmark" href="#top"><span class="wordmark-symbol" aria-hidden="true"></span>Oz Puffify</a>
       <nav class="main-nav" aria-label="Main navigation">
         <div class="shop-nav-entry">
-          <a class="masthead-link shop-nav-link" href="shop.html">Shop</a>
+          <a class="masthead-link shop-nav-link" href="shop.html">SHOP</a>
           <button class="shop-nav-toggle" id="shop-menu-toggle" type="button" aria-label="Browse Shop collections" aria-expanded="false" aria-controls="shop-menu" hidden>
             <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
           </button>
           <div class="shop-menu" id="shop-menu" hidden></div>
         </div>
-        <a class="masthead-link" href="#feeders">Collections</a>
-        <a class="masthead-link" href="#site-account" data-header-dialog="Flash Sales" aria-controls="site-account" aria-haspopup="dialog">Flash Sales</a>
-        <a class="masthead-link" href="#online-vape">About</a>
-        <a class="masthead-link" href="#footer-contact">Contact</a>
-        <a class="masthead-link" href="#faq">FAQ</a>
+        <a class="masthead-link" href="#site-account" data-header-dialog="Flash Sales" aria-controls="site-account" aria-haspopup="dialog">FLASH SALES</a>
+        <a class="masthead-link" href="about.html">ABOUT US</a>
+        <a class="masthead-link" href="contact.html">CONTACT US</a>
+        <button type="button" class="masthead-link" data-header-dialog="Blog" aria-controls="site-account" aria-haspopup="dialog">BLOG</button>
+        <a class="masthead-link" href="faq.html">FAQ</a>
       </nav>
       <div class="masthead-right">
-        <button type="button" class="masthead-link account-link" data-header-dialog="Login" aria-controls="site-account" aria-haspopup="dialog">Login</button>
-        <button type="button" class="masthead-link account-link" data-header-dialog="Sign Up" aria-controls="site-account" aria-haspopup="dialog">Sign Up</button>
+        <button type="button" class="masthead-link account-link" data-header-dialog="Login" aria-controls="site-account" aria-haspopup="dialog">LOGIN</button>
+        <button type="button" class="masthead-link account-link" data-header-dialog="Sign Up" aria-controls="site-account" aria-haspopup="dialog">SIGN UP</button>
         <button type="button" class="cart-trigger" aria-haspopup="dialog" aria-controls="site-cart" aria-label="Cart" data-label="Cart">
     <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3.8 7.4h16.4l-1.1 13.1H5L3.8 7.4Z"/><path d="M8.7 10V6a3.3 3.3 0 0 1 6.6 0v4"/></svg><span class="cart-count" aria-hidden="true">0</span>
   </button>
@@ -62,18 +86,17 @@
       <form method="dialog"><button class="dialog-close" aria-label="Close menu">×</button></form>
     </div>
     <nav class="mobile-nav" aria-labelledby="home-menu-title">
-        <a href="#top">Home</a>
         <div class="mobile-shop-entry">
-          <a href="shop.html">Shop</a>
+          <a href="shop.html">SHOP</a>
           <button class="mobile-shop-toggle" type="button" aria-expanded="false" aria-controls="shop-menu" hidden>Browse collections</button>
         </div>
-        <a href="#feeders">Collections</a>
-        <a href="#site-account" data-header-dialog="Flash Sales" aria-controls="site-account" aria-haspopup="dialog">Flash Sales</a>
-        <a href="#online-vape">About</a>
-        <a href="#footer-contact">Contact</a>
-        <a href="#faq">FAQ</a>
-        <button type="button" data-header-dialog="Login" aria-controls="site-account" aria-haspopup="dialog">Login</button>
-        <button type="button" data-header-dialog="Sign Up" aria-controls="site-account" aria-haspopup="dialog">Sign Up</button>
+        <a href="#site-account" data-header-dialog="Flash Sales" aria-controls="site-account" aria-haspopup="dialog">FLASH SALES</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="contact.html">CONTACT US</a>
+        <button type="button" data-header-dialog="Blog" aria-controls="site-account" aria-haspopup="dialog">BLOG</button>
+        <a href="faq.html">FAQ</a>
+        <button type="button" data-header-dialog="Login" aria-controls="site-account" aria-haspopup="dialog">LOGIN</button>
+        <button type="button" data-header-dialog="Sign Up" aria-controls="site-account" aria-haspopup="dialog">SIGN UP</button>
     </nav>
   </dialog>
   <dialog class="account-dialog" id="site-account" aria-labelledby="account-title" aria-describedby="account-message">
@@ -81,48 +104,30 @@
     <p id="account-message">Account access will be available once this storefront is connected.</p>
   </dialog>
   <main id="main">
-    <section class="hero-section" aria-labelledby="home-title" data-flavour="citrus">
-      <div class="hero-shell">
-        <h1 id="home-title">Find your<br>next flavour.</h1>
-        <div class="hero-copy">
-          <p>Explore IGET One, replacement pods and cigarette collections from Oz Puffify.</p>
-          <a href="#feeders" class="button button-light">Explore collections</a>
-        </div>
-        <div class="hero-visual" aria-hidden="true">
-          <img class="hero-props" src="assets/illustrations/citrus.webp" width="1536" height="1024" alt="" fetchpriority="high">
-          <img class="hero-device" src="assets/lineup/iget-one-kiwi-pineapple.webp" width="1200" height="1200" alt="" fetchpriority="high">
-        </div>
-        <div class="hero-options" role="group" aria-label="Featured IGET One flavours">
-          <button type="button" class="flavour-choice" data-flavour-choice="citrus" data-flavour-name="Kiwi Pineapple" data-props="assets/illustrations/citrus.webp" aria-pressed="true">
-            <span class="choice-art"><img src="assets/lineup/iget-one-kiwi-pineapple.webp" width="1200" height="1200" alt=""></span>
-            <span class="choice-label">Kiwi Pineapple</span>
-          </button>
-          <button type="button" class="flavour-choice" data-flavour-choice="berries" data-flavour-name="Mixed Berries Ice" data-props="assets/illustrations/berries.webp" aria-pressed="false">
-            <span class="choice-art"><img src="assets/lineup/iget-one-mixed-berries-ice.webp" width="1200" height="1200" alt=""></span>
-            <span class="choice-label">Mixed Berries Ice</span>
-          </button>
-          <button type="button" class="flavour-choice" data-flavour-choice="mint" data-flavour-name="Mountain Spring Mint Ice" data-props="assets/illustrations/mint.webp" aria-pressed="false">
-            <span class="choice-art"><img src="assets/lineup/iget-one-mountain-spring-mint-ice.webp" width="1200" height="1200" alt=""></span>
-            <span class="choice-label">Mountain Spring Mint Ice</span>
-          </button>
-        </div>
-        <aside class="hero-feature" aria-labelledby="hero-feature-title">
-          <header class="hero-feature-heading">
-            <h2 id="hero-feature-title">IGET One</h2>
-            <p class="hero-feature-flavour" data-current-flavour aria-live="polite">Kiwi Pineapple</p>
-          </header>
-          <p class="hero-feature-description">A curved LED display and two power modes.</p>
-          <dl class="hero-specs">
-            <div><dt>Battery</dt><dd>2,700 mAh</dd></div>
-            <div><dt>Liquid capacity</dt><dd>18 mL</dd></div>
-            <div><dt>Regular mode</dt><dd>Up to 12K</dd></div>
-            <div><dt>Turbo mode</dt><dd>Up to 9K</dd></div>
-          </dl>
-          <div class="hero-feature-footer">
-            <p>23 flavours available.</p>
-            <a href="shop.html#shop-iget-one">View collection <span aria-hidden="true">↗</span></a>
-          </div>
-        </aside>
+    <section class="hero-section hero-banner" aria-labelledby="home-title">
+      <!-- Match the pale-yellow stickers and reposition the white spiral within the original artwork. -->
+      <svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+        <filter id="hero-cream-accent" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%" primitiveUnits="objectBoundingBox">
+          <feColorMatrix in="SourceGraphic" x="65%" y="53%" width="17%" height="24%" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  80 0 -80 0 -36" result="yellowHue"/>
+          <feColorMatrix in="SourceGraphic" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 64 0 0 -58" result="bright"/>
+          <feComposite in="yellowHue" in2="bright" operator="in" result="creamMask"/>
+          <feFlood style="flood-color:var(--home-cream)" result="cream"/>
+          <feComposite in="cream" in2="SourceAlpha" operator="in" result="creamArtwork"/>
+          <feComposite in="creamArtwork" in2="creamMask" operator="in" result="creamStickers"/>
+          <feComposite in="SourceGraphic" in2="creamMask" operator="out" result="remainingArtwork"/>
+          <feComposite in="creamStickers" in2="remainingArtwork" operator="arithmetic" k2="1" k3="1" result="creamAdjusted"/>
+          <feColorMatrix in="SourceGraphic" x="84%" y="38.8%" width="4.5%" height="9%" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 40 0 -22" result="spiralMask"/>
+          <feComposite in="creamAdjusted" in2="spiralMask" operator="in" result="spiralArtwork"/>
+          <feComposite in="creamAdjusted" in2="spiralMask" operator="out" result="artWithoutSpiral"/>
+          <feOffset in="spiralArtwork" dx=".0365" dy=".0575" x="0" y="0" width="100%" height="100%" result="movedSpiral"/>
+          <feComposite in="movedSpiral" in2="artWithoutSpiral" operator="over"/>
+        </filter>
+      </defs></svg>
+      <img class="hero-banner-art" src="assets/campaign/pixel-dinosaur-iget-one-hero-v7.webp" width="1774" height="887" alt="Black pixel dinosaur with a yellow-green IGET One. 12,000 puffs, 18 mL, turbo mode." fetchpriority="high">
+      <h1 class="hero-banner-title" id="home-title"><span>IGET</span> <span>ONE</span></h1>
+      <div class="hero-banner-copy">
+        <p>Buy vapes online in Australia at Oz Puffify. Genuine disposable pods, cigarettes, and fast nationwide delivery.</p>
+        <a href="shop.html#shop-iget-one" class="button button-primary" aria-label="Show now — IGET One collection">Show now</a>
       </div>
     </section>
     <section class="shell section brand-statement" aria-labelledby="statement-title">
@@ -136,13 +141,15 @@
         From <strong class="statement-accent">IGET One <span class="statement-product">Mixed Berries Ice<span class="mini-product mini-berry" aria-hidden="true"><img src="assets/lineup/iget-one-mixed-berries-ice.webp" width="1200" height="1200" alt="" loading="lazy"></span></span></strong>
         to bulk bundles, get <strong>tracked delivery</strong> across Australia.
       </p>
+      <img class="statement-sticker statement-sticker--headphones" src="assets/illustrations/pixel-sticker-headphones.png" width="369" height="475" alt="" aria-hidden="true" loading="lazy" decoding="async">
+      <img class="statement-sticker statement-sticker--spray" src="assets/illustrations/pixel-sticker-spray.png" width="260" height="475" alt="" aria-hidden="true" loading="lazy" decoding="async">
     </section>
-    <section class="shell section benefits-section" id="online-vape" aria-labelledby="online-vape-title">
-      <div class="benefits-panel">
-        <img class="benefits-photo" src="assets/illustrations/packing-navy.webp" width="1122" height="1402" alt="A plain parcel being packed by hand" loading="lazy" decoding="async">
+    <section class="section benefits-section" id="online-vape" aria-labelledby="online-vape-title">
+      <h2 class="visually-hidden" id="online-vape-title">Packed with care.</h2>
+      <div class="shell benefits-panel">
+        <img class="benefits-mascot" src="assets/illustrations/packing-pixel-mascot-peek.png" width="1774" height="887" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <img class="benefits-photo" src="assets/illustrations/packing-pixel-dinosaur-shopping-concept.png" width="1536" height="1024" alt="Pixel dinosaur carrying a shopping basket with a parcel" loading="lazy" decoding="async">
         <div class="benefits-copy">
-          <h2 class="collection-title" id="online-vape-title">Packed with care.</h2>
-          <p>The Oz Puffify range includes vape devices, pods and cigarettes for Australian adults. Parcels ship in plain packaging with tracking across metro and regional Australia.</p>
       <ul class="trust-strip" aria-label="Service highlights" role="list">
         <li class="trust-item">
           <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 20 6v5.2c0 4.3-3.1 7.8-8 10.3-4.9-2.5-8-6-8-10.3V6l8-3.5Z"/><path d="m8.5 11.8 2.3 2.3 4.8-4.8"/></svg>
@@ -161,10 +168,11 @@
           <div><strong>18+ Age Verification</strong><span>Strictly for adult smokers &amp; vapers.</span></div>
         </li>
       </ul>
-          <a class="button button-outline" href="#footer-contact">Contact us</a>
         </div>
       </div>
     </section>
+    <div class="pixel-track-divider" aria-hidden="true"></div>
+    <div class="bundle-stage">
     <section class="section shell" id="bulk-bundle" aria-labelledby="bulk-bundle-title">
       <h2 class="collection-title" id="bulk-bundle-title">Bulk Bundle</h2>
       <!-- Select the studio paper by colour, retaining its original lighting and texture. -->
@@ -175,20 +183,18 @@
           <feColorMatrix in="SourceGraphic" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -10 20 -10 0 1.6" result="noPink"/>
           <feComposite in="warm" in2="noGold" operator="in" result="paper"/>
           <feComposite in="paper" in2="noPink" operator="in" result="mask"/>
-          <feColorMatrix in="SourceGraphic" values="0.216 0.594 0.090 0 0 0.2376 0.6534 0.099 0 0 0.2832 0.7788 0.118 0 0 0 0 0 1 0" result="tone"/>
+          <feColorMatrix in="SourceGraphic" values="0.15945 0.5364 0.05415 0 0.29 0.15945 0.5364 0.05415 0 0.31 0.15945 0.5364 0.05415 0 0.25 0 0 0 1 0" result="tone"/>
           <feComposite in="tone" in2="mask" operator="in" result="tinted"/>
           <feComposite in="tinted" in2="SourceGraphic" operator="over"/>
+        </filter>
+        <filter id="offer-palette" color-interpolation-filters="sRGB">
+          <feColorMatrix values="0.14882 0.50064 0.05054 0 0.18 0.19134 0.64368 0.06498 0 0.24 0.06909 0.23244 0.02347 0 0.09 0 0 0 1 0"/>
         </filter>
       </defs></svg>
       <div class="bundle-grid">
         <article class="bundle-card" id="bundle-iget-one">
-          <div class="bundle-card-photo bundle-art">
-            <img class="bundle-art-image bundle-art-image--raised" src="assets/bulk-bundle/warm-paper/poster-01-flatlay.jpg" alt="IGET One Grape Ice packaging" width="1000" height="800" loading="lazy" decoding="async">
-            <div class="bundle-art-layout">
-              <span class="bundle-art-title" aria-hidden="true">IGET One</span>
-              <span class="bundle-art-quantity" aria-hidden="true"><strong>5</strong> Pack</span>
-              <span class="bundle-art-price"><strong>$52</strong> <span>each</span></span>
-            </div>
+          <div class="bundle-card-photo bundle-pixel-art">
+            <img class="bundle-pixel-art-image" src="assets/dot-bulk-pixel-v3/iget-one-5-pixel-v3.webp" alt="IGET One Grape Ice packaging; IGET One 5 pack, $52 each" width="1500" height="1200" loading="lazy" decoding="async">
           </div>
           <div class="bundle-card-copy">
             <h3>IGET One · 5&nbsp;Pack</h3>
@@ -197,18 +203,13 @@
                 <del><span class="visually-hidden">Original price </span>$275</del>
                 <strong><span class="visually-hidden">Current price </span>$260</strong>
               </p>
-              <button class="button button-solid bundle-add" type="button" data-add-to-cart="bundle-iget-one-5" aria-label="Add IGET One 5 pack to cart">Add to cart</button>
+              <button class="button button-solid bundle-add" type="button" data-add-to-cart="bundle-iget-one-5" aria-label="BUY NOW: IGET One 5 pack (add to cart)">BUY NOW</button>
             </div>
           </div>
         </article>
         <article class="bundle-card">
-          <div class="bundle-card-photo bundle-art">
-            <img class="bundle-art-image bundle-art-image--raised" src="assets/bulk-bundle/warm-paper/poster-02-flatlay.jpg" alt="Two IGET One Mountain Spring Mint Ice cartons" width="1000" height="800" loading="lazy" decoding="async">
-            <div class="bundle-art-layout">
-              <span class="bundle-art-title" aria-hidden="true">IGET One</span>
-              <span class="bundle-art-quantity" aria-hidden="true"><strong>10</strong> Pack</span>
-              <span class="bundle-art-price"><strong>$50</strong> <span>each</span></span>
-            </div>
+          <div class="bundle-card-photo bundle-pixel-art">
+            <img class="bundle-pixel-art-image" src="assets/dot-bulk-pixel-v3/iget-one-10-pixel-v3.webp" alt="Two IGET One Mountain Spring Mint Ice cartons; IGET One 10 pack, $50 each" width="1500" height="1200" loading="lazy" decoding="async">
           </div>
           <div class="bundle-card-copy">
             <h3>IGET One · 10&nbsp;Pack</h3>
@@ -217,18 +218,13 @@
                 <del><span class="visually-hidden">Original price </span>$550</del>
                 <strong><span class="visually-hidden">Current price </span>$500</strong>
               </p>
-              <button class="button button-solid bundle-add" type="button" data-add-to-cart="bundle-iget-one-10" aria-label="Add IGET One 10 pack to cart">Add to cart</button>
+              <button class="button button-solid bundle-add" type="button" data-add-to-cart="bundle-iget-one-10" aria-label="BUY NOW: IGET One 10 pack (add to cart)">BUY NOW</button>
             </div>
           </div>
         </article>
         <article class="bundle-card" id="bundle-iget-bar-pro">
-          <div class="bundle-card-photo bundle-art">
-            <img class="bundle-art-image bundle-art-image--raised" src="assets/bulk-bundle/warm-paper/poster-03-flatlay.jpg" alt="Five blue IGET Bar Pro Blueberry Ice devices" width="1000" height="800" loading="lazy" decoding="async">
-            <div class="bundle-art-layout">
-              <span class="bundle-art-title" aria-hidden="true">IGET Bar Pro</span>
-              <span class="bundle-art-quantity" aria-hidden="true"><strong>5</strong> Pack</span>
-              <span class="bundle-art-price"><strong>$43</strong> <span>each</span></span>
-            </div>
+          <div class="bundle-card-photo bundle-pixel-art">
+            <img class="bundle-pixel-art-image" src="assets/dot-bulk-pixel-v3/iget-bar-pro-5-pixel-v3.webp" alt="Five blue IGET Bar Pro Blueberry Ice devices; IGET Bar Pro 5 pack, $43 each" width="1500" height="1200" loading="lazy" decoding="async">
           </div>
           <div class="bundle-card-copy">
             <h3>IGET Bar Pro · 5&nbsp;Pack</h3>
@@ -237,18 +233,13 @@
                 <del><span class="visually-hidden">Original price </span>$225</del>
                 <strong><span class="visually-hidden">Current price </span>$215</strong>
               </p>
-              <button class="button button-solid bundle-add" type="button" data-add-to-cart="bundle-iget-bar-pro-5" aria-label="Add IGET Bar Pro 5 pack to cart">Add to cart</button>
+              <button class="button button-solid bundle-add" type="button" data-add-to-cart="bundle-iget-bar-pro-5" aria-label="BUY NOW: IGET Bar Pro 5 pack (add to cart)">BUY NOW</button>
             </div>
           </div>
         </article>
         <article class="bundle-card">
-          <div class="bundle-card-photo bundle-art">
-            <img class="bundle-art-image bundle-art-image--raised" src="assets/bulk-bundle/warm-paper/poster-04-flatlay.jpg" alt="IGET Bar Pro · Strawberry Watermelon Ice" width="1000" height="800" loading="lazy" decoding="async">
-            <div class="bundle-art-layout">
-              <span class="bundle-art-title" aria-hidden="true">IGET Bar Pro</span>
-              <span class="bundle-art-quantity" aria-hidden="true"><strong>10</strong> Pack</span>
-              <span class="bundle-art-price"><strong>$41</strong> <span>each</span></span>
-            </div>
+          <div class="bundle-card-photo bundle-pixel-art">
+            <img class="bundle-pixel-art-image" src="assets/dot-bulk-pixel-v3/iget-bar-pro-10-pixel-v3.webp" alt="IGET Bar Pro · Strawberry Watermelon Ice; IGET Bar Pro 10 pack, $41 each" width="1500" height="1200" loading="lazy" decoding="async">
           </div>
           <div class="bundle-card-copy">
             <h3>IGET Bar Pro · 10&nbsp;Pack</h3>
@@ -257,18 +248,13 @@
                 <del><span class="visually-hidden">Original price </span>$450</del>
                 <strong><span class="visually-hidden">Current price </span>$410</strong>
               </p>
-              <button class="button button-solid bundle-add" type="button" data-add-to-cart="bundle-iget-bar-pro-10" aria-label="Add IGET Bar Pro 10 pack to cart">Add to cart</button>
+              <button class="button button-solid bundle-add" type="button" data-add-to-cart="bundle-iget-bar-pro-10" aria-label="BUY NOW: IGET Bar Pro 10 pack (add to cart)">BUY NOW</button>
             </div>
           </div>
         </article>
         <article class="bundle-card" id="bundle-iget-s3">
-          <div class="bundle-card-photo bundle-art">
-            <img class="bundle-art-image" src="assets/bulk-bundle/poster-05-flatlay.jpg" alt="IGET Bar Plus S3 Pod · Assorted pods" width="1000" height="800" loading="lazy" decoding="async">
-            <div class="bundle-art-layout">
-              <span class="bundle-art-title" aria-hidden="true">IGET Bar Plus S3 Pod</span>
-              <span class="bundle-art-quantity" aria-hidden="true"><strong>5</strong> Pack</span>
-              <span class="bundle-art-price"><strong>$38</strong> <span>each</span></span>
-            </div>
+          <div class="bundle-card-photo bundle-pixel-art">
+            <img class="bundle-pixel-art-image" src="assets/dot-bulk-pixel-v3/iget-bar-plus-s3-5-pixel-v3.webp" alt="IGET Bar Plus S3 Pod · Assorted pods; IGET Bar Plus S3 Pod 5 pack, $38 each" width="1500" height="1200" loading="lazy" decoding="async">
           </div>
           <div class="bundle-card-copy">
             <h3>IGET Bar Plus S3 Pod · 5&nbsp;Pack</h3>
@@ -277,18 +263,13 @@
                 <del><span class="visually-hidden">Original price </span>$200</del>
                 <strong><span class="visually-hidden">Current price </span>$190</strong>
               </p>
-              <button class="button button-solid bundle-add" type="button" data-add-to-cart="bundle-iget-bar-plus-s3-5" aria-label="Add IGET Bar Plus S3 Pod 5 pack to cart">Add to cart</button>
+              <button class="button button-solid bundle-add" type="button" data-add-to-cart="bundle-iget-bar-plus-s3-5" aria-label="BUY NOW: IGET Bar Plus S3 Pod 5 pack (add to cart)">BUY NOW</button>
             </div>
           </div>
         </article>
         <article class="bundle-card">
-          <div class="bundle-card-photo bundle-art">
-            <img class="bundle-art-image bundle-art-image--raised" src="assets/bulk-bundle/warm-paper/poster-06-flatlay.jpg" alt="IGET Bar Plus S3 Pod · Double Apple" width="1000" height="800" loading="lazy" decoding="async">
-            <div class="bundle-art-layout">
-              <span class="bundle-art-title" aria-hidden="true">IGET Bar Plus S3 Pod</span>
-              <span class="bundle-art-quantity" aria-hidden="true"><strong>10</strong> Pack</span>
-              <span class="bundle-art-price"><strong>$36</strong> <span>each</span></span>
-            </div>
+          <div class="bundle-card-photo bundle-pixel-art">
+            <img class="bundle-pixel-art-image" src="assets/dot-bulk-pixel-v3/iget-bar-plus-s3-10-pixel-v3.webp" alt="IGET Bar Plus S3 Pod · Double Apple; IGET Bar Plus S3 Pod 10 pack, $36 each" width="1500" height="1200" loading="lazy" decoding="async">
           </div>
           <div class="bundle-card-copy">
             <h3>IGET Bar Plus S3 Pod · 10&nbsp;Pack</h3>
@@ -297,18 +278,13 @@
                 <del><span class="visually-hidden">Original price </span>$400</del>
                 <strong><span class="visually-hidden">Current price </span>$360</strong>
               </p>
-              <button class="button button-solid bundle-add" type="button" data-add-to-cart="bundle-iget-bar-plus-s3-10" aria-label="Add IGET Bar Plus S3 Pod 10 pack to cart">Add to cart</button>
+              <button class="button button-solid bundle-add" type="button" data-add-to-cart="bundle-iget-bar-plus-s3-10" aria-label="BUY NOW: IGET Bar Plus S3 Pod 10 pack (add to cart)">BUY NOW</button>
             </div>
           </div>
         </article>
         <article class="bundle-card" id="bundle-alibarbar">
-          <div class="bundle-card-photo bundle-art">
-            <img class="bundle-art-image bundle-art-image--raised" src="assets/bulk-bundle/warm-paper/poster-07-flatlay.jpg" alt="Alibarbar Ingot · Strawberry Coconut Watermelon" width="1000" height="800" loading="lazy" decoding="async">
-            <div class="bundle-art-layout">
-              <span class="bundle-art-title" aria-hidden="true">Alibarbar Ingot</span>
-              <span class="bundle-art-quantity" aria-hidden="true"><strong>5</strong> Pack</span>
-              <span class="bundle-art-price"><strong>$43</strong> <span>each</span></span>
-            </div>
+          <div class="bundle-card-photo bundle-pixel-art">
+            <img class="bundle-pixel-art-image" src="assets/dot-bulk-pixel-v3/alibarbar-ingot-5-pixel-v3.webp" alt="Alibarbar Ingot · Strawberry Coconut Watermelon; Alibarbar Ingot 5 pack, $43 each" width="1500" height="1200" loading="lazy" decoding="async">
           </div>
           <div class="bundle-card-copy">
             <h3>Alibarbar Ingot · 5&nbsp;Pack</h3>
@@ -317,18 +293,13 @@
                 <del><span class="visually-hidden">Original price </span>$225</del>
                 <strong><span class="visually-hidden">Current price </span>$215</strong>
               </p>
-              <button class="button button-solid bundle-add" type="button" data-add-to-cart="bundle-alibarbar-ingot-5" aria-label="Add Alibarbar Ingot 5 pack to cart">Add to cart</button>
+              <button class="button button-solid bundle-add" type="button" data-add-to-cart="bundle-alibarbar-ingot-5" aria-label="BUY NOW: Alibarbar Ingot 5 pack (add to cart)">BUY NOW</button>
             </div>
           </div>
         </article>
         <article class="bundle-card">
-          <div class="bundle-card-photo bundle-art">
-            <img class="bundle-art-image bundle-art-image--raised" src="assets/bulk-bundle/warm-paper/poster-08-flatlay.jpg" alt="Alibarbar Ingot · Strawberry Coconut Watermelon" width="1000" height="800" loading="lazy" decoding="async">
-            <div class="bundle-art-layout">
-              <span class="bundle-art-title" aria-hidden="true">Alibarbar Ingot</span>
-              <span class="bundle-art-quantity" aria-hidden="true"><strong>10</strong> Pack</span>
-              <span class="bundle-art-price"><strong>$41</strong> <span>each</span></span>
-            </div>
+          <div class="bundle-card-photo bundle-pixel-art">
+            <img class="bundle-pixel-art-image" src="assets/dot-bulk-pixel-v3/alibarbar-ingot-10-pixel-v3.webp" alt="Alibarbar Ingot · Strawberry Coconut Watermelon; Alibarbar Ingot 10 pack, $41 each" width="1500" height="1200" loading="lazy" decoding="async">
           </div>
           <div class="bundle-card-copy">
             <h3>Alibarbar Ingot · 10&nbsp;Pack</h3>
@@ -337,12 +308,13 @@
                 <del><span class="visually-hidden">Original price </span>$450</del>
                 <strong><span class="visually-hidden">Current price </span>$410</strong>
               </p>
-              <button class="button button-solid bundle-add" type="button" data-add-to-cart="bundle-alibarbar-ingot-10" aria-label="Add Alibarbar Ingot 10 pack to cart">Add to cart</button>
+              <button class="button button-solid bundle-add" type="button" data-add-to-cart="bundle-alibarbar-ingot-10" aria-label="BUY NOW: Alibarbar Ingot 10 pack (add to cart)">BUY NOW</button>
             </div>
           </div>
         </article>
       </div>
     </section>
+    </div>
     <section class="brands" id="recognition" aria-label="Vape brands" data-brand-marquee>
       <div class="brand-marquee-track">
         <ul class="brand-marquee-list" role="list">
@@ -351,69 +323,81 @@
         </ul>
       </div>
     </section>
-    <section class="category-section category-poster--vape" id="feeders" aria-labelledby="vape-poster-title">
-      <div class="shell category-poster">
-        <header class="category-section-copy">
-          <h2 class="collection-title" id="vape-poster-title">Premium Disposable &amp; Pod Vape Systems</h2>
+    <section class="home-collection-section home-collection-vapes" id="feeders" aria-labelledby="vape-poster-title">
+      <div class="shell home-collection-editorial" id="vape-lineup-poster">
+        <header class="home-collection-heading">
+          <h2 class="collection-title" id="vape-poster-title">Vape<br> collections</h2>
+          <img class="home-collection-sticker home-collection-sticker-crt" src="assets/illustrations/dot-collection-retro-crt.png" alt="" aria-hidden="true" width="344" height="412" decoding="async" loading="lazy">
           <p class="section-intro">Welcome to the Oz Puffify Vape Shop, your dependable source for long-lasting disposable vapes and interchangeable pod hardware across Australia. Whether you need high-capacity performance like the IGET One (12,000 puffs) and IGET Bar Pro (10,000 puffs), or convenient systems like the IGET Bar Plus S3 Pod and Alibarbar Ingot (9,000 puffs), our range delivers authentic flavor profiles and reliable battery life.</p>
         </header>
-        <div class="category-poster-board" id="vape-lineup-poster">
-          <ul class="category-poster-items" role="list">
-            <li class="category-poster-item vape-poster-one">
-              <a class="category-poster-link" href="shop.html#shop-iget-one">
-                <span class="category-poster-art"><img src="assets/lineup/iget-one-kiwi-pineapple.webp" width="1200" height="1200" alt="" loading="lazy" decoding="async"></span>
-                <span class="category-poster-caption">
-                  <span class="category-poster-name">IGET One</span>
-                  <span class="category-poster-detail">12,000 puffs</span>
-                </span>
-              </a>
-            </li>
-            <li class="category-poster-item vape-poster-pro">
-              <a class="category-poster-link" href="shop.html#shop-iget-bar-pro">
-                <span class="category-poster-art"><img src="assets/lineup/iget-bar-pro-card-product.webp" width="1200" height="1200" alt="" loading="lazy" decoding="async"></span>
-                <span class="category-poster-caption">
-                  <span class="category-poster-name">IGET Bar Pro</span>
-                  <span class="category-poster-detail">10,000 puffs</span>
-                </span>
-              </a>
-            </li>
-            <li class="category-poster-item vape-poster-s3">
-              <a class="category-poster-link" href="shop.html#shop-iget-s3">
-                <span class="category-poster-art"><img src="assets/lineup/iget-bar-plus-s3-card-product.webp" width="1200" height="1200" alt="" loading="lazy" decoding="async"></span>
-                <span class="category-poster-caption">
-                  <span class="category-poster-name">IGET Bar Plus S3 Pod</span>
-                  <span class="category-poster-detail">10,000 puffs</span>
-                </span>
-              </a>
-            </li>
-            <li class="category-poster-item vape-poster-ingot">
-              <a class="category-poster-link" href="shop.html#shop-alibarbar">
-                <span class="category-poster-art"><img src="assets/lineup/alibarbar-ingot-card-product.webp" width="1200" height="1200" alt="" loading="lazy" decoding="async"></span>
-                <span class="category-poster-caption">
-                  <span class="category-poster-name">Alibarbar Ingot</span>
-                  <span class="category-poster-detail">9,000 puffs</span>
-                </span>
-              </a>
-            </li>
-            <li class="category-poster-item vape-poster-ltd">
-              <a class="category-poster-link" href="shop.html#shop-alibarbar-ltd">
-                <span class="category-poster-art"><img src="assets/lineup/alibarbar-ingot-ltd-watermelon-ice-product.webp" width="1200" height="1200" alt="" loading="lazy" decoding="async"></span>
-                <span class="category-poster-caption">
-                  <span class="category-poster-name">Alibarbar Ingot LTD</span>
-                  <span class="category-poster-detail">9,000 puffs</span>
-                </span>
-              </a>
-            </li>
-            <li class="category-poster-item vape-poster-sale">
-              <a class="category-poster-link" href="#site-account" data-header-dialog="Flash Sales" aria-haspopup="dialog" aria-controls="site-account">
-                <span class="category-poster-art"><img src="assets/campaign/offer-tag.webp" width="766" height="700" alt="" loading="lazy" decoding="async"></span>
-                <span class="category-poster-caption">
-                  <span class="category-poster-name">Flash Sales</span>
-                </span>
-              </a>
-            </li>
-          </ul>
-        </div>
+        <a class="home-collection-card" id="home-iget-one" href="shop.html#shop-iget-one" aria-labelledby="home-lineup-iget-one-title">
+            <div class="home-collection-photo"><img src="assets/lineup/iget-one-category-product.webp" alt="IGET One" width="1200" height="1200" loading="lazy" decoding="async"></div>
+            <div class="home-collection-info">
+              <h3 id="home-lineup-iget-one-title">IGET One</h3>
+              <p class="home-collection-detail">12,000 puffs</p>
+              <div class="home-collection-actions">
+                <img class="home-collection-brand" src="assets/brand-logos/iget.png" alt="" loading="lazy" decoding="async">
+                <span class="home-collection-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+        <a class="home-collection-card" id="home-iget-bar-pro" href="shop.html#shop-iget-bar-pro" aria-labelledby="home-lineup-bar-pro-title">
+            <div class="home-collection-photo"><img src="assets/lineup/iget-bar-pro-card-product.webp" alt="IGET Bar Pro" width="1200" height="1200" loading="lazy" decoding="async"></div>
+            <div class="home-collection-info">
+              <h3 id="home-lineup-bar-pro-title">IGET Bar Pro</h3>
+              <p class="home-collection-detail">10,000 puffs</p>
+              <div class="home-collection-actions">
+                <img class="home-collection-brand" src="assets/brand-logos/iget.png" alt="" loading="lazy" decoding="async">
+                <span class="home-collection-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+        <a class="home-collection-card" id="home-iget-s3" href="shop.html#shop-iget-s3" aria-labelledby="home-lineup-bar-plus-title">
+            <div class="home-collection-photo"><img src="assets/lineup/iget-bar-plus-s3-card-product.webp" alt="IGET Bar Plus S3 Pod" width="1200" height="1200" loading="lazy" decoding="async"></div>
+            <div class="home-collection-info">
+              <h3 id="home-lineup-bar-plus-title">IGET Bar Plus S3 Pod</h3>
+              <p class="home-collection-detail">10,000 puffs</p>
+              <div class="home-collection-actions">
+                <img class="home-collection-brand" src="assets/brand-logos/iget.png" alt="" loading="lazy" decoding="async">
+                <span class="home-collection-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+        <a class="home-collection-card" id="home-alibarbar" href="shop.html#shop-alibarbar" aria-labelledby="home-lineup-alibarbar-title">
+            <div class="home-collection-photo"><img src="assets/lineup/alibarbar-ingot-card-product.webp" alt="Alibarbar Ingot" width="1200" height="1200" loading="lazy" decoding="async"></div>
+            <div class="home-collection-info">
+              <h3 id="home-lineup-alibarbar-title">Alibarbar Ingot</h3>
+              <p class="home-collection-detail">9,000 puffs</p>
+              <div class="home-collection-actions">
+                <img class="home-collection-brand" src="assets/brand-logos/alibarbar.png" alt="" loading="lazy" decoding="async">
+                <span class="home-collection-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+        <a class="home-collection-card" id="home-alibarbar-ltd" href="shop.html#shop-alibarbar-ltd" aria-labelledby="home-lineup-alibarbar-alt-title">
+            <div class="home-collection-photo"><img src="assets/lineup/alibarbar-ingot-ltd-watermelon-ice-product.webp" alt="Alibarbar Ingot LTD" width="1200" height="1200" loading="lazy" decoding="async"></div>
+            <div class="home-collection-info">
+              <h3 id="home-lineup-alibarbar-alt-title">Alibarbar Ingot LTD</h3>
+              <p class="home-collection-detail">9,000 puffs</p>
+              <div class="home-collection-actions">
+                <img class="home-collection-brand" src="assets/brand-logos/alibarbar.png" alt="" loading="lazy" decoding="async">
+                <span class="home-collection-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+        <a class="home-collection-card home-collection-sale" href="#site-account" data-header-dialog="Flash Sales" aria-haspopup="dialog" aria-controls="site-account" aria-labelledby="home-lineup-flash-sale-title">
+            <div class="home-collection-photo"><img src="assets/campaign/offer-tag.webp" alt="" width="766" height="700" loading="lazy" decoding="async"></div>
+            <div class="home-collection-info">
+              <h3 id="home-lineup-flash-sale-title">Flash Sales</h3>
+              <div class="home-collection-actions">
+                <span class="home-collection-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+        <a class="home-collection-more" href="#bulk-bundle">
+          <span>Explore our bundles</span>
+          <span class="home-collection-more-arrow" aria-hidden="true">→</span>
+        </a>
       </div>
     </section>
     <section class="brands" id="cigarette-brands" aria-label="Cigarette brands" data-brand-marquee>
@@ -426,64 +410,75 @@
         </ul>
       </div>
     </section>
-    <section class="category-section category-poster--cigarette" id="cigarette" aria-labelledby="cigarette-title">
-      <div class="shell category-poster">
-        <header class="category-section-copy">
-          <h2 class="collection-title" id="cigarette-title">Shop Genuine Cigarettes by the Carton</h2>
+    <section class="home-collection-section home-collection-cigarettes" id="cigarette" aria-labelledby="cigarette-title">
+      <div class="shell home-collection-editorial">
+        <header class="home-collection-heading">
+          <h2 class="collection-title" id="cigarette-title">Cigarette<br> collections</h2>
+          <img class="home-collection-sticker home-collection-sticker-arcade" src="assets/illustrations/dot-collection-arcade-cabinet.png" alt="" aria-hidden="true" width="361" height="475" decoding="async" loading="lazy">
           <p class="section-intro">Welcome to the Oz Puffify Cigarettes Shop, your reliable Australian source for popular domestic and imported cigarette brands sold by the carton. From classic premium blends to everyday value cartons and rolling tobacco, our range is curated exclusively for adult customers who expect genuine stock and fair pricing.</p>
         </header>
-        <div class="category-poster-board">
-          <ul class="category-poster-items" role="list">
-            <li class="category-poster-item cigarette-poster-double-happiness">
-              <a class="category-poster-link" id="cigarette-double-happiness" href="shop.html#shop-double-happiness">
-                <span class="category-poster-art"><img src="assets/cigarette/double-happiness-cutout.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"></span>
-                <span class="category-poster-caption">
-                  <span class="category-poster-name">Double Happiness</span>
-                </span>
-              </a>
-            </li>
-            <li class="category-poster-item cigarette-poster-marlboro">
-              <a class="category-poster-link" id="cigarette-marlboro" href="shop.html#shop-marlboro">
-                <span class="category-poster-art"><img src="assets/cigarette/marlboro-cutout.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"></span>
-                <span class="category-poster-caption">
-                  <span class="category-poster-name">Marlboro</span>
-                </span>
-              </a>
-            </li>
-            <li class="category-poster-item cigarette-poster-manchester">
-              <a class="category-poster-link" id="cigarette-manchester" href="shop.html#shop-manchester">
-                <span class="category-poster-art"><img src="assets/cigarette/manchester-cutout.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"></span>
-                <span class="category-poster-caption">
-                  <span class="category-poster-name">Manchester</span>
-                </span>
-              </a>
-            </li>
-            <li class="category-poster-item cigarette-poster-esse">
-              <a class="category-poster-link" id="cigarette-esse" href="shop.html#shop-esse">
-                <span class="category-poster-art"><img src="assets/cigarette/esse-cutout.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"></span>
-                <span class="category-poster-caption">
-                  <span class="category-poster-name">ESSE</span>
-                </span>
-              </a>
-            </li>
-            <li class="category-poster-item cigarette-poster-plain">
-              <a class="category-poster-link" id="cigarette-plain-package" href="shop.html#shop-plain-package">
-                <span class="category-poster-art"><img src="assets/cigarette/plain-white-carton-cutout.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"></span>
-                <span class="category-poster-caption">
-                  <span class="category-poster-name">Plain Package</span>
-                </span>
-              </a>
-            </li>
-            <li class="category-poster-item cigarette-poster-rolling">
-              <a class="category-poster-link" id="cigarette-rolling-tobacco" href="shop.html#shop-rolling-tobacco">
-                <span class="category-poster-art"><img src="assets/cigarette/rolling-cutout.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"></span>
-                <span class="category-poster-caption">
-                  <span class="category-poster-name">Rolling Tobacco</span>
-                </span>
-              </a>
-            </li>
-          </ul>
-        </div>
+        <a class="home-collection-card" id="cigarette-double-happiness" href="shop.html#shop-double-happiness" aria-labelledby="home-shop-double-happiness-title">
+            <div class="home-collection-photo"><img src="assets/cigarette/double-happiness-cutout.webp" alt="Double Happiness packaging" width="1536" height="1024" loading="lazy" decoding="async"></div>
+            <div class="home-collection-info">
+              <h3 id="home-shop-double-happiness-title">Double Happiness</h3>
+              <div class="home-collection-actions">
+                <img class="home-collection-brand" src="assets/brand-logos/double-happiness.svg" alt="" loading="lazy" decoding="async">
+                <span class="home-collection-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+        <a class="home-collection-card" id="cigarette-manchester" href="shop.html#shop-manchester" aria-labelledby="home-shop-manchester-title">
+            <div class="home-collection-photo"><img src="assets/cigarette/manchester-cutout.webp" alt="Manchester packaging" width="1536" height="1024" loading="lazy" decoding="async"></div>
+            <div class="home-collection-info">
+              <h3 id="home-shop-manchester-title">Manchester</h3>
+              <div class="home-collection-actions">
+                <img class="home-collection-brand" src="assets/brand-logos/manchester.svg" alt="" loading="lazy" decoding="async">
+                <span class="home-collection-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+        <a class="home-collection-card" id="cigarette-marlboro" href="shop.html#shop-marlboro" aria-labelledby="home-shop-marlboro-title">
+            <div class="home-collection-photo"><img src="assets/cigarette/marlboro-cutout.webp" alt="Marlboro packaging" width="1536" height="1024" loading="lazy" decoding="async"></div>
+            <div class="home-collection-info">
+              <h3 id="home-shop-marlboro-title">Marlboro</h3>
+              <div class="home-collection-actions">
+                <img class="home-collection-brand" src="assets/brand-logos/marlboro.svg" alt="" loading="lazy" decoding="async">
+                <span class="home-collection-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+        <a class="home-collection-card" id="cigarette-esse" href="shop.html#shop-esse" aria-labelledby="home-shop-esse-title">
+            <div class="home-collection-photo"><img src="assets/cigarette/esse-cutout.webp" alt="ESSE packaging" width="1536" height="1024" loading="lazy" decoding="async"></div>
+            <div class="home-collection-info">
+              <h3 id="home-shop-esse-title">ESSE</h3>
+              <div class="home-collection-actions">
+                <img class="home-collection-brand" src="assets/brand-logos/esse.svg" alt="" loading="lazy" decoding="async">
+                <span class="home-collection-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+        <a class="home-collection-card" id="cigarette-plain-package" href="shop.html#shop-plain-package" aria-labelledby="home-shop-plain-package-title">
+            <div class="home-collection-photo"><img src="assets/cigarette/plain-white-carton-cutout.webp" alt="Plain Package packaging" width="1536" height="1024" loading="lazy" decoding="async"></div>
+            <div class="home-collection-info">
+              <h3 id="home-shop-plain-package-title">Plain Package</h3>
+              <div class="home-collection-actions">
+                <span class="home-collection-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+        <a class="home-collection-card" id="cigarette-rolling-tobacco" href="shop.html#shop-rolling-tobacco" aria-labelledby="home-shop-rolling-tobacco-title">
+            <div class="home-collection-photo"><img src="assets/cigarette/rolling-cutout.webp" alt="Rolling Tobacco packaging" width="1536" height="1024" loading="lazy" decoding="async"></div>
+            <div class="home-collection-info">
+              <h3 id="home-shop-rolling-tobacco-title">Rolling Tobacco</h3>
+              <div class="home-collection-actions">
+                <span class="home-collection-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+        <a class="home-collection-more" href="#cigarette-brands">
+          <span>Browse by brand</span>
+          <span class="home-collection-more-arrow" aria-hidden="true">→</span>
+        </a>
       </div>
     </section>
     <section class="section service-stories" aria-labelledby="service-stories-title">
@@ -508,6 +503,7 @@
           </div>
         </article>
       </div>
+      <img class="service-stories-mascot" src="assets/illustrations/dot-service-jumping-mascot.png" alt="" aria-hidden="true" width="456" height="444" loading="lazy" decoding="async">
     </section>
     <div class="brand-band">
       <div class="brand-rule"><div class="shell"><span>Australia-wide delivery</span><span aria-hidden="true">✦</span><span>Plain packaging</span><span aria-hidden="true">✦</span><span>For adults 18+</span></div></div>
@@ -729,7 +725,6 @@
       <div class="section shell faq-layout">
         <div>
           <h2 class="collection-title" id="faq-title">Frequently asked questions</h2>
-          <a href="#footer-contact" class="contact-link">Contact Us <span aria-hidden="true">↗</span></a>
         </div>
         <div class="faq-items">
           <details>
@@ -894,14 +889,14 @@
       <div class="footer-heading" id="site-map">
         <a class="wordmark" href="#top"><span class="wordmark-symbol" aria-hidden="true"></span>Oz Puffify</a>
         <nav aria-label="Site links">
-          <a href="#faq">FAQ</a><a href="#feeders">Products</a><a href="#online-vape">About</a><a href="#recognition">Brands</a><a href="#footer-contact">Contact</a>
+          <a href="faq.html">FAQ</a><a href="#feeders">Products</a><a href="about.html">About</a><a href="#recognition">Brands</a><a href="contact.html">Contact</a>
         </nav>
       </div>
       <div class="footer-main">
         <nav aria-label="Customer service">
           <h2>Customer service</h2>
           <ul>
-            <li><a href="#faq">Frequently asked questions</a></li>
+            <li><a href="faq.html">Frequently asked questions</a></li>
             <li><a href="policies/returns-refunds.html">Returns &amp; refunds</a></li>
             <li><a href="#online-vape">Packaging &amp; delivery</a></li>
           </ul>
@@ -924,7 +919,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
               <span>Mon–Fri, 9:00 am–6:00 pm (AEST)</span>
             </p>
-            <a href="mailto:support@ozpuffify.com">
+            <a href="#preview-only" title="Design prototype — external contact disabled">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
               <span>support@ozpuffify.com</span>
             </a>
@@ -936,7 +931,7 @@
         </section>
       </div>
       <div class="footer-end">
-        <span>© Oz Puffify</span>
+        <span id="preview-only">© Oz Puffify · Design prototype — no orders or payments</span>
         <nav class="footer-utilities" aria-label="Footer links">
           <ul>
             <li><span aria-disabled="true">Privacy</span></li>

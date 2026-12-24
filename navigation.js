@@ -21,9 +21,11 @@
       accountTrigger = menu?.open ? trigger : shopToggle ?? control;
       if (menu?.open) menu.close();
       accountTitle.textContent = title;
-      accountMessage.textContent = title === 'Flash Sales'
-        ? 'Flash Sales will appear here once the storefront is connected.'
-        : 'Account access will be available once this storefront is connected.';
+      const messages = {
+        'Flash Sales': 'Flash Sales will appear here once the storefront is connected.',
+        Blog: 'Blog articles will be available once the storefront is connected.',
+      };
+      accountMessage.textContent = messages[title] ?? 'Account access will be available once this storefront is connected.';
       account.showModal();
     });
     account.addEventListener('close', () => accountTrigger?.focus({ preventScroll: true }));
@@ -137,21 +139,47 @@ function setupShopMenu(drawer, drawerLayout) {
     image: `cigarette/${image}-cutout.webp`,
   })).join('');
 
+  const headingArt = [
+    '<path fill="#18231c" d="M4 4H19V6H21V13H19V15H17V17H15V19H13V22H10V19H8V17H6V15H4V13H2V6H4Z"/><path fill="#eaf8d8" d="M5 6H18V8H19V12H17V14H15V16H13V18H10V16H8V14H6V12H4V8H5Z"/><path fill="#18231c" d="M8 8H15V10H16V13H14V14H9V13H7V10H8Z"/>',
+    '<path fill="#18231c" d="M6 3H17V5H20V20H18V22H5V20H3V6H6Z"/><path fill="#eaf8d8" d="M7 5H16V7H18V10H5V7H7Z"/><path fill="#88ad68" d="M5 12H18V19H17V20H6V19H5Z"/><path fill="#18231c" d="M8 13H15V17H8Z"/>'
+  ];
+  const collectionHeading = (title, id, number) => `
+    <h3 id="${id}" tabindex="-1">
+      <span class="pass-stamp" aria-hidden="true"><svg viewBox="0 0 24 24" shape-rendering="crispEdges">${headingArt[number - 1]}</svg></span>
+      <span class="pass-name"><strong>${title}</strong><span>OZ / COLLECTION 0${number}</span></span>
+      <span class="pass-serial" aria-hidden="true">OZ-00${number}</span>
+    </h3>`;
   panel.innerHTML = `
     <div class="shop-menu-heading">
+      <div class="index-brand">OZ / PUFFIFY</div>
       <h2>Shop collections</h2>
+      <div class="index-label">COLLECTION INDEX</div>
+      <ul class="index-route">
+        <li><button type="button" data-shop-index="shop-menu-vapes">Vapes &amp; pods</button></li>
+        <li><button type="button" data-shop-index="shop-menu-cigarettes">Cigarette series</button></li>
+      </ul>
+      <div class="index-grid" aria-hidden="true"><img src="assets/illustrations/dot-menu-retro-controller.png" alt="" decoding="async"></div>
       <a class="button button-outline" href="shop.html">Shop all <span aria-hidden="true">↗</span></a>
     </div>
     <div class="shop-menu-columns">
       <section aria-labelledby="shop-menu-vapes">
-        <h3 id="shop-menu-vapes">Vapes &amp; pods</h3>
+        ${collectionHeading('Vapes &amp; pods', 'shop-menu-vapes', 1)}
         <ul class="shop-menu-list">${vapeCards}</ul>
       </section>
       <section aria-labelledby="shop-menu-cigarettes">
-        <h3 id="shop-menu-cigarettes">Cigarette series</h3>
+        ${collectionHeading('Cigarette series', 'shop-menu-cigarettes', 2)}
         <ul class="shop-menu-list">${cigaretteCards}</ul>
       </section>
     </div>`;
+  panel.addEventListener('click', event => {
+    const item = event.target.closest('[data-shop-index]');
+    if (!item) return;
+    const heading = document.getElementById(item.dataset.shopIndex);
+    if (heading) {
+      heading.focus({ preventScroll: true });
+      heading.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    }
+  });
 
   const hoverPointer = matchMedia('(hover: hover) and (pointer: fine)');
   const activeToggle = () => drawerLayout.matches ? mobileToggle : desktopToggle;

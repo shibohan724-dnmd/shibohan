@@ -1,9 +1,10 @@
 <!doctype html>
 <html lang="en">
 <head>
+<meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Oz Puffify — Returns & Refunds Policy</title>
+  <title>Oz Puffify — Returns & Refunds Policy | UI Design Prototype — Not a Store</title>
   <style>
     :root{
       --paper:#f3f0e7;
@@ -47,6 +48,9 @@
     .return-loop::after{content:"";position:absolute;left:-12px;top:58px;border-width:18px 28px 18px 0;border-style:solid;border-color:transparent var(--lime) transparent transparent;transform:rotate(-20deg)}
     .updated{position:absolute;right:26px;bottom:12px;background:var(--paper-2);color:var(--ink);padding:14px 18px;border:3px solid var(--ink);font-size:13px;font-weight:900;transform:rotate(2deg);box-shadow:7px 7px 0 var(--purple)}
 
+    .policy-breadcrumb{max-width:var(--max);margin:20px auto 0;padding:0 16px;font-size:14px;color:var(--muted)}
+    .policy-breadcrumb ol{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+    .policy-breadcrumb a{color:var(--ink);text-decoration-color:var(--purple);text-underline-offset:4px}
     .intro-wrap{max-width:var(--max);margin:30px auto 70px;padding:0 16px}
     .intro-paper{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;background:var(--paper-2);border:2px solid #111;padding:40px 46px;box-shadow:14px 15px 0 rgba(11,11,13,.12);clip-path:polygon(0 2%,5% 0,12% 2%,20% 0,27% 2%,35% 0,43% 1%,51% 0,60% 2%,69% 0,78% 2%,87% 0,94% 2%,100% 0,100% 97%,94% 100%,87% 98%,79% 100%,70% 98%,62% 100%,54% 98%,45% 100%,36% 98%,27% 100%,18% 98%,9% 100%,0 98%)}
     .intro-copy{font-size:24px;line-height:1.45;font-weight:700}
@@ -107,6 +111,7 @@
     .footer-links{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;font-size:14px;font-weight:800;text-transform:uppercase}
     .footer-badge{color:var(--lime);font-weight:900;border:2px solid var(--lime);padding:16px 18px;transform:rotate(-2deg);text-align:center}
   </style>
+  <link rel="stylesheet" href="../dot-title-typography.css?v=dot-space-grotesk-20261224-19">
 </head>
 <body>
   <header class="nav-shell">
@@ -130,6 +135,10 @@
       </div>
     </div>
   </section>
+
+  <nav class="policy-breadcrumb" aria-label="Breadcrumb">
+    <ol><li><a href="../index.html">Home</a></li><li aria-current="page"><span aria-hidden="true">/</span> Returns &amp; Refunds Policy</li></ol>
+  </nav>
 
   <section class="intro-wrap">
     <div class="intro-paper">
@@ -262,5 +271,5 @@
       <div class="footer-badge">21+ ONLY · ID VERIFIED AT CHECKOUT</div>
     </div>
   </footer>
-</body>
+<p id="preview-only" style="padding:12px;text-align:center;font:14px sans-serif">Design prototype — no orders or payments.</p></body>
 </html>

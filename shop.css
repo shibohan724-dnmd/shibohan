@@ -4,44 +4,12 @@
   text-decoration-thickness: 2px;
 }
 
-.shop-page-heading {
-  padding-block: var(--space);
-  color: var(--white);
-  background: var(--brand-blue-readable);
-}
-
-.shop-breadcrumb ol {
-  display: flex;
-  gap: 8px;
-  margin: 0 0 12px;
-  padding: 0;
-  color: var(--white);
-  list-style: none;
-  font-size: var(--home-small);
-}
-
-.shop-breadcrumb a, .shop-bundles-link {
+.shop-bundles-link {
   text-decoration-color: var(--accent);
   text-underline-offset: .25em;
 }
 
-.shop-breadcrumb a:hover, .shop-bundles-link:hover { text-decoration-color: var(--white); }
-.shop-page-heading :focus-visible { outline-color: var(--accent); }
-
-.shop-title-row {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px var(--gap);
-}
-
-.shop-page-intro {
-  margin-block-start: 14px;
-  color: var(--white);
-  font-size: var(--home-body);
-  line-height: 1.5625;
-}
+.shop-bundles-link:hover { text-decoration-color: var(--white); }
 
 .shop-bundles-link {
   flex: none;
@@ -50,6 +18,7 @@
 }
 
 .shop-category-intro { padding-block: var(--space); }
+.page-breadcrumb + .shop-category-intro { padding-block-start: calc(var(--space) - var(--gap)); }
 .shop-catalog-group { padding-block: var(--space); }
 /* Two permanently open category cards with an inset portrait and complete supplied copy. */
 .shop-category-heading { margin-block-end: var(--gap); }
@@ -406,6 +375,11 @@
 .shop-page .footer-main ul { gap: 8px; }
 .shop-page :is(.footer-heading nav, .footer-main ul, .footer-end, .footer-utilities ul) { font-size: var(--home-small); }
 .shop-page .footer-wordmark { height: auto; line-height: 1.1; font-size: clamp(48px, 10vw, 180px); }
+
+@media (min-width: 861px) and (max-width: 1600px) {
+  .shop-gateway-panel { grid-template-columns: minmax(202px, 1fr) minmax(0, .94fr); }
+  .shop-gateway-cta { padding-inline: 10px; gap: 6px; }
+}
 
 @media (max-width: 1320px) {
   .shop-collection-editorial {

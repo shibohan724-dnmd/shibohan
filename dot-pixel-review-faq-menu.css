@@ -1,0 +1,449 @@
+/* Shared, specifically scoped pixel styling for the review, FAQ and Shop
+   dropdown components. Uses the homepage Bulk Bundle visual tokens without
+   replacing existing site layouts or unrelated controls. */
+:root {
+  --dot-pixel-outline: #121814;
+  --dot-pixel-green: #c0ff71;
+  --dot-pixel-green-hover: #d7ffa4;
+  --dot-pixel-green-active: #a5e75c;
+  --dot-pixel-paper: #f8f7ee;
+  --dot-pixel-white: #fffdf6;
+  --dot-pixel-tint: #e8eee1;
+  --dot-pixel-text: #1b2420;
+  --dot-pixel-radius: 6px;
+}
+
+/* Review cards and their existing carousel controls. A small scroll-track
+   gutter preserves the crisp shadows even at the last review. */
+.review-section .customer-review-grid {
+  padding-block-end: 5px;
+  padding-inline-end: 5px;
+}
+.review-section .customer-review {
+  border: 2px solid var(--dot-pixel-outline);
+  border-radius: var(--dot-pixel-radius);
+  box-shadow: 4px 4px 0 var(--dot-pixel-outline);
+}
+.review-section .customer-review-avatar {
+  border: 1px solid var(--dot-pixel-outline);
+  border-radius: 4px;
+  background: var(--dot-pixel-tint);
+  color: var(--dot-pixel-text);
+}
+.review-section .paging button {
+  border: 2px solid var(--dot-pixel-outline);
+  border-radius: var(--dot-pixel-radius);
+  box-shadow: 3px 3px 0 var(--dot-pixel-outline);
+  color: var(--dot-pixel-text);
+  background: var(--dot-pixel-green);
+}
+.review-section .paging button:disabled {
+  background: var(--dot-pixel-tint);
+}
+.review-section .paging button:not(:disabled):hover {
+  background: var(--dot-pixel-green-hover);
+  border-color: var(--dot-pixel-outline);
+}
+.review-section .paging button:not(:disabled):active {
+  transform: translate(1px,1px);
+  box-shadow: 2px 2px 0 var(--dot-pixel-outline);
+  background: var(--dot-pixel-green-active);
+}
+.review-section .paging button:focus-visible {
+  outline: 2px solid var(--dot-pixel-outline);
+  outline-offset: 3px;
+}
+
+/* FAQ accordion cards retain the built-in disclosure behavior, including
+   the nested Show all / Show fewer disclosure on the homepage. */
+.faq-section .faq-items details:not(.faq-more),
+.faq-page .faq-group .faq-items details {
+  border: 2px solid var(--dot-pixel-outline);
+  border-radius: var(--dot-pixel-radius);
+  box-shadow: 3px 3px 0 var(--dot-pixel-outline);
+}
+.faq-section .faq-items details:not(.faq-more)[open],
+.faq-page .faq-group .faq-items details[open] {
+  border-color: var(--dot-pixel-outline);
+}
+.faq-section .faq-items details:not(.faq-more) > summary,
+.faq-page .faq-group .faq-items details > summary {
+  cursor: pointer;
+}
+.faq-section .faq-items details:not(.faq-more) > summary::after,
+.faq-page .faq-group .faq-items details > summary::after {
+  border: 2px solid var(--dot-pixel-outline);
+  border-radius: 4px;
+  box-shadow: 2px 2px 0 var(--dot-pixel-outline);
+  background: var(--dot-pixel-green);
+  color: var(--dot-pixel-text);
+  content: "+";
+}
+.faq-section .faq-items details:not(.faq-more)[open] > summary::after,
+.faq-page .faq-group .faq-items details[open] > summary::after {
+  background: var(--dot-pixel-green-hover);
+  color: var(--dot-pixel-text);
+  content: "−";
+}
+.faq-section .faq-items details:not(.faq-more) > summary:hover::after,
+.faq-page .faq-group .faq-items details > summary:hover::after {
+  background: var(--dot-pixel-green-hover);
+}
+.faq-section .contact-link,
+.faq-section .faq-more > summary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 13px;
+  border: 2px solid var(--dot-pixel-outline);
+  border-radius: var(--dot-pixel-radius);
+  box-shadow: 3px 3px 0 var(--dot-pixel-outline);
+  background: var(--dot-pixel-green);
+  color: var(--dot-pixel-text);
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+.faq-section .faq-items > .faq-more,
+.faq-section .faq-items > .faq-more[open] {
+  padding-block-end: 3px;
+  background: transparent;
+}
+.faq-section .faq-more[open] > summary {
+  margin-block-end: 10px;
+}
+.faq-section .contact-link:hover,
+.faq-section .faq-more > summary:hover {
+  background: var(--dot-pixel-green-hover);
+  color: var(--dot-pixel-text);
+}
+.faq-section .contact-link:active,
+.faq-section .faq-more > summary:active {
+  transform: translate(1px,1px);
+  box-shadow: 2px 2px 0 var(--dot-pixel-outline);
+}
+.faq-section .faq-items summary:focus-visible,
+.faq-section .contact-link:focus-visible,
+.faq-page .faq-group .faq-items summary:focus-visible {
+  outline: 2px solid var(--dot-pixel-outline);
+  outline-offset: 2px;
+}
+
+/* Standalone FAQ's existing category navigation is part of the same
+   component family; keep its grid and category-scroll behavior. */
+.faq-page .faq-category-nav {
+  border: 2px solid var(--dot-pixel-outline);
+  border-radius: var(--dot-pixel-radius);
+  box-shadow: 4px 4px 0 var(--dot-pixel-outline);
+}
+.faq-page .faq-category-nav a {
+  border-radius: var(--dot-pixel-radius);
+}
+.faq-page .faq-category-nav a[aria-current="location"] {
+  background: var(--dot-pixel-green);
+  color: var(--dot-pixel-text);
+  box-shadow: inset 0 0 0 2px var(--dot-pixel-outline), 2px 2px 0 var(--dot-pixel-outline);
+}
+.faq-page .faq-category-nav a:focus-visible {
+  outline: 2px solid var(--dot-pixel-outline);
+  outline-offset: -2px;
+}
+
+/* Shop navigation: the existing hover panel and its internal cards / chips /
+   arrow controls. Same DOM and JS on desktop and in the mobile menu. */
+.shop-menu,
+.mobile-shop-entry > .shop-menu {
+  border: 2px solid var(--dot-pixel-outline);
+  border-radius: var(--dot-pixel-radius);
+  background: var(--dot-pixel-paper);
+  color: var(--dot-pixel-text);
+  box-shadow: 4px 4px 0 var(--dot-pixel-outline);
+}
+.shop-menu .shop-menu-heading h2,
+.shop-menu .shop-menu-columns section > h3 {
+  color: var(--dot-pixel-text);
+}
+.shop-menu .shop-menu-heading .button {
+  border: 2px solid var(--dot-pixel-outline);
+  border-radius: var(--dot-pixel-radius);
+  box-shadow: 3px 3px 0 var(--dot-pixel-outline);
+  background: var(--dot-pixel-green);
+  color: var(--dot-pixel-text);
+}
+.shop-menu .shop-menu-heading .button:hover {
+  background: var(--dot-pixel-green-hover);
+  color: var(--dot-pixel-text);
+}
+.shop-menu .shop-menu-list {
+  padding-inline-end: 4px;
+  padding-block-end: 4px;
+  gap: 8px;
+}
+.shop-menu .shop-menu-card {
+  border: 2px solid var(--dot-pixel-outline);
+  border-radius: var(--dot-pixel-radius);
+  box-shadow: 3px 3px 0 var(--dot-pixel-outline);
+  background: var(--dot-pixel-white);
+  color: var(--dot-pixel-text);
+}
+.shop-menu .shop-menu-thumb {
+  border: 1px solid var(--dot-pixel-outline);
+  border-radius: 4px;
+  background: var(--dot-pixel-tint);
+}
+.shop-menu .shop-menu-spec {
+  border: 1px solid var(--dot-pixel-outline);
+  border-radius: 4px;
+  background: var(--dot-pixel-tint);
+  color: var(--dot-pixel-text);
+}
+.shop-menu .shop-menu-arrow {
+  border: 2px solid var(--dot-pixel-outline);
+  border-radius: 4px;
+  box-shadow: 2px 2px 0 var(--dot-pixel-outline);
+  background: var(--dot-pixel-green);
+  color: var(--dot-pixel-text);
+}
+.shop-menu .shop-menu-card:focus-visible,
+.shop-menu .shop-menu-card:hover {
+  border-color: var(--dot-pixel-outline);
+}
+.shop-menu .shop-menu-card:focus-visible .shop-menu-arrow,
+.shop-menu .shop-menu-card:hover .shop-menu-arrow {
+  background: var(--dot-pixel-green-hover);
+  transform: none;
+}
+.shop-menu .shop-menu-card:active,
+.shop-menu .shop-menu-heading .button:active {
+  transform: translate(1px,1px);
+  box-shadow: 2px 2px 0 var(--dot-pixel-outline);
+}
+.shop-menu :focus-visible {
+  outline: 2px solid var(--dot-pixel-outline);
+  outline-offset: -3px;
+}
+@media (max-width:740px) {
+  .shop-menu .shop-menu-heading { flex-wrap: wrap; }
+  .shop-menu .shop-menu-card {
+    padding-inline-end: 8px;
+    gap: 7px;
+  }
+}
+
+/* Shop dropdown: two calm group cards, matching the single-card FAQ
+   treatment. Retain all twelve items, their existing content and JS. */
+#shop-menu,
+.mobile-shop-entry > #shop-menu {
+  border-width: 1px;
+  box-shadow: 2px 2px 0 var(--dot-pixel-outline);
+}
+#shop-menu .shop-menu-columns > section {
+  min-width: 0;
+  overflow: hidden;
+  border: 2px solid var(--dot-pixel-outline);
+  border-radius: var(--dot-pixel-radius);
+  box-shadow: 4px 4px 0 var(--dot-pixel-outline);
+  background: var(--dot-pixel-white);
+}
+#shop-menu .shop-menu-columns > section > h3 {
+  margin: 0;
+  padding: 10px 13px;
+  border-block-end: 1px solid #a6b2a6;
+  background: var(--dot-pixel-tint);
+}
+#shop-menu .shop-menu-list {
+  padding: 0;
+  gap: 0;
+}
+#shop-menu .shop-menu-list > li + li {
+  border-block-start: 1px solid #a6b2a6;
+}
+#shop-menu .shop-menu-card,
+#shop-menu .shop-menu-card:focus-visible,
+#shop-menu .shop-menu-card:hover,
+#shop-menu .shop-menu-card:active {
+  min-height: 64px;
+  padding: 6px 11px 6px 10px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  transform: none;
+}
+#shop-menu .shop-menu-card:hover,
+#shop-menu .shop-menu-card:focus-visible {
+  background: var(--dot-pixel-tint);
+}
+#shop-menu .shop-menu-card:active {
+  background: var(--dot-pixel-green-hover);
+}
+#shop-menu .shop-menu-thumb {
+  border: 0;
+  border-radius: 4px;
+  box-shadow: none;
+  background: var(--dot-pixel-tint);
+}
+#shop-menu .shop-menu-spec {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  color: #57645a;
+}
+#shop-menu .shop-menu-arrow,
+#shop-menu .shop-menu-card:hover .shop-menu-arrow,
+#shop-menu .shop-menu-card:focus-visible .shop-menu-arrow {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  color: var(--dot-pixel-text);
+  font-size: 19px;
+  transform: none;
+}
+#shop-menu .shop-menu-card:focus-visible {
+  outline-offset: -3px;
+}
+
+/* Shared masthead cart: change shape only; original page-specific
+   translucent surface, subtle border, icon, count, hover and focus remain. */
+.site-header .cart-trigger {
+  border-radius: var(--dot-pixel-radius);
+}
+
+/* Shop menu — selected pixel directory panel, desktop and mobile. */
+#shop-menu {
+  display:grid; grid-template-columns:172px minmax(0,1fr); gap:15px; padding:18px;
+}
+#shop-menu .shop-menu-heading {
+  display:flex; flex-direction:column; align-items:stretch; justify-content:flex-start;
+  gap:12px; padding:15px 12px; margin:0; background:#28342e;
+  border:2px solid #121814; border-radius:4px; position:relative; box-shadow:3px 3px #121814;
+}
+#shop-menu .shop-menu-heading h2 {
+  color:#ecffdb; font-size:30px; line-height:.97; max-width:125px; margin:7px 0 16px;
+}
+#shop-menu .shop-menu-heading .button {
+  margin-top:auto; font-size:15px; white-space:nowrap; min-height:39px; padding:8px 9px;
+}
+#shop-menu .index-brand {font:700 10px monospace;color:#c0ff71;letter-spacing:.14em}
+#shop-menu .index-label {font:700 10px monospace;color:#9eb39c;letter-spacing:.11em;margin-top:7px}
+#shop-menu .index-route {display:grid;gap:20px;color:#f5fff0;position:relative;list-style:none;margin:3px 0 0;padding:0;font-size:13px}
+#shop-menu .index-route button {
+  position:relative;display:flex;gap:10px;align-items:center;min-height:28px;
+  padding:0;border:0;background:none;color:inherit;text-align:start;font:inherit;font-weight:700;cursor:pointer;
+}
+#shop-menu .index-route button::before {
+  content:"";background:#c0ff71;border:2px solid #121814;outline:1px solid #c0ff71;
+  width:10px;height:10px;z-index:1;flex:none;box-sizing:border-box;
+}
+#shop-menu .index-route button:hover {color:#c0ff71}
+#shop-menu .index-route button:focus-visible {outline:2px solid #c0ff71;outline-offset:4px}
+#shop-menu .index-route::before {content:"";position:absolute;top:14px;bottom:14px;left:4px;border-left:2px dashed #9ab884}
+#shop-menu .index-grid {
+  flex:1;min-height:62px;max-height:90px;margin-top:8px;position:relative;overflow:hidden;
+  background:repeating-linear-gradient(0deg,transparent,transparent 8px,#405448 8px,#405448 9px),repeating-linear-gradient(90deg,transparent,transparent 8px,#405448 8px,#405448 9px);
+}
+#shop-menu .index-grid img {
+  position:absolute;right:3px;bottom:2px;height:70px;width:100px;object-fit:contain;transform:rotate(-7deg);
+}
+#shop-menu .shop-menu-columns {display:flex;flex-direction:column;gap:12px;min-width:0}
+#shop-menu .shop-menu-columns>section {box-shadow:none;overflow:hidden;border:1px solid #99a696;border-radius:4px;min-width:0}
+#shop-menu .shop-menu-columns>section>h3 {
+  min-height:50px;padding:5px 10px;display:flex;align-items:center;gap:10px;border:0;
+  border-bottom:1px solid #a6b2a6;background:var(--dot-pixel-tint);border-radius:3px 3px 0 0;
+}
+#shop-menu .pass-stamp {
+  display:grid;place-items:center;width:32px;height:32px;flex:none;background:#c0ff71;
+  outline:2px solid #28342e;outline-offset:-2px;box-shadow:2px 2px #28342e;color:#121814;
+}
+#shop-menu .pass-stamp svg {width:24px;height:24px;display:block}
+#shop-menu .pass-name {display:flex;align-items:center;gap:12px;flex-wrap:wrap;min-width:0}
+#shop-menu .pass-name>strong {font-size:18px;line-height:1.1}
+#shop-menu .pass-name>span {font:700 10px/1.1 monospace;letter-spacing:.12em;color:#647265}
+#shop-menu .pass-serial {margin-inline-start:auto;padding-inline:10px;white-space:nowrap;font:700 10px/1 monospace;letter-spacing:.18em;color:#65745f}
+#shop-menu .shop-menu-list {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+#shop-menu .shop-menu-list>li {min-width:0;border:0}
+#shop-menu .shop-menu-list>li:nth-child(-n+3){border-bottom:1px solid #a6b2a6}
+#shop-menu .shop-menu-list>li:not(:nth-child(3n)){border-right:1px solid #a6b2a6}
+#shop-menu .shop-menu-card, #shop-menu .shop-menu-card:hover, #shop-menu .shop-menu-card:focus-visible, #shop-menu .shop-menu-card:active {
+  height:100%;min-height:76px;display:grid;grid-template-columns:44px minmax(0,1fr);
+  grid-template-rows:1fr;gap:7px;padding:7px;border:0;border-radius:0;
+}
+#shop-menu .shop-menu-thumb {height:56px;width:44px}
+#shop-menu .shop-menu-thumb img {width:57px;height:56px}
+#shop-menu .shop-menu-copy {gap:2px;min-width:0}
+#shop-menu .shop-menu-name {font-size:14px;line-height:1.15;overflow-wrap:anywhere}
+#shop-menu .shop-menu-spec {font-size:11px;line-height:1.15}
+#shop-menu .shop-menu-arrow {display:none}
+#shop-menu .shop-menu-card:focus-visible {outline:2px solid #121814;outline-offset:-3px}
+@media (min-width:941px) and (max-width:1100px) {
+  #shop-menu {grid-template-columns:155px minmax(0,1fr);gap:10px;padding:12px}
+  #shop-menu .shop-menu-heading {padding:12px 9px}
+  #shop-menu .shop-menu-heading h2 {font-size:27px}
+  #shop-menu .shop-menu-card,#shop-menu .shop-menu-card:hover,#shop-menu .shop-menu-card:focus-visible,#shop-menu .shop-menu-card:active {grid-template-columns:36px minmax(0,1fr);gap:5px;padding:6px}
+  #shop-menu .shop-menu-thumb {width:36px}
+  #shop-menu .pass-serial{display:none}
+}
+@media (max-width:940px) {
+  .mobile-shop-entry > #shop-menu {display:flex;flex-direction:column;gap:10px;padding:9px;min-width:0;overflow:visible}
+  #shop-menu .shop-menu-heading {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:10px;box-shadow:none}
+  #shop-menu .index-brand {grid-column:1/-1}
+  #shop-menu .shop-menu-heading h2 {grid-column:1;max-width:none;margin:2px 0;font-size:24px;line-height:1}
+  #shop-menu .shop-menu-heading .button {grid-column:2;grid-row:2;margin:0;font-size:11px;min-height:36px;padding:6px}
+  #shop-menu .index-label,#shop-menu .index-grid{display:none}
+  #shop-menu .index-route {grid-column:1/-1;grid-row:3;display:flex;flex-wrap:wrap;gap:8px 14px;font-size:12px;margin:2px 0}
+  #shop-menu .index-route::before{display:none}
+  #shop-menu .index-route button{min-height:34px;gap:7px}
+  #shop-menu .shop-menu-columns {gap:10px}
+  #shop-menu .shop-menu-columns>section>h3{gap:8px;padding:7px}
+  #shop-menu .pass-name{gap:2px;display:grid}
+  #shop-menu .pass-name>strong{font-size:15px}
+  #shop-menu .pass-name>span{font-size:8px}
+  #shop-menu .pass-stamp{width:26px;height:26px}
+  #shop-menu .pass-stamp svg{width:20px;height:20px}
+  #shop-menu .pass-serial{display:none}
+  #shop-menu .shop-menu-list {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #shop-menu .shop-menu-list>li:nth-child(n){border:0}
+  #shop-menu .shop-menu-list>li:nth-child(-n+4){border-bottom:1px solid #a6b2a6}
+  #shop-menu .shop-menu-list>li:nth-child(odd){border-right:1px solid #a6b2a6}
+  #shop-menu .shop-menu-card,#shop-menu .shop-menu-card:hover,#shop-menu .shop-menu-card:focus-visible,#shop-menu .shop-menu-card:active{grid-template-columns:32px minmax(0,1fr);gap:5px;padding:6px;min-height:68px}
+  #shop-menu .shop-menu-thumb{width:32px;height:48px}
+  #shop-menu .shop-menu-thumb img{width:48px;height:48px}
+  #shop-menu .shop-menu-name{font-size:12px}
+  #shop-menu .shop-menu-spec{font-size:10px}
+}
+@media (max-width:350px) {
+  #shop-menu .shop-menu-heading {display:flex}
+  #shop-menu .shop-menu-list {grid-template-columns:minmax(0,1fr)}
+  #shop-menu .shop-menu-list>li:nth-child(n){border:0}
+  #shop-menu .shop-menu-list>li:not(:last-child){border-bottom:1px solid #a6b2a6}
+}
+
+/* Maintain the approved directory proportions on larger desktop canvases. */
+@media (min-width:1700px) {
+  #shop-menu {grid-template-columns:220px minmax(0,1fr);gap:20px;padding:23px}
+  #shop-menu .shop-menu-heading{padding:20px 16px;gap:15px}
+  #shop-menu .shop-menu-heading h2{font-size:39px;max-width:166px;margin:9px 0 20px}
+  #shop-menu .index-brand,#shop-menu .index-label{font-size:13px}
+  #shop-menu .index-route{gap:24px;font-size:17px}
+  #shop-menu .index-route button{gap:12px;min-height:34px}
+  #shop-menu .index-route button::before{width:12px;height:12px}
+  #shop-menu .index-route::before{left:5px;top:16px;bottom:16px}
+  #shop-menu .index-grid{min-height:80px;max-height:110px}
+  #shop-menu .index-grid img{height:92px;width:132px}
+  #shop-menu .shop-menu-heading .button{font-size:18px;padding:10px;min-height:50px}
+  #shop-menu .shop-menu-columns{gap:16px}
+  #shop-menu .shop-menu-columns>section>h3{min-height:64px;padding:7px 13px;gap:13px}
+  #shop-menu .pass-stamp{width:41px;height:41px}
+  #shop-menu .pass-stamp svg{width:31px;height:31px}
+  #shop-menu .pass-name>strong{font-size:23px}
+  #shop-menu .pass-name>span,#shop-menu .pass-serial{font-size:12px}
+  #shop-menu .shop-menu-card,#shop-menu .shop-menu-card:hover,#shop-menu .shop-menu-card:focus-visible,#shop-menu .shop-menu-card:active{min-height:95px;grid-template-columns:56px minmax(0,1fr);padding:9px;gap:10px}
+  #shop-menu .shop-menu-thumb{width:56px;height:72px}
+  #shop-menu .shop-menu-thumb img{width:73px;height:72px}
+  #shop-menu .shop-menu-name{font-size:18px}
+  #shop-menu .shop-menu-spec{font-size:14px}
+}

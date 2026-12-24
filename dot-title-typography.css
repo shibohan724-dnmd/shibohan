@@ -1,0 +1,84 @@
+/* Oz Puffify title-font design token, self-hosted Space Grotesk OFL.
+   Body and product information retain Andika; the hero's existing special
+   Barlow type, independent prices/specs and brand wordmarks remain exactly
+   as before. */
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("assets/fonts/space-grotesk-variable-latin.woff2?v=dot-space-grotesk-20261224-19") format("woff2");
+}
+:root {
+  --display: "Space Grotesk", var(--font-body);
+  --display-weight: 700;
+  --oz-brand-display: "Baloo 2", var(--font-body);
+  --oz-brand-weight: 800;
+}
+
+/* The original design guide manages label figures, price typography and
+   the Oz Puffify wordmark separately from the title-font token. */
+.wordmark,
+.footer-wordmark,
+.bundle-card-price strong,
+.bundle-art-price strong,
+.bundle-art-quantity,
+.hero-specs dd {
+  font-family: var(--oz-brand-display);
+  font-weight: var(--oz-brand-weight);
+}
+
+.collection-title,
+.hero-shell h1,
+.hero-feature-heading h2,
+.service-story-copy h3,
+.footer-main h2,
+.shop-gateway h3,
+.faq-group h2,
+.about-value h3,
+.contact-form-heading h3,
+#shop-menu .shop-menu-heading h2,
+#shop-menu .pass-name > strong,
+.vape-poster-sale .category-poster-name,
+.bundle-art-title {
+  font-family: var(--display);
+  font-weight: var(--display-weight);
+  text-transform: uppercase;
+}
+
+/* Preserve full words in the existing narrow directory header instead of
+   allowing the longer uppercase COLLECTIONS to cross its card boundary. */
+#shop-menu .shop-menu-heading h2 {
+  max-width: none;
+  font-size: 22px;
+  line-height: 1.05;
+  letter-spacing: -.045em;
+  overflow-wrap: anywhere;
+}
+@media (min-width:941px) and (max-width:1100px) {
+  #shop-menu .shop-menu-heading h2 { font-size:20px; }
+}
+@media (min-width:1700px) {
+  #shop-menu .shop-menu-heading h2 { font-size:29px; }
+}
+@media (max-width:940px) {
+  #shop-menu .shop-menu-heading h2 { font-size:22px; }
+}
+@media (max-width:400px) {
+  #shop-menu .shop-menu-heading h2 { font-size:19px; }
+}
+
+/* Returns policy predates the shared design token. Update its true article
+   headings without touching the special poster headline, decorative
+   Impact lettering, brand, or the existing body font. */
+body:has(.policy-breadcrumb) .chapter h2,
+body:has(.policy-breadcrumb) .policy h3,
+body:has(.policy-breadcrumb) .contact-inner h2,
+body:has(.policy-breadcrumb) .contact-card h3 {
+  font-family: "Space Grotesk", Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.07;
+  letter-spacing: -.03em;
+  overflow-wrap: anywhere;
+}

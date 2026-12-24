@@ -1,12 +1,13 @@
 <!doctype html>
 <html lang="en-AU">
 <head>
+<meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Browse vape devices, replacement pods and cigarette collections from Oz Puffify.">
   <meta name="robots" content="noindex, follow">
   <meta name="theme-color" content="#5381ec">
-  <title>Shop | Oz Puffify</title>
+  <title>Shop | Oz Puffify | UI Design Prototype — Not a Store</title>
   <meta property="og:title" content="Shop | Oz Puffify">
   <meta property="og:description" content="Browse vape devices, replacement pods and cigarette collections from Oz Puffify.">
   <link rel="icon" type="image/png" sizes="256x256" href="assets/favicon.png">
@@ -16,11 +17,13 @@
   <link rel="stylesheet" href="plan.css">
   <link rel="stylesheet" href="type-scale.css">
   <link rel="stylesheet" href="shop.css">
-  <script defer src="navigation.js"></script>
+  <link rel="stylesheet" href="dot-pixel-review-faq-menu.css?v=dot-pixel-directory-20261224-14">
+  <script defer src="navigation.js?v=dot-pixel-directory-20261224-14"></script>
   <script defer src="cart.js"></script>
   <script defer src="footer.js"></script>
   <script defer src="home-editorial.js"></script>
   <script defer src="plan.js"></script>
+  <link rel="stylesheet" href="dot-title-typography.css?v=dot-space-grotesk-20261224-19">
 </head>
 <body id="top" class="shop-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,21 +34,21 @@
       <a class="wordmark" href="index.html"><span class="wordmark-symbol" aria-hidden="true"></span>Oz Puffify</a>
       <nav class="main-nav" aria-label="Main navigation">
         <div class="shop-nav-entry">
-          <a class="masthead-link shop-nav-link" href="shop.html" aria-current="page">Shop</a>
+          <a class="masthead-link shop-nav-link" href="shop.html" aria-current="page">SHOP</a>
           <button class="shop-nav-toggle" id="shop-menu-toggle" type="button" aria-label="Browse Shop collections" aria-expanded="false" aria-controls="shop-menu" hidden>
             <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
           </button>
           <div class="shop-menu" id="shop-menu" hidden></div>
         </div>
-        <a class="masthead-link" href="#shop-categories">Collections</a>
-        <a class="masthead-link" href="#site-account" data-header-dialog="Flash Sales" aria-controls="site-account" aria-haspopup="dialog">Flash Sales</a>
-        <a class="masthead-link" href="index.html#online-vape">About</a>
-        <a class="masthead-link" href="#footer-contact">Contact</a>
-        <a class="masthead-link" href="index.html#faq">FAQ</a>
+        <a class="masthead-link" href="#site-account" data-header-dialog="Flash Sales" aria-controls="site-account" aria-haspopup="dialog">FLASH SALES</a>
+        <a class="masthead-link" href="about.html">ABOUT US</a>
+        <a class="masthead-link" href="contact.html">CONTACT US</a>
+        <button type="button" class="masthead-link" data-header-dialog="Blog" aria-controls="site-account" aria-haspopup="dialog">BLOG</button>
+        <a class="masthead-link" href="faq.html">FAQ</a>
       </nav>
       <div class="masthead-right">
-        <button type="button" class="masthead-link account-link" data-header-dialog="Login" aria-controls="site-account" aria-haspopup="dialog">Login</button>
-        <button type="button" class="masthead-link account-link" data-header-dialog="Sign Up" aria-controls="site-account" aria-haspopup="dialog">Sign Up</button>
+        <button type="button" class="masthead-link account-link" data-header-dialog="Login" aria-controls="site-account" aria-haspopup="dialog">LOGIN</button>
+        <button type="button" class="masthead-link account-link" data-header-dialog="Sign Up" aria-controls="site-account" aria-haspopup="dialog">SIGN UP</button>
         <button type="button" class="cart-trigger" aria-haspopup="dialog" aria-controls="site-cart" aria-label="Cart" data-label="Cart">
     <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3.8 7.4h16.4l-1.1 13.1H5L3.8 7.4Z"/><path d="M8.7 10V6a3.3 3.3 0 0 1 6.6 0v4"/></svg><span class="cart-count" aria-hidden="true">0</span>
   </button>
@@ -58,18 +61,17 @@
       <form method="dialog"><button class="dialog-close" aria-label="Close menu">×</button></form>
     </div>
     <nav class="mobile-nav" aria-labelledby="home-menu-title">
-        <a href="index.html">Home</a>
         <div class="mobile-shop-entry">
-          <a href="shop.html" aria-current="page">Shop</a>
+          <a href="shop.html" aria-current="page">SHOP</a>
           <button class="mobile-shop-toggle" type="button" aria-expanded="false" aria-controls="shop-menu" hidden>Browse collections</button>
         </div>
-        <a href="#shop-categories">Collections</a>
-        <a href="#site-account" data-header-dialog="Flash Sales" aria-controls="site-account" aria-haspopup="dialog">Flash Sales</a>
-        <a href="index.html#online-vape">About</a>
-        <a href="#footer-contact">Contact</a>
-        <a href="index.html#faq">FAQ</a>
-        <button type="button" data-header-dialog="Login" aria-controls="site-account" aria-haspopup="dialog">Login</button>
-        <button type="button" data-header-dialog="Sign Up" aria-controls="site-account" aria-haspopup="dialog">Sign Up</button>
+        <a href="#site-account" data-header-dialog="Flash Sales" aria-controls="site-account" aria-haspopup="dialog">FLASH SALES</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="contact.html">CONTACT US</a>
+        <button type="button" data-header-dialog="Blog" aria-controls="site-account" aria-haspopup="dialog">BLOG</button>
+        <a href="faq.html">FAQ</a>
+        <button type="button" data-header-dialog="Login" aria-controls="site-account" aria-haspopup="dialog">LOGIN</button>
+        <button type="button" data-header-dialog="Sign Up" aria-controls="site-account" aria-haspopup="dialog">SIGN UP</button>
     </nav>
   </dialog>
   <dialog class="account-dialog" id="site-account" aria-labelledby="account-title" aria-describedby="account-message">
@@ -77,18 +79,18 @@
     <p id="account-message">Account access will be available once this storefront is connected.</p>
   </dialog>
   <main id="main">
-    <header class="shop-page-heading">
-      <div class="shell shop-page-heading-inner">
-        <nav class="shop-breadcrumb" aria-label="Breadcrumb">
-          <ol><li><a href="index.html">Home</a></li><li aria-current="page"><span aria-hidden="true">/</span> Shop</li></ol>
-        </nav>
-        <div class="shop-title-row">
+    <header class="page-heading">
+      <div class="shell">
+        <div class="page-title-row">
           <h1 class="collection-title" id="shop-title">SHOP</h1>
           <a class="shop-bundles-link" href="index.html#bulk-bundle">View bundles <span aria-hidden="true">↗</span></a>
         </div>
-        <p class="shop-page-intro">We’re guessing you are looking for the next best disposable vape. Well, you are in luck, as we only offer the most innovative and top the line disposable vapes that are currently on the market such us IGET and Alibarbar, narrowing your options down only to the best products that use the highest grade of quality materials. Grab yourself a disposable vape now and enjoy our same-day dispatch and $10 flat rate shipping service. If you want to tknow more about the disposable vapes, we strongly recommend you to read the FAQ down the bottom of the page.</p>
+        <p class="page-heading-intro">We’re guessing you are looking for the next best disposable vape. Well, you are in luck, as we only offer the most innovative and top the line disposable vapes that are currently on the market such us IGET and Alibarbar, narrowing your options down only to the best products that use the highest grade of quality materials. Grab yourself a disposable vape now and enjoy our same-day dispatch and $10 flat rate shipping service. If you want to tknow more about the disposable vapes, we strongly recommend you to read the FAQ down the bottom of the page.</p>
       </div>
     </header>
+    <nav class="shell page-breadcrumb" aria-label="Breadcrumb">
+      <ol><li><a href="index.html">Home</a></li><li aria-current="page"><span aria-hidden="true">/</span> Shop</li></ol>
+    </nav>
 
     <section class="shell shop-category-intro" id="shop-categories" aria-labelledby="shop-categories-title">
       <header class="shop-category-heading">
@@ -476,14 +478,14 @@
       <div class="footer-heading" id="site-map">
         <a class="wordmark" href="index.html"><span class="wordmark-symbol" aria-hidden="true"></span>Oz Puffify</a>
         <nav aria-label="Site links">
-          <a href="index.html#faq">FAQ</a><a href="#shop-categories">Products</a><a href="index.html#online-vape">About</a><a href="#shop-brands">Brands</a><a href="#footer-contact">Contact</a>
+          <a href="faq.html">FAQ</a><a href="#shop-categories">Products</a><a href="about.html">About</a><a href="#shop-brands">Brands</a><a href="contact.html">Contact</a>
         </nav>
       </div>
       <div class="footer-main">
         <nav aria-label="Customer service">
           <h2>Customer service</h2>
           <ul>
-            <li><a href="index.html#faq">Frequently asked questions</a></li>
+            <li><a href="faq.html">Frequently asked questions</a></li>
             <li><a href="policies/returns-refunds.html">Returns &amp; refunds</a></li>
             <li><a href="index.html#online-vape">Packaging &amp; delivery</a></li>
           </ul>
@@ -506,7 +508,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
               <span>Mon–Fri, 9:00 am–6:00 pm (AEST)</span>
             </p>
-            <a href="mailto:support@ozpuffify.com">
+            <a href="#preview-only" title="Design prototype — external contact disabled">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
               <span>support@ozpuffify.com</span>
             </a>
@@ -518,7 +520,7 @@
         </section>
       </div>
       <div class="footer-end">
-        <span>© Oz Puffify</span>
+        <span id="preview-only">© Oz Puffify · Design prototype — no orders or payments</span>
         <nav class="footer-utilities" aria-label="Footer links">
           <ul>
             <li><span aria-disabled="true">Privacy</span></li>
